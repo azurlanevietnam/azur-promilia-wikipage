@@ -1,17 +1,17 @@
-# Graph Report - azur promilia wikipage  (2026-11-25)
+# Graph Report - azur promilia wikipage  (2026-11-29)
 
 ## Corpus Check
-- 1009 files · ~4,064,892 words
+- 1011 files · ~4,611,383 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 281 file(s) not represented in the graph (top: .css 169, .csv 106, (none) 3)
 
 ## Summary
-- 7760 nodes · 16447 edges · 414 communities (256 shown, 158 thin omitted)
+- 7762 nodes · 16447 edges · 416 communities (256 shown, 160 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 760 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `616cb50a`
+- Built from commit: `ace7304b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -345,7 +345,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (414 total, 158 thin omitted)
+## Communities (416 total, 160 thin omitted)
 
 ### Community 0 - ".agents/skills/design-system/scripts/fetch-background.py"
 Cohesion: 0.16
@@ -1373,14 +1373,14 @@ Nodes (4): glslIn(), isGLSL(), lintGLSL(), shaderLint()
 
 ## Knowledge Gaps
 - **2 isolated node(s):** `{ color, normalizePalette, readPalette, GLSL_LIB }`, `{ color, normalizePalette, readPalette, GLSL_LIB }`
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 2542 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **158 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 2544 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **160 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `lib()` connect `lib` to `.agent/skills/taste-skill/scripts/consistency.mjs`?**
-  _High betweenness centrality (0.037) - this node is a cross-community bridge._
+  _High betweenness centrality (0.032) - this node is a cross-community bridge._
 - **Are the 51 inferred relationships involving `lib()` (e.g. with `arrive()` and `audit()`) actually correct?**
   _`lib()` has 51 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `{ color, normalizePalette, readPalette, GLSL_LIB }`, `{ color, normalizePalette, readPalette, GLSL_LIB }` to the rest of the system?**

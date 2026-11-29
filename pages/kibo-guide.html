@@ -16,7 +16,48 @@
        - WCAG AA contrast >= 4.5:1
        =================================================================== */
     .guide-main-container {
-      padding-bottom: 72px;
+      max-width: 1640px;
+      margin: 0 auto;
+      padding: 0 24px 72px;
+      position: relative;
+    }
+
+    @media (min-width: 1025px) {
+      .guide-main-container {
+        padding-left: 350px;
+        padding-right: 32px;
+      }
+    }
+
+    @media (min-width: 1441px) {
+      .guide-main-container {
+        padding-left: 430px;
+        padding-right: 40px;
+        max-width: 1720px;
+      }
+    }
+
+    @media (min-width: 1921px) {
+      .guide-main-container {
+        padding-left: 540px;
+        padding-right: 48px;
+        max-width: 2160px;
+      }
+    }
+
+    @media (min-width: 2561px) {
+      .guide-main-container {
+        padding-left: 710px;
+        padding-right: 64px;
+        max-width: 2700px;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .guide-main-container {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
     }
 
     .guide-hero {
@@ -784,7 +825,7 @@
 
   <header id="site-navbar" class="navbar"></header>
 
-  <aside class="fremm-sidebar fremm-sidebar-right" id="fremm-sidebar">
+  <aside class="fremm-sidebar" id="fremm-sidebar">
     <div class="fremm-breadcrumb-stack">
       <a href="../homepage.html" class="fremm-bc-item fremm-bc-l1">TRANG CHỦ</a>
       <a href="kibo.html" class="fremm-bc-item fremm-bc-l2">KIBO</a>
@@ -810,7 +851,7 @@
         <div class="fremm-ruler-tick" data-tick="14"></div>
       </div>
       <nav class="fremm-gauge-track" id="fremm-gauge-track">
-        <a href="#guide-hero" class="fremm-gauge-item is-active" data-index="0" data-target="guide-hero">
+        <a href="#sec-job-overview" class="fremm-gauge-item is-active" data-index="0" data-target="sec-job-overview">
           <span class="fremm-item-dash"></span>
           <span class="fremm-item-label">TỔNG QUAN</span>
         </a>
@@ -833,10 +874,14 @@
   <main class="container guide-main-container">
     <section class="guide-hero detail-screen" id="guide-hero">
       <h1 class="guide-title">Hướng Dẫn Kibo Gia Viên</h1>
-      <p class="guide-lead">Tổng hợp, xếp hạng và phân bổ Kibo theo chỉ số lao động, thiên phú gia viên và sản vật đồng cỏ trực tiếp từ cơ sở dữ liệu.</p>
+    </section>
 
-      <div class="job-overview-panel">
-        <h2 class="job-overview-heading">Tổng Quan Nghề Nghiệp Gia Viên</h2>
+    <!-- SECTION: TỔNG QUAN NGHỀ NGHIỆP GIA VIÊN -->
+    <section id="sec-job-overview" class="guide-section-block detail-screen">
+      <div class="guide-section-header">
+        <h2 class="guide-section-title">Tổng Quan Nghề Nghiệp Gia Viên</h2>
+      </div>
+      <div class="job-overview-panel" style="border-top: none; padding-top: 0; margin-bottom: 0;">
         <div class="job-overview-grid" id="job-overview-grid"></div>
       </div>
     </section>
@@ -1265,25 +1310,7 @@
               return parseNoRank(a.kibo.no) - parseNoRank(b.kibo.no);
             });
 
-            // Pick top-tier recommendations algorithmically (top score or matching talent in top 2 brackets)
-            const topScoreRef = sortedEntries[0];
-            const topKibos = sortedEntries.filter(ent => {
-              const samePrimary = compareScore(ent, topScoreRef, activeSort) === 0;
-              return samePrimary;
-            }).slice(0, 6);
-
-            // If fewer than 3 top-score Kibos, include next highest bracket with talent priority up to 4 cards
-            if (topKibos.length < 3 && sortedEntries.length > topKibos.length) {
-              const seenIds = new Set(topKibos.map(e => e.kibo.id));
-              for (const ent of sortedEntries) {
-                if (seenIds.has(ent.kibo.id)) continue;
-                topKibos.push(ent);
-                seenIds.add(ent.kibo.id);
-                if (topKibos.length >= 4) break;
-              }
-            }
-
-            const topHtml = topKibos.map(ent => {
+            function renderKiboCard(ent) {
               const k = ent.kibo;
               const allJobs = (k.homestead && k.homestead.jobs) || [];
               const talents = (k.homestead && k.homestead.talents) || [];
@@ -1318,7 +1345,7 @@
                   <div class="top-kibo-jobs">${jobsBadges}</div>
                   ${talentsListHtml}
                 </article>`;
-            }).join('');
+            }
 
             // Group all matched entries into exact [score_min, score_max] brackets sorted algorithmically
             const bracketMap = new Map();
@@ -1335,9 +1362,25 @@
             });
 
             const brackets = Array.from(bracketMap.values()).sort((a, b) => compareScore(a, b, activeSort));
+            const topScoreRef = sortedEntries[0];
 
-            const tiersHtml = brackets.map(br => {
-              const chipsHtml = br.items.map(ent => {
+            // 1. Chỉ Số Cao Nhất (Top Tier Bracket)
+            const topEntries = brackets[0] ? brackets[0].items : [];
+            const topHtml = topEntries.map(renderKiboCard).join('');
+            const displayedIds = new Set(topEntries.map(e => e.kibo.id));
+
+            // 2. Vùng Chỉ Số Cao Nhất (Next Tier Bracket)
+            const highZoneEntries = brackets[1] ? brackets[1].items.filter(e => !displayedIds.has(e.kibo.id)) : [];
+            const highZoneHtml = highZoneEntries.map(renderKiboCard).join('');
+            highZoneEntries.forEach(e => displayedIds.add(e.kibo.id));
+
+            // 3. Các Kibo Khác (Remaining Brackets, excluding any Kibo already displayed above)
+            const remainingBrackets = brackets.slice(2);
+            const otherTiersHtml = remainingBrackets.map(br => {
+              const remainingItems = br.items.filter(e => !displayedIds.has(e.kibo.id));
+              if (remainingItems.length === 0) return '';
+
+              const chipsHtml = remainingItems.map(ent => {
                 const k = ent.kibo;
                 const otherJobs = ((k.homestead && k.homestead.jobs) || []).filter(oj => oj.id !== job.id);
                 const extraIcons = [
@@ -1357,7 +1400,7 @@
                   <div class="tier-badge">${formatScoreRange(br.score_min, br.score_max)}</div>
                   <div class="tier-kibos">${chipsHtml}</div>
                 </div>`;
-            }).join('');
+            }).filter(Boolean).join('');
 
             htmlParts.push(`
               <div class="stat-section" data-stat-id="${job.id}">
@@ -1369,11 +1412,18 @@
                   <div class="stat-sec-summary">Đỉnh cao nhất: ${formatScoreRange(topScoreRef.score_min, topScoreRef.score_max)}</div>
                 </div>
 
-                <h4 class="top-kibo-heading">Kibo Đứng Đầu Theo Thuật Toán</h4>
+                <h4 class="top-kibo-heading">Chỉ Số Cao Nhất</h4>
                 <div class="top-kibo-grid">${topHtml}</div>
 
-                <h4 class="tier-sec-title">Phân Tầng Chỉ Số Lao Động</h4>
-                <div class="tier-container">${tiersHtml}</div>
+                ${highZoneHtml ? `
+                  <h4 class="top-kibo-heading" style="margin-top: 24px;">Vùng Chỉ Số Cao Nhất</h4>
+                  <div class="top-kibo-grid">${highZoneHtml}</div>
+                ` : ''}
+
+                ${otherTiersHtml ? `
+                  <h4 class="tier-sec-title" style="margin-top: 28px;">Các Kibo Khác</h4>
+                  <div class="tier-container">${otherTiersHtml}</div>
+                ` : ''}
               </div>`);
           });
 

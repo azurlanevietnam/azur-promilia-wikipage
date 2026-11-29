@@ -3679,7 +3679,7 @@ img,
 }
 
 .guide-main-container {
-  max-width: 1440px;
+  max-width: 1640px;
   margin: 0 auto;
   padding: 0 24px 60px;
   position: relative;
@@ -3687,26 +3687,39 @@ img,
 
 @media (min-width: 1025px) {
   .guide-main-container {
-    padding-right: 310px;
+    padding-left: 350px;
+    padding-right: 32px;
+  }
+}
+
+@media (min-width: 1441px) {
+  .guide-main-container {
+    padding-left: 430px;
+    padding-right: 40px;
+    max-width: 1720px;
   }
 }
 
 @media (min-width: 1921px) {
   .guide-main-container {
-    padding-right: 360px;
+    padding-left: 540px;
+    padding-right: 48px;
+    max-width: 2160px;
   }
 }
 
 @media (min-width: 2561px) {
   .guide-main-container {
-    padding-right: 450px;
+    padding-left: 710px;
+    padding-right: 64px;
+    max-width: 2700px;
   }
 }
 
 @media (max-width: 1024px) {
   .guide-main-container {
-    padding-right: 16px;
     padding-left: 16px;
+    padding-right: 16px;
   }
 }
 
