@@ -1,0 +1,892 @@
+/* ===================================================================
+   KIBO GUIDE PAGE STYLES
+   =================================================================== */
+.guide-main-container {
+  max-width: 1640px;
+  margin: 0 auto;
+  padding: 0 24px 72px;
+  position: relative;
+}
+
+@media (min-width: 1025px) {
+  .guide-main-container {
+    padding-left: 350px;
+    padding-right: 32px;
+  }
+}
+
+@media (min-width: 1441px) {
+  .guide-main-container {
+    padding-left: 430px;
+    padding-right: 40px;
+    max-width: 1720px;
+  }
+}
+
+@media (min-width: 1921px) {
+  .guide-main-container {
+    padding-left: 540px;
+    padding-right: 48px;
+    max-width: 2160px;
+  }
+}
+
+@media (min-width: 2561px) {
+  .guide-main-container {
+    padding-left: 710px;
+    padding-right: 64px;
+    max-width: 2700px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .guide-main-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+.guide-hero {
+  text-align: center;
+  padding: 40px 16px 28px;
+  scroll-margin-top: 90px;
+}
+
+.guide-title {
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  line-height: 1.25;
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px;
+}
+
+.guide-lead {
+  max-width: 780px;
+  margin: 0 auto 28px;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #334155;
+}
+
+/* Overview Matrix */
+.job-overview-panel {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  border-radius: 0;
+  padding: 24px 0;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.job-overview-heading {
+  font-size: 1.2rem;
+  line-height: 1.35;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 16px;
+}
+
+.job-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.job-overview-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid var(--border-medium);
+  border-radius: 3px;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  transition:
+    border-color 0.18s ease,
+    background-color 0.18s ease,
+    transform 0.18s ease;
+}
+
+.job-overview-btn:hover {
+  border-color: #0369a1;
+  background: #f0f9ff;
+  transform: translateY(-1px);
+}
+
+.job-overview-icon {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 0;
+}
+
+.job-overview-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.job-overview-name {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.job-overview-peak {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #0369a1;
+}
+
+/* Section Block Structure */
+.guide-section-block {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  margin-bottom: 64px;
+  padding-top: 16px;
+  scroll-margin-top: 90px;
+}
+
+.guide-section-header {
+  border-bottom: 2px solid #0369a1;
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+}
+
+.guide-section-title {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  font-weight: 900;
+  color: #0f172a;
+  margin: 0;
+}
+
+/* Filter & Control Bars */
+.guide-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.guide-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.guide-controls-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.sort-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 18px;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: #334155;
+  background: #ffffff;
+  border: 1px solid var(--border-medium);
+  border-radius: 3px;
+  cursor: pointer;
+  transition:
+    transform 0.16s ease,
+    background-color 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.16s ease;
+  font-family: inherit;
+}
+
+.filter-pill:hover {
+  color: #0369a1;
+  border-color: #0369a1;
+}
+
+.filter-pill.active {
+  color: #ffffff;
+  background: #0369a1;
+  border-color: #0369a1;
+  transform: scale(1.06);
+  box-shadow: 0 3px 10px -2px rgba(3, 105, 161, 0.35);
+  z-index: 1;
+}
+
+.filter-pill.active .pill-job-icon {
+  filter: drop-shadow(0 0 2px #fde047)
+    drop-shadow(0 0 5px rgba(250, 204, 21, 0.9));
+}
+
+.pill-job-icon {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  border-radius: 0;
+  flex-shrink: 0;
+  transition: filter 0.16s ease;
+}
+
+/* Search Input */
+.guide-search-wrap {
+  min-width: 240px;
+  position: relative;
+}
+
+.guide-search-input {
+  width: 100%;
+  padding: 9px 14px 9px 36px;
+  background: #ffffff;
+  border: 1px solid var(--border-medium);
+  border-radius: 0;
+  color: #0f172a;
+  font-size: 0.94rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.guide-search-input:focus {
+  border-color: #0369a1;
+}
+
+.guide-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #475569;
+  font-size: 0.92rem;
+  pointer-events: none;
+}
+
+/* ===================================================================
+   SECTION 1: JOB RANKINGS & TIERS
+   =================================================================== */
+.stat-sections-container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.stat-section {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border-subtle);
+  border-radius: 0;
+  padding: 0 0 36px;
+}
+
+.stat-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.stat-sec-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.stat-sec-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stat-sec-icon {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  border-radius: 0;
+  flex-shrink: 0;
+}
+
+.stat-sec-title {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  font-weight: 900;
+  color: #0f172a;
+  margin: 0;
+}
+
+/* Top Recommended Cards */
+.top-kibo-heading {
+  font-size: 1.08rem;
+  line-height: 1.35;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 12px;
+}
+
+.top-kibo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  align-items: start;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.top-kibo-card {
+  background: #ffffff;
+  border: 1px solid var(--border-medium);
+  border-left: 3px solid #0369a1;
+  border-radius: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.top-kibo-card:hover {
+  border-color: #0369a1;
+  box-shadow: 0 4px 16px -4px rgba(15, 23, 42, 0.08);
+}
+
+.top-kibo-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 0 10px 4px 0;
+}
+
+.top-kibo-img {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 0;
+  border: none;
+  background: transparent;
+  flex-shrink: 0;
+}
+
+.top-kibo-info {
+  flex: 1;
+  min-width: 0;
+  padding-top: 10px;
+}
+
+.top-kibo-name {
+  font-size: 1.2rem;
+  line-height: 1.25;
+  font-weight: 800;
+  color: #0f172a;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.top-kibo-name:hover {
+  color: #0369a1;
+}
+
+.top-kibo-jobs {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.mini-job-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  font-size: 0.96rem;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #0369a1;
+  white-space: nowrap;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.mini-job-icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  border-radius: 0;
+  flex-shrink: 0;
+}
+
+.mini-job-item.is-primary {
+  font-size: 1.06rem;
+  gap: 4px;
+}
+
+.mini-job-item.is-primary .mini-job-icon {
+  width: 25px;
+  height: 25px;
+}
+
+.mini-job-item.is-secondary {
+  font-size: 0.9rem;
+  font-weight: 700;
+  gap: 3px;
+  opacity: 0.88;
+}
+
+.mini-job-item.is-secondary .mini-job-icon {
+  width: 19px;
+  height: 19px;
+}
+
+.kibo-talents-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 7px 14px;
+  background: #f8fafc;
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  border-radius: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #475569;
+  cursor: pointer;
+  font-family: inherit;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.kibo-talents-toggle:hover {
+  background: #f0f9ff;
+  color: #0369a1;
+}
+
+.kibo-talents-arrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  transition: transform 0.18s ease;
+}
+
+.top-kibo-card.is-talents-open .kibo-talents-arrow {
+  transform: rotate(180deg);
+}
+
+.top-kibo-talents {
+  list-style: none;
+  margin: 0;
+  padding: 10px 14px 12px;
+  border-top: 1px solid var(--border-subtle);
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  color: #334155;
+}
+
+.top-kibo-card.is-talents-open .top-kibo-talents {
+  display: flex;
+}
+
+.top-kibo-talents li {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  line-height: 1.45;
+}
+
+.top-kibo-talents img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  border-radius: 0;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* Tier Rows */
+.tier-sec-title {
+  font-size: 1.08rem;
+  line-height: 1.35;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 12px;
+}
+
+.tier-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tier-row {
+  display: flex;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0;
+  background: #ffffff;
+}
+
+.tier-badge {
+  width: 108px;
+  flex-shrink: 0;
+  background: #0369a1;
+  color: #ffffff;
+  font-size: 0.94rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 8px;
+  text-align: center;
+  border-radius: 0;
+}
+
+.tier-kibos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  flex: 1;
+}
+
+.tier-kibo-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 10px 4px 5px;
+  background: #f8fafc;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0;
+  text-decoration: none;
+  color: #0f172a;
+  font-size: 0.87rem;
+  font-weight: 600;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.tier-kibo-item:hover {
+  background: #e0f2fe;
+  border-color: #0369a1;
+  color: #0369a1;
+}
+
+.tier-kibo-avatar {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  border-radius: 0;
+  flex-shrink: 0;
+}
+
+.tier-kibo-extra {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: 2px;
+}
+
+.tier-kibo-extra img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+/* ===================================================================
+   SECTION 2: HOMESTEAD TALENTS
+   =================================================================== */
+.talents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 18px;
+}
+
+.talent-guide-card {
+  background: #ffffff;
+  border: 1px solid var(--border-medium);
+  border-radius: 0;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.talent-card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.talent-card-icon {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  border-radius: 0;
+  background: #f8fafc;
+  border: 1px solid var(--border-subtle);
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.talent-card-title {
+  font-size: 1.08rem;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+.talent-card-orig {
+  font-size: 0.82rem;
+  color: #475569;
+  margin-top: 2px;
+}
+
+.talent-card-desc {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #1e293b;
+}
+
+.talent-kibo-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* ===================================================================
+   SECTION 3: RANCH MATERIALS & DROP RATES
+   =================================================================== */
+.material-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 20px;
+}
+
+.material-guide-card {
+  background: #ffffff;
+  border: 1px solid var(--border-medium);
+  border-radius: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.material-guide-card:hover {
+  border-color: #0369a1;
+  box-shadow: 0 6px 20px -4px rgba(15, 23, 42, 0.08);
+}
+
+.mat-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 12px;
+}
+
+.mat-card-img-wrap {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  background: #f8fafc;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mat-card-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.mat-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.mat-card-info h3 {
+  font-size: 1.18rem;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 4px;
+}
+
+.mat-card-info h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.mat-card-info h3 a:hover {
+  color: #0369a1;
+}
+
+.mat-meta-line {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475569;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mat-meta-cat {
+  color: #0369a1;
+  font-weight: 700;
+}
+
+.mat-producers-header {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 8px;
+}
+
+.mat-kibo-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.mat-kibo-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px 4px 4px;
+  background: #f8fafc;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0;
+  text-decoration: none;
+  color: #0f172a;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.mat-kibo-chip:hover {
+  background: #e0f2fe;
+  border-color: #0369a1;
+  color: #0369a1;
+}
+
+.mat-kibo-avatar {
+  width: 22px;
+  height: 22px;
+  object-fit: cover;
+  border-radius: 0;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.mat-kibo-rate {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #0369a1;
+}
+
+.mat-expand-btn {
+  margin-top: 8px;
+  padding: 6px 14px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #0369a1;
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 3px;
+  cursor: pointer;
+  font-family: inherit;
+  align-self: flex-start;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.mat-expand-btn:hover {
+  background: #e0f2fe;
+  border-color: #0369a1;
+}
+
+.guide-empty-state {
+  padding: 32px 16px;
+  text-align: center;
+  color: #475569;
+  font-size: 0.98rem;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 768px) {
+  .guide-filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .guide-controls-right {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .guide-search-wrap {
+    min-width: 0;
+    width: 100%;
+  }
+  .tier-row {
+    flex-direction: column;
+  }
+  .tier-badge {
+    width: 100%;
+    padding: 6px 10px;
+  }
+  .material-guide-grid,
+  .talents-grid,
+  .top-kibo-grid {
+    grid-template-columns: 1fr;
+  }
+}
