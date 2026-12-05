@@ -320,7 +320,8 @@
     // Screen 2: Base attributes & shared quality tiers
     const baseAttrs = w.base_attributes || [];
     const legacyQualities = w.main_attributes_by_quality || [];
-    const qualities = baseAttrs.length > 0 ? QUALITY_TIERS : legacyQualities;
+    const maxQ = Number(w.max_quality) || 5;
+    const qualities = baseAttrs.length > 0 ? QUALITY_TIERS.filter(q => q.quality_level <= maxQ) : legacyQualities;
     const maxAttrLevel = typeof w.max_level === 'number'
       ? w.max_level
       : (baseAttrs[0] && Array.isArray(baseAttrs[0].levels) ? Math.max(0, baseAttrs[0].levels.length - 1) : 15);

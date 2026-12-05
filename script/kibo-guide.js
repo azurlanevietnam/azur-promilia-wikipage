@@ -93,7 +93,6 @@
       const paths = [
         "../datas/kibo/kibo.json",
         "/datas/kibo/kibo.json",
-        "../data/kibo/kibo.json",
       ];
       for (const url of paths) {
         try {
@@ -388,33 +387,35 @@
             })
             .join("");
 
-          const talentsBlockHtml = talents.length
-            ? `
+          const talentsListHtml = talents.length
+            ? talents
+                .map((t) => {
+                  const lvObj =
+                    (t.levels && t.levels[t.levels.length - 1]) || null;
+                  return `
+                  <li>
+                    <img src="${normalizeAssetPath(t.icon)}" alt="">
+                    <span><strong>${escapeHtml(t.name)}</strong>${lvObj ? `: ${escapeHtml(lvObj.desc)}` : ""}</span>
+                  </li>`;
+                })
+                .join("")
+            : `<li class="no-talents-msg">Kibo này không có Thiên phú gia viên</li>`;
+
+          const talentsBlockHtml = `
               <button type="button" class="kibo-talents-toggle" aria-expanded="false">
                 <span>Thiên phú gia viên</span>
                 <span class="kibo-talents-arrow" aria-hidden="true">▾</span>
               </button>
               <ul class="top-kibo-talents">
-                ${talents
-                  .map((t) => {
-                    const lvObj =
-                      (t.levels && t.levels[t.levels.length - 1]) || null;
-                    return `
-                    <li>
-                      <img src="${normalizeAssetPath(t.icon)}" alt="">
-                      <span><strong>${escapeHtml(t.name)}</strong>${lvObj ? `: ${escapeHtml(lvObj.desc)}` : ""}</span>
-                    </li>`;
-                  })
-                  .join("")}
-              </ul>`
-            : "";
+                ${talentsListHtml}
+              </ul>`;
 
           return `
             <article class="top-kibo-card">
               <div class="top-kibo-head">
                 <img src="${normalizeAssetPath(k.image)}" alt="${escapeHtml(k.name)}" class="top-kibo-img" loading="lazy">
                 <div class="top-kibo-info">
-                  <a href="${getKiboHref(k.id)}" class="top-kibo-name">${escapeHtml(k.name)}</a>
+                  <a href="${getKiboHref(k.id)}" class="top-kibo-name" title="${escapeHtml(k.name)}">${escapeHtml(k.name)}</a>
                   <div class="top-kibo-jobs">${jobsBadges}</div>
                 </div>
               </div>
@@ -499,43 +500,10 @@
           },
         );
 
-        const otherTiersHtml = remainingBrackets
-          .map((br) => {
-            const chipsHtml = br.items
-              .map((ent) => {
-                const k = ent.kibo;
-                const otherJobs = (
-                  (k.homestead && k.homestead.jobs) ||
-                  []
-                ).filter((oj) => oj.id !== job.id);
-                const extraIcons = [
-                  ...otherJobs.map(
-                    (oj) =>
-                      `<img src="${normalizeAssetPath(oj.icon)}" alt="${escapeHtml(oj.name)}" title="${escapeHtml(oj.name)} ${formatScoreRange(oj.score_min, oj.score_max)}">`,
-                  ),
-                  ...((k.homestead && k.homestead.talents) || [])
-                    .slice(0, 1)
-                    .map(
-                      (t) =>
-                        `<img src="${normalizeAssetPath(t.icon)}" alt="${escapeHtml(t.name)}" title="${escapeHtml(t.name)}">`,
-                    ),
-                ].join("");
-                return `
-              <a href="${getKiboHref(k.id)}" class="tier-kibo-item">
-                <img src="${normalizeAssetPath(k.image)}" alt="${escapeHtml(k.name)}" class="tier-kibo-avatar" loading="lazy">
-                <span>${escapeHtml(k.name)}</span>
-                ${extraIcons ? `<span class="tier-kibo-extra">${extraIcons}</span>` : ""}
-              </a>`;
-              })
-              .join("");
-
-            return `
-            <div class="tier-row">
-              <div class="tier-badge">${formatScoreRange(br.score_min, br.score_max)}</div>
-              <div class="tier-kibos">${chipsHtml}</div>
-            </div>`;
-          })
-          .join("");
+        const otherEntries = remainingBrackets.flatMap((br) => br.items);
+        const otherKibosHtml = otherEntries.length
+          ? `<div class="top-kibo-grid other-kibo-grid">${otherEntries.map(renderKiboCard).join("")}</div>`
+          : "";
 
         htmlParts.push(`
           <div class="stat-section" data-stat-id="${job.id}">
@@ -549,10 +517,10 @@
             ${highlightSectionsHtml}
 
             ${
-              otherTiersHtml
+              otherKibosHtml
                 ? `
               <h4 class="tier-sec-title" style="margin-top: 28px;">Các Kibo Khác</h4>
-              <div class="tier-container">${otherTiersHtml}</div>
+              ${otherKibosHtml}
             `
                 : ""
             }

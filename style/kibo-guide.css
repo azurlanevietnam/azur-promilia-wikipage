@@ -354,6 +354,59 @@
   margin-bottom: 26px;
 }
 
+.other-kibo-grid {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.other-kibo-grid .top-kibo-head {
+  gap: 8px;
+  padding: 0 8px 4px 0;
+}
+
+.other-kibo-grid .top-kibo-img {
+  width: 64px;
+  height: 64px;
+}
+
+.other-kibo-grid .top-kibo-info {
+  padding-top: 6px;
+}
+
+.other-kibo-grid .top-kibo-name {
+  font-size: 0.94rem;
+  margin-bottom: 4px;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.other-kibo-grid .top-kibo-jobs {
+  gap: 6px;
+  row-gap: 3px;
+}
+
+.top-kibo-talents li.no-talents-msg {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.other-kibo-grid .mini-job-icon {
+  width: 15px;
+  height: 15px;
+}
+
+.other-kibo-grid .mini-job-score {
+  font-size: 0.78rem;
+}
+
+.other-kibo-grid .kibo-talents-toggle {
+  padding: 5px 10px;
+  font-size: 0.76rem;
+}
+
 .top-kibo-card {
   background: #ffffff;
   border: 1px solid var(--border-medium);
@@ -411,11 +464,11 @@
 
 .top-kibo-jobs {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
+  row-gap: 4px;
   width: 100%;
-  overflow: hidden;
 }
 
 .mini-job-item {

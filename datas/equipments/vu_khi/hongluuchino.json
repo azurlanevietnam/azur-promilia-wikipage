@@ -1,376 +1,377 @@
-﻿{
-    "id":  "hongluuchino",
-    "cbt3_id":  "1372611",
-    "name":  "Hồng Lưu Chi Nộ",
-    "original_name":  "洪流之怒",
-    "item_type":  "Vũ khí (Búa chiến)",
-    "category":  "vu_khi",
-    "profession_id":  0,
-    "profession":  "Toàn chức nghiệp",
-    "base_rarity":  3,
-    "star_count":  4,
-    "max_star_count":  3,
-    "max_stars":  "Có thể thăng 3 sao",
-    "max_level":  12,
-    "image":  "../../../assets/equipment/hongluuchino.png",
-    "rarity_bg_image":  "../../../assets/equipment/hongluuchino_bg.png",
-    "suit":  "Không có bộ trang bị",
-    "suit_id":  "0",
-    "description":  "Một cây búa chiến khổng lồ không rõ người rèn, nghe nói chỉ có người khổng lồ mới có thể vung nó một cách dễ dàng. Tương truyền từng có nhiều người hợp lực cùng nhau thử vung nó, không những chỉ thành công duy nhất một lần, mà sau khi cây búa chạm đất, mảnh đất vốn bình thường xung quanh lại bị một dòng nước vô danh thấm ướt đẫm, bởi thế cây búa này mới được đặt tên là Cơn Thịnh Nộ Của Hồng Lưu (Hồng Lưu Chi Nộ).",
-    "acquisition_sources":  [
-                                "Gia viên - Tiệm rèn",
-                                "Ủy thác - Phù Hộ Lửa Đỏ III",
-                                "Ủy thác - Thủ Hộ Dòng Chảy III",
-                                "Ủy thác - Phù Hộ Lửa Đỏ II",
-                                "Ủy thác - Thủ Hộ Dòng Chảy II"
-                            ],
-    "base_attributes":  [
-                            {
-                                "attribute":  "Trị phá nhẫn",
-                                "is_ratio":  false,
-                                "is_element":  false,
-                                "levels":  [
-                                               30,
-                                               37,
-                                               45,
-                                               52,
-                                               60,
-                                               67,
-                                               75,
-                                               82,
-                                               90,
-                                               98,
-                                               105,
-                                               113,
-                                               120
-                                           ]
-                            },
-                            {
-                                "attribute":  "Tấn công",
-                                "is_ratio":  false,
-                                "is_element":  false,
-                                "levels":  [
-                                               24,
-                                               30,
-                                               36,
-                                               42,
-                                               48,
-                                               54,
-                                               60,
-                                               66,
-                                               72,
-                                               78,
-                                               84,
-                                               90,
-                                               96
-                                           ]
-                            }
-                        ],
-    "star_ascensions":  [
-                            {
-                                "star_level":  "1 sao",
-                                "affix_id":  "kinhquan",
-                                "affix_level":  1,
-                                "upgrade_cost":  [
-                                                     {
-                                                         "material_id":  "hongluuchino",
-                                                         "name":  "Trang bị cùng tên",
-                                                         "quantity":  1
-                                                     },
-                                                     {
-                                                         "material_id":  "uni",
-                                                         "name":  "Uni",
-                                                         "quantity":  9000
-                                                     }
-                                                 ]
-                            },
-                            {
-                                "star_level":  "2 sao",
-                                "affix_id":  "quankich_tangsatthuong",
-                                "affix_level":  1,
-                                "upgrade_cost":  [
-                                                     {
-                                                         "material_id":  "hongluuchino",
-                                                         "name":  "Trang bị cùng tên",
-                                                         "quantity":  2
-                                                     },
-                                                     {
-                                                         "material_id":  "uni",
-                                                         "name":  "Uni",
-                                                         "quantity":  10000
-                                                     }
-                                                 ]
-                            },
-                            {
-                                "star_level":  "3 sao",
-                                "affix_id":  "kinhquan",
-                                "affix_level":  2,
-                                "upgrade_cost":  [
-                                                     {
-                                                         "material_id":  "hongluuchino",
-                                                         "name":  "Trang bị cùng tên",
-                                                         "quantity":  2
-                                                     },
-                                                     {
-                                                         "material_id":  "uni",
-                                                         "name":  "Uni",
-                                                         "quantity":  11000
-                                                     }
-                                                 ]
-                            }
-                        ],
-    "enhancement_materials":  [
-                                  {
-                                      "stage":  "+0 → +1",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuyphothong",
-                                                            "quantity":  2
-                                                        },
-                                                        {
-                                                            "material_id":  "ngungchatnguyento",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  100
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  500
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+1 → +2",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuyphothong",
-                                                            "quantity":  4
-                                                        },
-                                                        {
-                                                            "material_id":  "ngungchatnguyento",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  100
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  1000
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+2 → +3",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuyphothong",
-                                                            "quantity":  8
-                                                        },
-                                                        {
-                                                            "material_id":  "ngungchatnguyento",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  100
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  1500
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+3 → +4",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuyngungtu",
-                                                            "quantity":  2
-                                                        },
-                                                        {
-                                                            "material_id":  "thotrenhoidat",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  200
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  2000
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+4 → +5",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuyngungtu",
-                                                            "quantity":  4
-                                                        },
-                                                        {
-                                                            "material_id":  "thotrenhoidat",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  200
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  3000
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+5 → +6",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuyngungtu",
-                                                            "quantity":  8
-                                                        },
-                                                        {
-                                                            "material_id":  "thotrenhoidat",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  200
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  4000
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+6 → +7",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuycuontrao",
-                                                            "quantity":  2
-                                                        },
-                                                        {
-                                                            "material_id":  "longvubansac",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  400
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  5000
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+7 → +8",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuycuontrao",
-                                                            "quantity":  4
-                                                        },
-                                                        {
-                                                            "material_id":  "longvubansac",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  400
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  6000
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+8 → +9",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuycuontrao",
-                                                            "quantity":  8
-                                                        },
-                                                        {
-                                                            "material_id":  "longvubansac",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  400
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  7000
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+9 → +10",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuyanhsang",
-                                                            "quantity":  2
-                                                        },
-                                                        {
-                                                            "material_id":  "catbanthan",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  600
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  8000
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+10 → +11",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuyanhsang",
-                                                            "quantity":  4
-                                                        },
-                                                        {
-                                                            "material_id":  "laphongmach",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  600
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  9000
-                                                        }
-                                                    ]
-                                  },
-                                  {
-                                      "stage":  "+11 → +12",
-                                      "materials":  [
-                                                        {
-                                                            "material_id":  "linhtuyanhsang",
-                                                            "quantity":  8
-                                                        },
-                                                        {
-                                                            "material_id":  "moysacnhon",
-                                                            "quantity":  24
-                                                        },
-                                                        {
-                                                            "material_id":  "vihatnguyentothuy",
-                                                            "quantity":  600
-                                                        },
-                                                        {
-                                                            "material_id":  "uni",
-                                                            "quantity":  10000
-                                                        }
-                                                    ]
-                                  }
-                              ]
+{
+    "id": "hongluuchino",
+    "cbt3_id": "1372611",
+    "name": "Hồng Lưu Chi Nộ",
+    "original_name": "洪流之怒",
+    "item_type": "Vũ khí (Búa chiến)",
+    "category": "vu_khi",
+    "profession_id": 0,
+    "profession": "Toàn chức nghiệp",
+    "base_rarity": 3,
+    "star_count": 4,
+    "max_star_count": 3,
+    "max_stars": "Có thể thăng 3 sao",
+    "max_level": 12,
+    "image": "../../../assets/equipment/hongluuchino.png",
+    "rarity_bg_image": "../../../assets/equipment/hongluuchino_bg.png",
+    "suit": "Không có bộ trang bị",
+    "suit_id": "0",
+    "description": "Một cây búa chiến khổng lồ không rõ người rèn, nghe nói chỉ có người khổng lồ mới có thể vung nó một cách dễ dàng. Tương truyền từng có nhiều người hợp lực cùng nhau thử vung nó, không những chỉ thành công duy nhất một lần, mà sau khi cây búa chạm đất, mảnh đất vốn bình thường xung quanh lại bị một dòng nước vô danh thấm ướt đẫm, bởi thế cây búa này mới được đặt tên là Cơn Thịnh Nộ Của Hồng Lưu (Hồng Lưu Chi Nộ).",
+    "acquisition_sources": [
+        "Gia viên - Tiệm rèn",
+        "Ủy thác - Phù Hộ Lửa Đỏ III",
+        "Ủy thác - Biên Thùy Đầm Lầy III",
+        "Ủy thác - Phù Hộ Lửa Đỏ II",
+        "Ủy thác - Biên Thùy Đầm Lầy II"
+    ],
+    "base_attributes": [
+        {
+            "attribute": "Tấn công",
+            "is_ratio": true,
+            "is_element": false,
+            "levels": [
+                250,
+                320,
+                380,
+                445,
+                505,
+                570,
+                630,
+                695,
+                755,
+                820,
+                885,
+                945,
+                1005
+            ]
+        },
+        {
+            "attribute": "Tấn công",
+            "is_ratio": false,
+            "is_element": false,
+            "levels": [
+                33,
+                41,
+                50,
+                58,
+                67,
+                75,
+                83,
+                92,
+                100,
+                108,
+                117,
+                125,
+                134
+            ]
+        }
+    ],
+    "star_ascensions": [
+        {
+            "star_level": "1 sao",
+            "affix_id": "kinhquan",
+            "affix_level": 1,
+            "upgrade_cost": [
+                {
+                    "material_id": "hongluuchino",
+                    "name": "Trang bị cùng tên",
+                    "quantity": 1
+                },
+                {
+                    "material_id": "uni",
+                    "name": "Uni",
+                    "quantity": 9000
+                }
+            ]
+        },
+        {
+            "star_level": "2 sao",
+            "affix_id": "quankich_tangsatthuong",
+            "affix_level": 1,
+            "upgrade_cost": [
+                {
+                    "material_id": "hongluuchino",
+                    "name": "Trang bị cùng tên",
+                    "quantity": 2
+                },
+                {
+                    "material_id": "uni",
+                    "name": "Uni",
+                    "quantity": 10000
+                }
+            ]
+        },
+        {
+            "star_level": "3 sao",
+            "affix_id": "kinhquan",
+            "affix_level": 2,
+            "upgrade_cost": [
+                {
+                    "material_id": "hongluuchino",
+                    "name": "Trang bị cùng tên",
+                    "quantity": 2
+                },
+                {
+                    "material_id": "uni",
+                    "name": "Uni",
+                    "quantity": 11000
+                }
+            ]
+        }
+    ],
+    "enhancement_materials": [
+        {
+            "stage": "+0 → +1",
+            "materials": [
+                {
+                    "material_id": "linhtuyphothong",
+                    "quantity": 2
+                },
+                {
+                    "material_id": "longtominmang",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 100
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 500
+                }
+            ]
+        },
+        {
+            "stage": "+1 → +2",
+            "materials": [
+                {
+                    "material_id": "linhtuyphothong",
+                    "quantity": 4
+                },
+                {
+                    "material_id": "longtominmang",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 100
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 1000
+                }
+            ]
+        },
+        {
+            "stage": "+2 → +3",
+            "materials": [
+                {
+                    "material_id": "linhtuyphothong",
+                    "quantity": 8
+                },
+                {
+                    "material_id": "longtominmang",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 100
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 1500
+                }
+            ]
+        },
+        {
+            "stage": "+3 → +4",
+            "materials": [
+                {
+                    "material_id": "linhtuyngungtu",
+                    "quantity": 2
+                },
+                {
+                    "material_id": "longtominmang",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 200
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 2000
+                }
+            ]
+        },
+        {
+            "stage": "+4 → +5",
+            "materials": [
+                {
+                    "material_id": "linhtuyngungtu",
+                    "quantity": 4
+                },
+                {
+                    "material_id": "longtominmang",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 200
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 3000
+                }
+            ]
+        },
+        {
+            "stage": "+5 → +6",
+            "materials": [
+                {
+                    "material_id": "linhtuyngungtu",
+                    "quantity": 8
+                },
+                {
+                    "material_id": "longtominmang",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 200
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 4000
+                }
+            ]
+        },
+        {
+            "stage": "+6 → +7",
+            "materials": [
+                {
+                    "material_id": "linhtuycuontrao",
+                    "quantity": 2
+                },
+                {
+                    "material_id": "longtominmang",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 400
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 5000
+                }
+            ]
+        },
+        {
+            "stage": "+7 → +8",
+            "materials": [
+                {
+                    "material_id": "linhtuycuontrao",
+                    "quantity": 4
+                },
+                {
+                    "material_id": "longtominmang",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 400
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 6000
+                }
+            ]
+        },
+        {
+            "stage": "+8 → +9",
+            "materials": [
+                {
+                    "material_id": "linhtuycuontrao",
+                    "quantity": 8
+                },
+                {
+                    "material_id": "longtominmang",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 400
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 7000
+                }
+            ]
+        },
+        {
+            "stage": "+9 → +10",
+            "materials": [
+                {
+                    "material_id": "linhtuyanhsang",
+                    "quantity": 2
+                },
+                {
+                    "material_id": "sunglinhthu",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 600
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 8000
+                }
+            ]
+        },
+        {
+            "stage": "+10 → +11",
+            "materials": [
+                {
+                    "material_id": "linhtuyanhsang",
+                    "quantity": 4
+                },
+                {
+                    "material_id": "sunglinhthu",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 600
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 9000
+                }
+            ]
+        },
+        {
+            "stage": "+11 → +12",
+            "materials": [
+                {
+                    "material_id": "linhtuyanhsang",
+                    "quantity": 8
+                },
+                {
+                    "material_id": "sunglinhthu",
+                    "quantity": 24
+                },
+                {
+                    "material_id": "vihatnguyentothuy",
+                    "quantity": 600
+                },
+                {
+                    "material_id": "uni",
+                    "quantity": 10000
+                }
+            ]
+        }
+    ],
+    "max_quality": 5
 }
