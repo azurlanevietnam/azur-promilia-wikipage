@@ -313,16 +313,91 @@
     // Skills
     const skillsHtml = (kibo.skills || []).map((sk, idx) => renderSkillCard(sk, idx, rel)).join('');
 
-    // Homestead & Drops
-    const jobsText = (kibo.homestead_jobs && kibo.homestead_jobs.length)
-      ? kibo.homestead_jobs.join(' · ')
-      : 'Chưa cập nhật';
-    const traitsText = (kibo.features && kibo.features.length)
-      ? kibo.features.join(' · ')
-      : 'Không';
-    const dropsHtml = (kibo.drop_materials || []).length
-      ? kibo.drop_materials.map(m => renderMaterialCard(m, rel, pagesRel)).join('')
-      : '<div class="kibo-empty-note">Chưa có dữ liệu nguyên liệu rơi.</div>';
+    // Homestead & Ranch Products
+    function formatCycleDuration(sec) {
+      const s = Number(sec);
+      if (!s || Number.isNaN(s)) return '—';
+      const mins = Math.floor(s / 60);
+      const rem = s % 60;
+      if (mins > 0 && rem > 0) return `${mins} phút ${rem} giây`;
+      if (mins > 0) return `${mins} phút`;
+      return `${s} giây`;
+    }
+
+    const hs = kibo.homestead || {};
+    const jobsList = (hs.jobs && hs.jobs.length) ? hs.jobs : [];
+    const jobsHtml = jobsList.length
+      ? `<div class="kibo-jobs-list">
+          ${jobsList.map(j => {
+            const scoreStr = (j.score_min !== undefined && j.score_max !== undefined)
+              ? (j.score_min === j.score_max ? `${j.score_min}` : `${j.score_min} – ${j.score_max}`)
+              : '—';
+            return `
+              <div class="kibo-job-item">
+                <img src="${rel}assets/kibo/jobs/${j.id}.png" alt="${j.name}" class="kibo-job-icon">
+                <span class="kibo-job-name">${j.name}</span>
+                <span class="kibo-job-score">${scoreStr}</span>
+              </div>`;
+          }).join('')}
+        </div>`
+      : (kibo.homestead_jobs && kibo.homestead_jobs.length ? kibo.homestead_jobs.join(' · ') : 'Chưa cập nhật');
+
+    const talentsList = (hs.talents && hs.talents.length) ? hs.talents : [];
+    const talentsHtml = talentsList.length
+      ? `<div class="kibo-hs-talents">
+          ${talentsList.map(t => `
+            <div class="kibo-hs-talent-item">
+              <div class="kibo-hs-talent-name">${t.name}</div>
+              ${(t.levels && t.levels.length) ? `
+                <div class="kibo-hs-talent-levels">
+                  ${t.levels.map(lv => `<div class="kibo-hs-talent-lv"><strong>Lv.${lv.level}:</strong> ${lv.desc}</div>`).join('')}
+                </div>` : ''}
+            </div>
+          `).join('')}
+        </div>`
+      : ((kibo.features && kibo.features.length) ? kibo.features.join(' · ') : 'Không');
+
+    const ranchDrops = (hs.ranch_drops && hs.ranch_drops.length) ? hs.ranch_drops : [];
+    const ranchHtml = ranchDrops.length
+      ? `<table class="attr-table kibo-ranch-table">
+          <thead>
+            <tr>
+              <th>Sản Phẩm</th>
+              <th>Số Lượng / Lượt</th>
+              <th>Thời Gian / Lượt</th>
+              <th>Sản Lượng / Ngày</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${ranchDrops.map(r => {
+              const qtyStr = (r.qty_min !== undefined && r.qty_max !== undefined)
+                ? (r.qty_min === r.qty_max ? `${r.qty_min}` : `${r.qty_min} – ${r.qty_max}`)
+                : '—';
+              const cycleStr = formatCycleDuration(r.interval_s || hs.production_cycle_s);
+              const perDayStr = r.expected_per_day !== undefined ? `${r.expected_per_day}` : '—';
+              const matLink = r.linkable !== false ? `${pagesRel}materials/${r.mat_id}.html` : '';
+              const itemCell = matLink
+                ? `<a href="${matLink}" class="kibo-ranch-item-link">
+                     <img src="${rel}assets/materials/${r.mat_id}.png" alt="${r.name}" class="kibo-ranch-icon">
+                     <span>${r.name}</span>
+                   </a>`
+                : `<div class="kibo-ranch-item-link">
+                     <img src="${rel}assets/materials/${r.mat_id}.png" alt="${r.name}" class="kibo-ranch-icon">
+                     <span>${r.name}</span>
+                   </div>`;
+              return `
+                <tr>
+                  <td>${itemCell}</td>
+                  <td>${qtyStr}</td>
+                  <td>${cycleStr}</td>
+                  <td><strong>${perDayStr}</strong></td>
+                </tr>`;
+            }).join('')}
+          </tbody>
+        </table>`
+      : ((kibo.drop_materials || []).length
+          ? `<div class="enhance-mats-grid">${kibo.drop_materials.map(m => renderMaterialCard(m, rel, pagesRel)).join('')}</div>`
+          : '<div class="kibo-empty-note">Chưa có dữ liệu sản phẩm trang trại.</div>');
 
     // Yuanmai section
     const yuanmaiScreenHtml = hasYuanmai ? `
@@ -451,20 +526,18 @@
 
           <div class="screen-meta-grid">
             <div class="screen-meta-box">
-              <div class="meta-k">Công việc Gia Viên</div>
-              <div class="meta-v">${jobsText}</div>
+              <div class="meta-k">Nghề Nghiệp Gia Viên</div>
+              <div class="meta-v">${jobsHtml}</div>
             </div>
             <div class="screen-meta-box">
-              <div class="meta-k">Đặc trưng</div>
-              <div class="meta-v">${traitsText}</div>
+              <div class="meta-k">Thiên Phú Gia Viên</div>
+              <div class="meta-v">${talentsHtml}</div>
             </div>
           </div>
 
           <div class="kibo-drops-block">
-            <h3 class="kibo-sub-heading">Nguyên Liệu Rơi</h3>
-            <div class="enhance-mats-grid">
-              ${dropsHtml}
-            </div>
+            <h3 class="kibo-sub-heading">Sản Phẩm Trang Trại</h3>
+            ${ranchHtml}
           </div>
         </section>
 

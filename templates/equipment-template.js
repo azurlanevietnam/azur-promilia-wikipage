@@ -2,7 +2,7 @@
  * MASTER TEMPLATE: Equipment Detail View
  * Azur Promilia Wiki
  * 
- * Dynamically fetches equipment data from datas/equipments/vu_khi/{id}.json
+ * Dynamically fetches equipment data from data/equipments/vu_khi/{id}.json
  * and renders the complete Fincantieri FREMM EVO layout with authentic styling.
  */
 (function() {
@@ -61,7 +61,7 @@
     }
     if (window.location.protocol !== 'file:') {
       try {
-        const res = await fetch(`${rel}datas/materials/materials.json`);
+        const res = await fetch(`${rel}data/materials/materials.json`);
         if (res.ok) {
           const data = await res.json();
           Object.assign(KNOWN_MATERIALS, data);
@@ -162,7 +162,7 @@
     }
     if (window.location.protocol !== 'file:') {
       try {
-        const res = await fetch(`${rel}datas/equipments/affixes.json`);
+        const res = await fetch(`${rel}data/equipments/affixes.json`);
         if (res.ok) {
           AFFIXES_DB = await res.json();
           return;
@@ -170,7 +170,7 @@
       } catch (e) {}
     }
     try {
-      await loadScript(`${rel}datas/equipments/affixes.js`);
+      await loadScript(`${rel}data/equipments/affixes.js`);
       if (window.AZUR_EQUIPMENT_AFFIXES) {
         AFFIXES_DB = window.AZUR_EQUIPMENT_AFFIXES;
       }
@@ -262,12 +262,12 @@
     if (window.location.protocol !== 'file:') {
       for (const c of catList) {
         try {
-          const res = await fetch(`${rel}datas/equipments/${c}/${itemId}.json`);
+          const res = await fetch(`${rel}data/equipments/${c}/${itemId}.json`);
           if (res.ok) return await res.json();
         } catch (e) {}
       }
       try {
-        const res = await fetch(`${rel}datas/equipments/equipments.json`);
+        const res = await fetch(`${rel}data/equipments/equipments.json`);
         if (res.ok) {
           const all = await res.json();
           const list = Array.isArray(all) ? all : (all.value || []);
@@ -287,7 +287,7 @@
     }
 
     try {
-      await loadScript(`${rel}datas/bundle.js`);
+      await loadScript(`${rel}data/bundle.js`);
       if (window.AZUR_DATA && window.AZUR_DATA.weapons) {
         if (Array.isArray(window.AZUR_DATA.weapons)) {
           return window.AZUR_DATA.weapons.find(w => w.id === itemId);

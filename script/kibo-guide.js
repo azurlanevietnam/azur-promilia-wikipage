@@ -13,11 +13,19 @@
 
   const TALENT_JOB_AFFINITY = {
     熔炼天性: ["fire"],
-    小胃口的好帮手: ["fire"],
+    熔炼先锋: ["fire"],
+    小胃口的好帮手: ["fire", "wood"],
     纺织天性: ["handmade", "forge"],
+    纺织先锋: ["handmade", "forge"],
     制革天性: ["handmade", "forge"],
+    制革先锋: ["handmade", "forge"],
     磨制天性: ["handmade"],
+    磨制先锋: ["handmade"],
+    锻造先锋: ["forge"],
     采伐先锋: ["wood"],
+    伐木直觉: ["wood"],
+    种植先锋: ["plant"],
+    浇水先锋: ["water"],
     元素先锋: ["element"],
     提炼天性: ["element"],
     光元素能手: ["element"],
@@ -28,9 +36,12 @@
     火元素能手: ["element"],
     雷元素能手: ["element"],
     风元素能手: ["element"],
+    暗元素能手: ["element"],
     采石先锋: ["mine"],
     采矿先锋: ["mine"],
+    采矿直觉: ["mine"],
     狩猎先锋: ["care"],
+    狩猎直觉: ["care"],
     促进孵化: ["care"],
   };
 
@@ -91,8 +102,8 @@
   async function loadKiboDatabase() {
     if (window.location.protocol !== "file:") {
       const paths = [
-        "../datas/kibo/kibo.json",
-        "/datas/kibo/kibo.json",
+        "../data/kibo/kibo.json",
+        "/data/kibo/kibo.json",
       ];
       for (const url of paths) {
         try {
@@ -104,7 +115,7 @@
       }
     }
     if (window.KIBO_DATA) return window.KIBO_DATA;
-    await loadScript("../datas/kibo/kibo.js");
+    await loadScript("../data/kibo/kibo.js");
     if (window.KIBO_DATA) return window.KIBO_DATA;
     throw new Error("Không thể tải dữ liệu Kibo.");
   }
@@ -112,7 +123,7 @@
   function getTalentCategory(origName) {
     if (origName.endsWith("天性")) return "refund";
     if (origName.endsWith("先锋") || origName === "促进孵化") return "speed";
-    if (origName.endsWith("能手")) return "double";
+    if (origName.endsWith("能手") || origName.endsWith("直觉")) return "double";
     return "utility";
   }
 
@@ -169,12 +180,18 @@
       talents.forEach((t) => {
         const key = t.original_name || t.name;
         if (!talentsMap.has(key)) {
+          const iconPath = t.icon
+            ? normalizeAssetPath(t.icon)
+            : t.labor_id
+              ? `../assets/kibo/jobs/${t.labor_id}.png`
+              : "";
           talentsMap.set(key, {
             key,
             name: t.name,
             original_name: t.original_name,
+            labor_id: t.labor_id || "",
             category: getTalentCategory(t.original_name || ""),
-            icon: normalizeAssetPath(t.icon),
+            icon: iconPath,
             levels: t.levels || [],
             kibos: [],
           });
@@ -184,16 +201,26 @@
 
       drops.forEach((d) => {
         const mKey = d.item_id || d.name;
+        const mRarity = Number(d.rarity) || 1;
+        const mCat =
+          d.category ||
+          (d.linkable === false
+            ? "Nguyên Liệu Đặc Sản"
+            : mRarity >= 3
+              ? "Nguyên Liệu Hiếm"
+              : "Nguyên Liệu Thường");
+        const mCycle = Number(d.interval_s) || Number(cycleS) || 0;
         if (!materialsMap.has(mKey)) {
           materialsMap.set(mKey, {
             item_id: d.item_id,
             mat_id: d.mat_id || null,
+            linkable: d.linkable !== false,
             name: d.name,
             original_name: d.original_name,
-            category: d.category,
-            rarity: Number(d.rarity) || 1,
+            category: mCat,
+            rarity: mRarity,
             icon: normalizeAssetPath(d.icon),
-            cycle_s: cycleS,
+            cycle_s: mCycle,
             qty_min: Number(d.qty_min) || 1,
             qty_max: Number(d.qty_max) || 1,
             producers: [],
@@ -202,6 +229,8 @@
         materialsMap.get(mKey).producers.push({
           kibo: k,
           rate: Number(d.rate) || 0,
+          expected_per_day: Number(d.expected_per_day) || 0,
+          interval_s: mCycle,
           qty_min: Number(d.qty_min) || 1,
           qty_max: Number(d.qty_max) || 1,
         });
@@ -244,12 +273,77 @@
     });
     materialsList.forEach((m) => {
       m.producers.sort((a, b) => {
+        if (b.expected_per_day !== a.expected_per_day)
+          return b.expected_per_day - a.expected_per_day;
         if (b.rate !== a.rate) return b.rate - a.rate;
         return parseNoRank(a.kibo.no) - parseNoRank(b.kibo.no);
       });
     });
 
-    return { orderedJobs, talentsList, materialsList };
+    const RANCH_SELL_PRICES = {
+      trungtuoi: 1,
+      matong: 1,
+      suatuoidamda: 1,
+      dathodiemquang: 10,
+      vayuquang: 3,
+      banhxematvan: 3,
+      dungdichtinhchat: 3,
+      vomemdichchuyen: 3,
+      linhkienhaomon: 3,
+      longtominmang: 3,
+      ngungchatnguyento: 3,
+      thotrenhoidat: 3,
+      longvubansac: 3,
+      mangmonglanquang: 10,
+      tinhhachngunghinh: 10,
+      modongminmang: 10,
+      voxacroirung: 10,
+      loihangdinh: 10,
+      sunglinhthu: 10,
+      catbanthan: 10,
+      laphongmach: 10,
+      moysacnhon: 10,
+    };
+
+    const kiboRanchList = [];
+    kibos.forEach((k) => {
+      const hs = k.homestead || {};
+      const drops = hs.ranch_drops || [];
+      if (!drops.length) return;
+      let totalDailyValue = 0;
+      const mappedDrops = drops.map((d) => {
+        const expDay = Number(d.expected_per_day) || 0;
+        const sellPrice =
+          d.sell_price !== undefined
+            ? Number(d.sell_price)
+            : RANCH_SELL_PRICES[d.mat_id] !== undefined
+              ? RANCH_SELL_PRICES[d.mat_id]
+              : Number(d.rarity) >= 3
+                ? 10
+                : 3;
+        totalDailyValue += expDay * sellPrice;
+        return {
+          ...d,
+          expected_per_day: expDay,
+          sell_price: sellPrice,
+          daily_value: expDay * sellPrice,
+          icon: normalizeAssetPath(d.icon),
+        };
+      });
+      mappedDrops.sort((a, b) => b.daily_value - a.daily_value);
+      kiboRanchList.push({
+        kibo: k,
+        drops: mappedDrops,
+        totalDailyValue,
+      });
+    });
+    kiboRanchList.sort((a, b) => {
+      if (b.totalDailyValue !== a.totalDailyValue)
+        return b.totalDailyValue - a.totalDailyValue;
+      return parseNoRank(a.kibo.no) - parseNoRank(b.kibo.no);
+    });
+
+    return { orderedJobs, talentsList, materialsList, kiboRanchList };
   }
 
   async function initKiboGuide() {
@@ -283,7 +377,9 @@
     let talentQuery = "";
     let activeMatCat = "all";
     let matQuery = "";
+    let activeRanchMode = "product";
     const expandedMats = new Set();
+    const expandedTalents = new Set();
 
     // 1. Render Overview Grid + Job Filter Pills
     function renderOverviewAndJobPills() {
@@ -543,6 +639,15 @@
     });
 
     // 3. Render Homestead Talents Section
+    function getKiboTalentScore(k, t) {
+      const jobs = (k.homestead && k.homestead.jobs) || [];
+      if (t.labor_id) {
+        const matched = jobs.find((j) => j.id === t.labor_id);
+        if (matched) return Number(matched.score_max) || 0;
+      }
+      return Math.max(0, ...jobs.map((j) => Number(j.score_max) || 0));
+    }
+
     function renderTalentsSection() {
       const q = talentQuery.toLowerCase().trim();
       const filtered = model.talentsList.filter((t) => {
@@ -569,7 +674,25 @@
           const lvRow =
             (t.levels || []).find((l) => Number(l.level) === activeTalentLv) ||
             (t.levels && t.levels[t.levels.length - 1]);
-          const kiboChips = t.kibos
+
+          const sortedKibos = [...t.kibos].sort((a, b) => {
+            const sa = getKiboTalentScore(a, t);
+            const sb = getKiboTalentScore(b, t);
+            if (sb !== sa) return sb - sa;
+            return parseNoRank(a.no) - parseNoRank(b.no);
+          });
+
+          const topScore = sortedKibos.length
+            ? getKiboTalentScore(sortedKibos[0], t)
+            : 0;
+          const topKibos = sortedKibos.filter(
+            (k) => getKiboTalentScore(k, t) === topScore,
+          );
+          const isExpanded = expandedTalents.has(t.key) || q.length > 0;
+          const hasMore = sortedKibos.length > topKibos.length;
+          const shownKibos = isExpanded ? sortedKibos : topKibos;
+
+          const kiboChips = shownKibos
             .map((k) => {
               const jobsIcons = ((k.homestead && k.homestead.jobs) || [])
                 .map(
@@ -586,10 +709,19 @@
             })
             .join("");
 
+          const iconHtml = t.icon
+            ? `<img src="${t.icon}" alt="${escapeHtml(t.name)}" class="talent-card-icon" loading="lazy">`
+            : "";
+
+          const expandBtnHtml =
+            hasMore && !q
+              ? `<button type="button" class="mat-expand-btn" data-expand-talent="${escapeHtml(t.key)}">${isExpanded ? "Thu gọn" : "Xem thêm"}</button>`
+              : "";
+
           return `
           <article class="talent-guide-card">
             <div class="talent-card-head">
-              <img src="${t.icon}" alt="${escapeHtml(t.name)}" class="talent-card-icon" loading="lazy">
+              ${iconHtml}
               <div>
                 <h3 class="talent-card-title">${escapeHtml(t.name)}</h3>
                 <div class="talent-card-orig">${escapeHtml(t.original_name)}</div>
@@ -597,14 +729,109 @@
             </div>
             <div class="talent-card-desc">${escapeHtml(lvRow ? lvRow.desc : "")}</div>
             <div class="talent-kibo-list">${kiboChips}</div>
+            ${expandBtnHtml}
           </article>`;
         })
         .join("");
+
+      talentsGrid.querySelectorAll("[data-expand-talent]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const key = btn.dataset.expandTalent;
+          if (expandedTalents.has(key)) expandedTalents.delete(key);
+          else expandedTalents.add(key);
+          renderTalentsSection();
+        });
+      });
     }
 
-    // 4. Render Ranch Materials Section
+    // 4. Render Ranch Materials Section (Theo Sản Phẩm / Theo Kibo)
     function renderMaterialsSection() {
       const q = matQuery.toLowerCase().trim();
+      const matFilterPillsWrap = document.getElementById("mat-filter-pills");
+      if (matFilterPillsWrap) {
+        matFilterPillsWrap.style.display =
+          activeRanchMode === "product" ? "" : "none";
+      }
+
+      if (activeRanchMode === "kibo") {
+        const filteredKibos = model.kiboRanchList.filter((entry) => {
+          if (!q) return true;
+          const k = entry.kibo;
+          const dNames = entry.drops
+            .map((d) => `${d.name} ${d.original_name}`)
+            .join(" ");
+          return `${k.name} ${k.original_name} ${dNames}`
+            .toLowerCase()
+            .includes(q);
+        });
+
+        if (!filteredKibos.length) {
+          matGrid.innerHTML =
+            '<div class="guide-empty-state" style="grid-column:1/-1;">Không tìm thấy Kibo sản xuất phù hợp.</div>';
+          return;
+        }
+
+        matGrid.innerHTML = filteredKibos
+          .map((entry) => {
+            const k = entry.kibo;
+            const dropsHtml = entry.drops
+              .map((d) => {
+                const matHref =
+                  d.mat_id && d.linkable !== false
+                    ? getMaterialHref(d.mat_id)
+                    : "";
+                const rateText = d.expected_per_day
+                  ? `${d.expected_per_day}/ngày`
+                  : `${d.rate || 0}%`;
+                const nameTag = matHref
+                  ? `<a href="${matHref}" class="mat-kibo-chip">
+                       <img src="${d.icon}" alt="${escapeHtml(d.name)}" class="mat-kibo-avatar" loading="lazy">
+                       <span>${escapeHtml(d.name)}</span>
+                       <span class="mat-kibo-rate">${rateText}</span>
+                     </a>`
+                  : `<span class="mat-kibo-chip">
+                       <img src="${d.icon}" alt="${escapeHtml(d.name)}" class="mat-kibo-avatar" loading="lazy">
+                       <span>${escapeHtml(d.name)}</span>
+                       <span class="mat-kibo-rate">${rateText}</span>
+                     </span>`;
+                return nameTag;
+              })
+              .join("");
+
+            const firstCycle = entry.drops[0] && entry.drops[0].interval_s;
+            const cycleMins = firstCycle ? Math.floor(firstCycle / 60) : 0;
+            const cycleRem = firstCycle ? firstCycle % 60 : 0;
+            const cycleText = firstCycle
+              ? cycleMins > 0 && cycleRem === 0
+                ? `Chu kỳ ${cycleMins} phút`
+                : cycleMins > 0
+                  ? `Chu kỳ ${cycleMins} phút ${cycleRem} giây`
+                  : `Chu kỳ ${firstCycle} giây`
+              : "";
+
+            return `
+            <article class="material-guide-card">
+              <div class="mat-card-header">
+                <div class="mat-card-img-wrap">
+                  <img src="${normalizeAssetPath(k.image)}" alt="${escapeHtml(k.name)}" class="mat-card-img" loading="lazy">
+                </div>
+                <div class="mat-card-info">
+                  <h3><a href="${getKiboHref(k.id)}">${escapeHtml(k.name)}</a></h3>
+                  <div class="mat-meta-line">
+                    ${cycleText ? `<span>${escapeHtml(cycleText)}</span>` : ""}
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="mat-producers-header">Sản Phẩm Trang Trại</div>
+                <div class="mat-kibo-list">${dropsHtml}</div>
+              </div>
+            </article>`;
+          })
+          .join("");
+        return;
+      }
+
       const filtered = model.materialsList.filter((m) => {
         if (activeMatCat !== "all" && m.category !== activeMatCat) return false;
         if (!q) return true;
@@ -632,22 +859,34 @@
             : m.producers.slice(0, limit);
           const hasMore = m.producers.length > limit;
 
-          const titleHtml = m.mat_id
-            ? `<a href="${getMaterialHref(m.mat_id)}">${escapeHtml(m.name)}</a>`
-            : escapeHtml(m.name);
+          const titleHtml =
+            m.mat_id && m.linkable !== false
+              ? `<a href="${getMaterialHref(m.mat_id)}">${escapeHtml(m.name)}</a>`
+              : escapeHtml(m.name);
 
-          const cycleText = m.cycle_s ? `Chu kỳ ${m.cycle_s}s` : "";
+          const cycleMins = m.cycle_s ? Math.floor(m.cycle_s / 60) : 0;
+          const cycleRem = m.cycle_s ? m.cycle_s % 60 : 0;
+          const cycleText = m.cycle_s
+            ? cycleMins > 0 && cycleRem === 0
+              ? `Chu kỳ ${cycleMins} phút`
+              : cycleMins > 0
+                ? `Chu kỳ ${cycleMins} phút ${cycleRem} giây`
+                : `Chu kỳ ${m.cycle_s} giây`
+            : "";
           const qtyText = `Số lượng ${formatQtyRange(m.qty_min, m.qty_max)}`;
 
           const chipsHtml = shownProducers
-            .map(
-              (p) => `
+            .map((p) => {
+              const rateBadge = p.expected_per_day
+                ? `${p.expected_per_day}/ngày`
+                : `${p.rate}%`;
+              return `
           <a href="${getKiboHref(p.kibo.id)}" class="mat-kibo-chip">
             <img src="${normalizeAssetPath(p.kibo.image)}" alt="${escapeHtml(p.kibo.name)}" class="mat-kibo-avatar" loading="lazy">
             <span>${escapeHtml(p.kibo.name)}</span>
-            <span class="mat-kibo-rate">${p.rate}%</span>
-          </a>`,
-            )
+            <span class="mat-kibo-rate">${rateBadge}</span>
+          </a>`;
+            })
             .join("");
 
           const expandBtnHtml =
@@ -671,7 +910,7 @@
               </div>
             </div>
             <div>
-              <div class="mat-producers-header">Kibo Sản Xuất Theo Tỉ Lệ Rơi</div>
+              <div class="mat-producers-header">Kibo Sản Xuất Theo Sản Lượng / Ngày</div>
               <div class="mat-kibo-list">${chipsHtml}</div>
               ${expandBtnHtml}
             </div>
@@ -725,6 +964,19 @@
       talentQuery = e.target.value;
       renderTalentsSection();
     });
+
+    document
+      .querySelectorAll("#ranch-mode-tabs .filter-pill")
+      .forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeRanchMode = btn.dataset.rmode || "product";
+          document
+            .querySelectorAll("#ranch-mode-tabs .filter-pill")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderMaterialsSection();
+        });
+      });
 
     document
       .querySelectorAll("#mat-filter-pills .filter-pill")

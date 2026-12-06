@@ -2,7 +2,7 @@
  * MASTER TEMPLATE: Material Detail View
  * Azur Promilia Wiki
  * 
- * Dynamically fetches material data from datas/materials/materials.json and bundle.js
+ * Dynamically fetches material data from data/materials/materials.json and bundle.js
  * and renders the complete Fincantieri FREMM EVO layout with authentic styling.
  */
 (function() {
@@ -82,7 +82,7 @@
     }
     if (window.location.protocol !== 'file:') {
       try {
-        const res = await fetch(`${rel}datas/materials/materials.json`);
+        const res = await fetch(`${rel}data/materials/materials.json`);
         if (res.ok) {
           const mats = await res.json();
           if (mats[itemId]) return mats[itemId];
@@ -97,7 +97,7 @@
     }
 
     try {
-      await loadScript(`${rel}datas/bundle.js`);
+      await loadScript(`${rel}data/bundle.js`);
       if (window.AZUR_DATA && window.AZUR_DATA.materials && window.AZUR_DATA.materials[itemId]) {
         return window.AZUR_DATA.materials[itemId];
       }
@@ -116,7 +116,7 @@
     } else {
       if (window.location.protocol !== 'file:') {
         try {
-          const res = await fetch(`${rel}datas/equipments/equipments.json`);
+          const res = await fetch(`${rel}data/equipments/equipments.json`);
           if (res.ok) {
             allEquips = await res.json();
           }
@@ -130,7 +130,7 @@
       }
       if (allEquips.length === 0) {
         try {
-          await loadScript(`${rel}datas/bundle.js`);
+          await loadScript(`${rel}data/bundle.js`);
           if (window.AZUR_DATA && window.AZUR_DATA.equipments) {
             allEquips = Array.isArray(window.AZUR_DATA.equipments) ? window.AZUR_DATA.equipments : Object.values(window.AZUR_DATA.equipments);
           } else if (window.AZUR_DATA && window.AZUR_DATA.weapons) {
@@ -286,7 +286,12 @@
                   <div class="meta-k">Độ hiếm</div>
                   <div class="meta-v ${rarityInfo.cls}">${rarityInfo.name}</div>
                 </div>
-                <div class="screen-meta-box" style="grid-column: span 2;">
+                ${m.sell_price !== undefined ? `
+                <div class="screen-meta-box">
+                  <div class="meta-k">Giá bán</div>
+                  <div class="meta-v">${m.sell_price} Uni</div>
+                </div>` : ''}
+                <div class="screen-meta-box" style="${m.sell_price !== undefined ? '' : 'grid-column: span 2;'}">
                   <div class="meta-k">Giới thiệu</div>
                   <div class="meta-v" title="${introText}">${introText}</div>
                 </div>

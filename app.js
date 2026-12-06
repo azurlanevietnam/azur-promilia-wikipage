@@ -5,7 +5,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   // Ensure data exists
   if (!window.AZUR_DATA) {
-    console.error('AZUR_DATA not found. Please check datas/bundle.js');
+    console.error('AZUR_DATA not found. Please check data/bundle.js');
     return;
   }
 

@@ -14693,3 +14693,83 @@ img,
 
 
 
+
+/* Kibo Homestead & Ranch Products (Zero-radius, seamless) */
+.kibo-jobs-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.kibo-job-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border: 1px solid var(--border-subtle, #e2e8f0);
+  background: transparent;
+  border-radius: 0;
+}
+
+.kibo-job-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.kibo-job-name {
+  font-weight: 600;
+  color: var(--text-main, #0f172a);
+}
+
+.kibo-job-score {
+  font-size: 0.85em;
+  font-weight: 700;
+  color: var(--accent-azure, #0369a1);
+}
+
+.kibo-hs-talents {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.kibo-hs-talent-name {
+  font-weight: 700;
+  color: var(--text-main, #0f172a);
+  margin-bottom: 4px;
+}
+
+.kibo-hs-talent-levels {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.88em;
+  color: var(--text-muted, #475569);
+}
+
+.kibo-ranch-table {
+  width: 100%;
+  border-radius: 0;
+}
+
+.kibo-ranch-item-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a.kibo-ranch-item-link:hover {
+  color: var(--accent-azure, #0369a1);
+}
+
+.kibo-ranch-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 0;
+}
