@@ -69,6 +69,8 @@
             class="fremm-gauge-item is-future"
             data-index="2"
             data-target="sec-talents"
+            style="display: none;"
+            hidden
           >
             <span class="fremm-item-dash"></span>
             <span class="fremm-item-label">THIÊN PHÚ GIA VIÊN</span>
@@ -128,8 +130,8 @@
         <div class="stat-sections-container" id="stat-container"></div>
       </section>
 
-      <!-- SECTION 2: HOMESTEAD TALENTS -->
-      <section id="sec-talents" class="guide-section-block detail-screen">
+      <!-- SECTION 2: HOMESTEAD TALENTS (TEMPORARILY HIDDEN) -->
+      <section id="sec-talents" class="guide-section-block detail-screen" style="display: none;" hidden>
         <div class="guide-section-header">
           <h2 class="guide-section-title">Thiên Phú Gia Viên</h2>
         </div>
@@ -188,6 +190,7 @@
         <div class="guide-subtabs" id="ranch-mode-tabs" style="display:flex; gap:8px; margin-bottom:14px;">
           <button type="button" class="filter-pill active" data-rmode="product">Theo Sản Phẩm</button>
           <button type="button" class="filter-pill" data-rmode="kibo">Theo Kibo</button>
+          <button type="button" class="filter-pill" data-rmode="recommended">Danh Sách Kibo Đề Xuất</button>
         </div>
 
         <div class="guide-filter-bar">

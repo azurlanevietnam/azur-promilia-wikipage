@@ -343,7 +343,111 @@
       return parseNoRank(a.kibo.no) - parseNoRank(b.kibo.no);
     });
 
-    return { orderedJobs, talentsList, materialsList, kiboRanchList };
+    const recommendedKiboRanchList = buildRecommendedKiboRanchList(
+      materialsList,
+      kiboRanchList,
+    );
+
+    return {
+      orderedJobs,
+      talentsList,
+      materialsList,
+      kiboRanchList,
+      recommendedKiboRanchList,
+    };
+  }
+
+  function buildRecommendedKiboRanchList(materialsList, kiboRanchList) {
+    const TARGET_SLOTS = 36;
+    const MIN_PER_MATERIAL = 2;
+    if (!kiboRanchList.length) return [];
+
+    const coverage = new Map();
+    const selected = [];
+
+    // 1. Cover every material with at least 2 highest-yield Kibos
+    materialsList.forEach((m) => {
+      const matKey = m.mat_id || m.name;
+      while (
+        (coverage.get(matKey) || 0) < MIN_PER_MATERIAL &&
+        selected.length < TARGET_SLOTS
+      ) {
+        let bestEntry = null;
+        let bestYield = -1;
+        for (const entry of kiboRanchList) {
+          const drop = entry.drops.find(
+            (d) => (d.mat_id || d.name) === matKey,
+          );
+          if (!drop) continue;
+          const yieldVal = Number(drop.expected_per_day) || 0;
+          if (
+            yieldVal > bestYield ||
+            (yieldVal === bestYield &&
+              bestEntry &&
+              entry.totalDailyValue > bestEntry.totalDailyValue)
+          ) {
+            bestYield = yieldVal;
+            bestEntry = entry;
+          }
+        }
+        if (!bestEntry) break;
+        selected.push(bestEntry);
+        bestEntry.drops.forEach((d) => {
+          const dKey = d.mat_id || d.name;
+          coverage.set(dKey, (coverage.get(dKey) || 0) + 1);
+        });
+      }
+    });
+
+    // 2. Fill remaining slots evenly across top daily-value Kibos from different material groups
+    if (selected.length < TARGET_SLOTS) {
+      const maxDailyValue = kiboRanchList[0].totalDailyValue;
+      const topKibos = kiboRanchList.filter(
+        (e) => Math.abs(e.totalDailyValue - maxDailyValue) < 1e-6,
+      );
+      const groupMap = new Map();
+      topKibos.forEach((entry) => {
+        const primaryDrop = entry.drops[0];
+        const groupKey = primaryDrop
+          ? primaryDrop.mat_id || primaryDrop.name
+          : entry.kibo.id;
+        if (!groupMap.has(groupKey)) groupMap.set(groupKey, []);
+        groupMap.get(groupKey).push(entry);
+      });
+
+      const groups = Array.from(groupMap.values());
+      const roundRobinTop = [];
+      let added = true;
+      let idx = 0;
+      while (added) {
+        added = false;
+        for (const g of groups) {
+          if (idx < g.length) {
+            roundRobinTop.push(g[idx]);
+            added = true;
+          }
+        }
+        idx += 1;
+      }
+
+      let rrIdx = 0;
+      while (selected.length < TARGET_SLOTS && roundRobinTop.length) {
+        selected.push(roundRobinTop[rrIdx % roundRobinTop.length]);
+        rrIdx += 1;
+      }
+    }
+
+    // Aggregate counts per Kibo
+    const countMap = new Map();
+    selected.forEach((entry) => {
+      const id = entry.kibo.id;
+      if (!countMap.has(id)) {
+        countMap.set(id, { entry, count: 0 });
+      }
+      countMap.get(id).count += 1;
+    });
+
+    return Array.from(countMap.values());
   }
 
   async function initKiboGuide() {
@@ -378,6 +482,7 @@
     let activeMatCat = "all";
     let matQuery = "";
     let activeRanchMode = "product";
+    let kiboRanchPage = 1;
     const expandedMats = new Set();
     const expandedTalents = new Set();
 
@@ -753,6 +858,82 @@
           activeRanchMode === "product" ? "" : "none";
       }
 
+      function renderKiboRanchCard(entry, recommendedCount) {
+        const k = entry.kibo;
+        const dropsHtml = entry.drops
+          .map((d) => {
+            const matHref =
+              d.mat_id && d.linkable !== false
+                ? getMaterialHref(d.mat_id)
+                : "";
+            const rateText = d.expected_per_day
+              ? `${d.expected_per_day}/ngày`
+              : `${d.rate || 0}%`;
+            return matHref
+              ? `<a href="${matHref}" class="mat-kibo-chip">
+                   <img src="${d.icon}" alt="${escapeHtml(d.name)}" class="mat-kibo-avatar" loading="lazy">
+                   <span>${escapeHtml(d.name)}</span>
+                   <span class="mat-kibo-rate">${rateText}</span>
+                 </a>`
+              : `<span class="mat-kibo-chip">
+                   <img src="${d.icon}" alt="${escapeHtml(d.name)}" class="mat-kibo-avatar" loading="lazy">
+                   <span>${escapeHtml(d.name)}</span>
+                   <span class="mat-kibo-rate">${rateText}</span>
+                 </span>`;
+          })
+          .join("");
+
+        const dailyValueText = `Giá trị sản lượng theo ngày: ${entry.totalDailyValue.toLocaleString("vi-VN")}`;
+        const countLine =
+          recommendedCount > 0
+            ? `<span>Số lượng đề xuất: ${recommendedCount}</span>`
+            : "";
+
+        return `
+        <article class="material-guide-card">
+          <div class="mat-card-header">
+            <div class="mat-card-img-wrap">
+              <img src="${normalizeAssetPath(k.image)}" alt="${escapeHtml(k.name)}" class="mat-card-img" loading="lazy">
+            </div>
+            <div class="mat-card-info">
+              <h3><a href="${getKiboHref(k.id)}">${escapeHtml(k.name)}</a></h3>
+              <div class="mat-meta-line">
+                <span>${escapeHtml(dailyValueText)}</span>
+                ${countLine}
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="mat-producers-header">Sản Phẩm Trang Trại</div>
+            <div class="mat-kibo-list">${dropsHtml}</div>
+          </div>
+        </article>`;
+      }
+
+      if (activeRanchMode === "recommended") {
+        const filteredRec = model.recommendedKiboRanchList.filter(({ entry }) => {
+          if (!q) return true;
+          const k = entry.kibo;
+          const dNames = entry.drops
+            .map((d) => `${d.name} ${d.original_name}`)
+            .join(" ");
+          return `${k.name} ${k.original_name} ${dNames}`
+            .toLowerCase()
+            .includes(q);
+        });
+
+        if (!filteredRec.length) {
+          matGrid.innerHTML =
+            '<div class="guide-empty-state" style="grid-column:1/-1;">Không tìm thấy Kibo đề xuất phù hợp.</div>';
+          return;
+        }
+
+        matGrid.innerHTML = filteredRec
+          .map(({ entry, count }) => renderKiboRanchCard(entry, count))
+          .join("");
+        return;
+      }
+
       if (activeRanchMode === "kibo") {
         const filteredKibos = model.kiboRanchList.filter((entry) => {
           if (!q) return true;
@@ -771,64 +952,44 @@
           return;
         }
 
-        matGrid.innerHTML = filteredKibos
-          .map((entry) => {
-            const k = entry.kibo;
-            const dropsHtml = entry.drops
-              .map((d) => {
-                const matHref =
-                  d.mat_id && d.linkable !== false
-                    ? getMaterialHref(d.mat_id)
-                    : "";
-                const rateText = d.expected_per_day
-                  ? `${d.expected_per_day}/ngày`
-                  : `${d.rate || 0}%`;
-                const nameTag = matHref
-                  ? `<a href="${matHref}" class="mat-kibo-chip">
-                       <img src="${d.icon}" alt="${escapeHtml(d.name)}" class="mat-kibo-avatar" loading="lazy">
-                       <span>${escapeHtml(d.name)}</span>
-                       <span class="mat-kibo-rate">${rateText}</span>
-                     </a>`
-                  : `<span class="mat-kibo-chip">
-                       <img src="${d.icon}" alt="${escapeHtml(d.name)}" class="mat-kibo-avatar" loading="lazy">
-                       <span>${escapeHtml(d.name)}</span>
-                       <span class="mat-kibo-rate">${rateText}</span>
-                     </span>`;
-                return nameTag;
-              })
-              .join("");
+        const perPage = 10;
+        const totalPages = Math.max(1, Math.ceil(filteredKibos.length / perPage));
+        if (kiboRanchPage > totalPages) kiboRanchPage = totalPages;
+        if (kiboRanchPage < 1) kiboRanchPage = 1;
+        const pageItems = filteredKibos.slice(
+          (kiboRanchPage - 1) * perPage,
+          kiboRanchPage * perPage,
+        );
 
-            const firstCycle = entry.drops[0] && entry.drops[0].interval_s;
-            const cycleMins = firstCycle ? Math.floor(firstCycle / 60) : 0;
-            const cycleRem = firstCycle ? firstCycle % 60 : 0;
-            const cycleText = firstCycle
-              ? cycleMins > 0 && cycleRem === 0
-                ? `Chu kỳ ${cycleMins} phút`
-                : cycleMins > 0
-                  ? `Chu kỳ ${cycleMins} phút ${cycleRem} giây`
-                  : `Chu kỳ ${firstCycle} giây`
-              : "";
-
-            return `
-            <article class="material-guide-card">
-              <div class="mat-card-header">
-                <div class="mat-card-img-wrap">
-                  <img src="${normalizeAssetPath(k.image)}" alt="${escapeHtml(k.name)}" class="mat-card-img" loading="lazy">
-                </div>
-                <div class="mat-card-info">
-                  <h3><a href="${getKiboHref(k.id)}">${escapeHtml(k.name)}</a></h3>
-                  <div class="mat-meta-line">
-                    ${cycleText ? `<span>${escapeHtml(cycleText)}</span>` : ""}
-                  </div>
-                </div>
-              </div>
-              <div>
-                <div class="mat-producers-header">Sản Phẩm Trang Trại</div>
-                <div class="mat-kibo-list">${dropsHtml}</div>
-              </div>
-            </article>`;
-          })
+        const cardsHtml = pageItems
+          .map((entry) => renderKiboRanchCard(entry, 0))
           .join("");
+
+        let paginationHtml = "";
+        if (totalPages > 1) {
+          const pageButtons = Array.from({ length: totalPages }, (_, idx) => {
+            const p = idx + 1;
+            return `<button type="button" class="filter-pill${p === kiboRanchPage ? " active" : ""}" data-krpage="${p}">${p}</button>`;
+          }).join("");
+
+          paginationHtml = `
+            <div class="kibo-ranch-pagination" style="grid-column:1/-1; display:flex; justify-content:center; align-items:center; gap:8px; flex-wrap:wrap; margin-top:8px;">
+              <button type="button" class="filter-pill" data-krpage="${kiboRanchPage - 1}"${kiboRanchPage <= 1 ? " disabled" : ""}>‹</button>
+              ${pageButtons}
+              <button type="button" class="filter-pill" data-krpage="${kiboRanchPage + 1}"${kiboRanchPage >= totalPages ? " disabled" : ""}>›</button>
+            </div>`;
+        }
+
+        matGrid.innerHTML = cardsHtml + paginationHtml;
+
+        matGrid.querySelectorAll("[data-krpage]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const targetPage = Number(btn.dataset.krpage);
+            if (!targetPage || targetPage < 1 || targetPage > totalPages) return;
+            kiboRanchPage = targetPage;
+            renderMaterialsSection();
+          });
+        });
         return;
       }
 
@@ -970,6 +1131,7 @@
       .forEach((btn) => {
         btn.addEventListener("click", () => {
           activeRanchMode = btn.dataset.rmode || "product";
+          kiboRanchPage = 1;
           document
             .querySelectorAll("#ranch-mode-tabs .filter-pill")
             .forEach((b) => b.classList.remove("active"));
@@ -993,6 +1155,7 @@
 
     document.getElementById("mat-search").addEventListener("input", (e) => {
       matQuery = e.target.value;
+      kiboRanchPage = 1;
       renderMaterialsSection();
     });
 
