@@ -21,10 +21,13 @@ Yêu cầu:
 import argparse
 import gzip
 import hashlib
+import html
 import io
 import json
 import re
 import time
+import unicodedata
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field, asdict
 from pathlib import Path
 from typing import Optional
@@ -34,10 +37,16 @@ import requests
 
 # ─────────────────── Config ───────────────────
 BASE_URL = "https://promilia.wiki"
-CATALOG_URL = f"{BASE_URL}/content/v2/catalogs/items.json.gz"
+CATALOG_URLS = {
+    "items": f"{BASE_URL}/content/v2/catalogs/items.json.gz",
+    "food": f"{BASE_URL}/content/v2/catalogs/food.json.gz",
+}
+CATALOG_URL = CATALOG_URLS["items"]
 OUTPUT_DIR = Path("data/materials")
 OUTPUT_JSON = OUTPUT_DIR / "items_daoju.json"
 MATERIALS_JSON = OUTPUT_DIR / "materials.json"
+DETAIL_PAGES_DIR = Path("pages/materials")
+MATERIALS_HTML = Path("pages/materials.html")
 
 DEFAULT_MAIN_TAG = "道具"
 DEFAULT_SUBTAGS = ["料理材料", "材料", "药剂"]
@@ -73,6 +82,20 @@ TERM_DICT_ZH_VI = {
     "制作": "Chế Tạo",
     "烹饪": "Nấu Ăn",
     "掉落": "Rơi Từ Quái",
+    "战斗": "Chiến Đấu",
+    "生存": "Sinh Tồn",
+    "饱腹": "No Bụng",
+    "料理": "Món Ăn",
+    "野果": "Quả Dại",
+}
+
+TIER_PREFIX_MAP = {
+    "普通": "Phổ Thông",
+    "优质": "Ưu Tú",
+    "卓越": "Trác Việt",
+    "完美": "Hoàn Mỹ",
+    "臻品": "Trân Phẩm",
+    "耀目的": "Chói Lọi",
 }
 
 try:
@@ -139,16 +162,27 @@ class ItemRecord:
     url: str = ""
 
 
-# ─────────────────── Step 1: Download Catalog ───────────────────
-def download_catalog() -> list[dict]:
-    """Tải items.json.gz từ promilia.wiki."""
-    print(f"[Catalog] Đang tải: {CATALOG_URL}")
-    resp = requests.get(CATALOG_URL, headers=HEADERS, timeout=30)
+def to_slug(text: str) -> str:
+    text = text.replace("đ", "d").replace("Đ", "D")
+    nfkd = unicodedata.normalize("NFKD", text)
+    ascii_str = "".join(c for c in nfkd if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", "", ascii_str.lower())
+
+
+def smart_title(s: str) -> str:
+    return " ".join(w[0].upper() + w[1:] if w else "" for w in s.strip().split())
+
+
+def download_catalog(source: str = "items") -> list[dict]:
+    """Tải catalog JSON.GZ từ promilia.wiki."""
+    url = CATALOG_URLS[source]
+    print(f"[Catalog] Đang tải: {url}")
+    resp = requests.get(url, headers=HEADERS, timeout=30)
     resp.raise_for_status()
     with gzip.GzipFile(fileobj=io.BytesIO(resp.content)) as gz:
         data = json.loads(gz.read().decode("utf-8"))
     items = data.get("items", []) if isinstance(data, dict) else data
-    print(f"[Catalog] Tổng {len(items)} items.")
+    print(f"[Catalog] Tổng {len(items)} {source}.")
     return items
 
 
@@ -299,26 +333,181 @@ def check_output(path: Path) -> None:
         )
 
 
+def batch_translate_records(records: list[dict]) -> None:
+    """Dịch hàng loạt bằng MyMemoryTranslator và chuẩn hóa 5+1 cấp độ phẩm chất."""
+    from deep_translator import MyMemoryTranslator
+
+    has_zh = re.compile(r"[\u4e00-\u9fff]")
+    unique_texts = set()
+
+    # Tách tiền tố phẩm chất ở tên để dịch phần gốc nhất quán giữa các cấp
+    def split_tier(orig: str) -> tuple[str, str]:
+        for zh_tier, vi_tier in TIER_PREFIX_MAP.items():
+            if orig.startswith(zh_tier):
+                return orig[len(zh_tier):], vi_tier
+        return orig, ""
+
+    for rec in records:
+        orig = rec.get("original_name", "")
+        base_zh, _ = split_tier(orig)
+        if base_zh and has_zh.search(base_zh) and base_zh not in TERM_DICT_ZH_VI:
+            unique_texts.add(base_zh)
+        for field_name in ("category", "intro", "description"):
+            val = rec.get(field_name, "")
+            if isinstance(val, str) and has_zh.search(val) and val.strip() not in TERM_DICT_ZH_VI:
+                unique_texts.add(val.strip())
+        for list_field in ("tags", "acquisition_sources"):
+            for x in rec.get(list_field, []) or []:
+                if isinstance(x, str) and has_zh.search(x) and x.strip() not in TERM_DICT_ZH_VI:
+                    unique_texts.add(x.strip())
+
+    texts_list = sorted(unique_texts)
+    print(f"[Translate] Tổng chuỗi tiếng Trung duy nhất: {len(texts_list)}")
+    cache = dict(TERM_DICT_ZH_VI)
+
+    def _tr(t: str) -> tuple[str, str]:
+        try:
+            res = MyMemoryTranslator(source="zh-CN", target="vi-VN").translate(t)
+            return t, res if res else t
+        except Exception:
+            return t, t
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        futures = [ex.submit(_tr, t) for t in texts_list]
+        done = 0
+        for f in as_completed(futures):
+            src, dst = f.result()
+            cache[src] = dst
+            done += 1
+            if done % 50 == 0 or done == len(texts_list):
+                print(f"[Translate] {done}/{len(texts_list)}")
+
+    for rec in records:
+        orig = rec.get("original_name", "")
+        base_zh, vi_tier = split_tier(orig)
+        base_vi = smart_title(cache.get(base_zh, base_zh))
+        rec["name"] = f"{base_vi} {vi_tier}".strip() if vi_tier else base_vi
+        for field_name in ("category", "intro", "description"):
+            val = rec.get(field_name, "")
+            if isinstance(val, str) and has_zh.search(val):
+                rec[field_name] = cache.get(val.strip(), val)
+        for list_field in ("tags", "acquisition_sources"):
+            lst = rec.get(list_field)
+            if isinstance(lst, list):
+                rec[list_field] = [
+                    cache.get(x.strip(), x) if isinstance(x, str) and has_zh.search(x) else x
+                    for x in lst
+                ]
+
+
+def write_detail_page(item: dict) -> None:
+    """Tạo trang chi tiết pages/materials/<id>.html theo mẫu chuẩn."""
+    DETAIL_PAGES_DIR.mkdir(parents=True, exist_ok=True)
+    slug = item["id"]
+    title = html.escape(item.get("name") or slug)
+    item_json = json.dumps(item, ensure_ascii=False, separators=(",", ":"))
+    page_html = f"""<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title} - Azur Promilia Wiki</title>
+  <link rel="stylesheet" href="../../style.css">
+  <script>window.__ITEM_DATA__ = {item_json};</script>
+  <script src="../../templates/layout.js" defer></script>
+  <script src="../../templates/material-template.js" defer></script>
+</head>
+<body data-page="material-detail" data-item-id="{slug}" data-depth="2" data-active-tab="mat">
+  
+  <div class="cosmic-stars"></div>
+
+  <!-- Top Navigation Bar: Injected from master template templates/layout.js -->
+  <header id="site-navbar" class="navbar"></header>
+
+  <!-- Main Content: Injected from master template templates/material-template.js -->
+  <main id="material-detail-root" class="container detail-container"></main>
+
+  <!-- Footer: Injected from master template templates/layout.js -->
+  <footer id="site-footer" class="footer"></footer>
+
+  <script>
+  if (window.location.protocol !== 'file:') {{
+    const clean = window.location.pathname.replace(/\\.html$/, '').replace(/\\/index$/, '');
+    if (clean !== window.location.pathname) {{
+      window.history.replaceState(null, '', clean + window.location.search + window.location.hash);
+    }}
+  }}
+</script>
+</body>
+</html>"""
+    (DETAIL_PAGES_DIR / f"{slug}.html").write_text(page_html, encoding="utf-8")
+
+
+def sync_cards_to_html(new_items: list[dict], cat_key: str) -> int:
+    """Chèn thẻ mới vào pages/materials.html nếu chưa có."""
+    if not MATERIALS_HTML.exists():
+        return 0
+    content = MATERIALS_HTML.read_text(encoding="utf-8")
+    existing_ids = set(re.findall(r'href="materials/([^"]+)\.html"', content))
+    cards_html = []
+    for item in new_items:
+        item_id = item["id"]
+        if item_id in existing_ids:
+            continue
+        rarity = int(item.get("rarity") or 1)
+        name = item.get("name") or item.get("original_name") or item_id
+        orig = item.get("original_name") or ""
+        cat = item.get("category") or ""
+        search_name = html.escape(f"{name} {orig} {cat}".lower())
+        img_src = html.escape(item.get("image", "").replace("../../assets/", "../assets/"))
+        esc_name = html.escape(name)
+        card = (
+            f'      <a href="materials/{item_id}.html" class="bwiki-item-card r{rarity}" '
+            f'data-category="{cat_key}" data-rarity="{rarity}" data-name="{search_name}">\n'
+            f'        <div class="bwiki-item-visual">\n'
+            f'          <img src="{img_src}" class="bwiki-item-img" alt="{esc_name}" loading="lazy">\n'
+            f'        </div>\n'
+            f'        <div class="bwiki-item-name-box">\n'
+            f'          <span class="bwiki-item-name-text">{esc_name}</span>\n'
+            f'        </div>\n'
+            f'      </a>'
+        )
+        cards_html.append(card)
+        existing_ids.add(item_id)
+    if not cards_html:
+        return 0
+    marker = '    </div>\n\n    <div id="materials-empty"'
+    if marker not in content:
+        marker = '    </div>\r\n\r\n    <div id="materials-empty"'
+    content = content.replace(marker, "\n" + "\n".join(cards_html) + "\n" + marker, 1)
+    MATERIALS_HTML.write_text(content, encoding="utf-8")
+    return len(cards_html)
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Cào dữ liệu items (道具) từ promilia.wiki")
-    parser.add_argument("--subtags", nargs="*", default=DEFAULT_SUBTAGS, help="Các tag phụ cần lọc (mặc định: 食用作物 种子)")
-    parser.add_argument("--all", action="store_true", help="Lấy tất cả items có tag chính 道具 (bỏ qua lọc tag phụ)")
+    parser = argparse.ArgumentParser(description="Cào dữ liệu items/food từ promilia.wiki")
+    parser.add_argument("--source", choices=["items", "food"], default="items", help="Nguồn catalog (items hoặc food)")
+    parser.add_argument("--subtags", nargs="*", default=DEFAULT_SUBTAGS, help="Các tag phụ cần lọc cho items")
+    parser.add_argument("--all", action="store_true", help="Lấy tất cả items (bỏ qua lọc tag phụ)")
     parser.add_argument("--limit", type=int, default=None, help="Giới hạn số lượng item để test nhanh")
-    parser.add_argument("--merge", action="store_true", help="Gộp kết quả vào data/materials/materials.json")
+    parser.add_argument("--merge", action="store_true", help="Gộp kết quả vào data/materials/materials.json và đồng bộ HTML")
     parser.add_argument("--check", action="store_true", help="Chỉ kiểm tra file output hiện có")
     args = parser.parse_args()
 
     if args.check:
-        check_output(OUTPUT_JSON)
+        check_output(MATERIALS_JSON if args.merge else OUTPUT_JSON)
         return
 
-    catalog = download_catalog()
-    subtags = None if args.all else args.subtags
-    targets = filter_items(catalog, main_tag=DEFAULT_MAIN_TAG, subtags=subtags)
+    catalog = download_catalog(args.source)
+    if args.source == "food":
+        targets = catalog
+    else:
+        subtags = None if args.all else args.subtags
+        targets = filter_items(catalog, main_tag=DEFAULT_MAIN_TAG, subtags=subtags)
     if args.limit:
         targets = targets[: args.limit]
 
-    results: dict[str, dict] = {}
+    raw_records: list[dict] = []
     for idx, cat_item in enumerate(targets, 1):
         detail_url = cat_item.get("detailUrl")
         detail = None
@@ -327,39 +516,67 @@ def main() -> None:
                 detail = fetch_detail(detail_url)
             except Exception as exc:
                 print(f"  [Warn] Lỗi tải detail {detail_url}: {exc}")
-        record = build_item_record(cat_item, detail)
-        results[record.id] = asdict(record)
-        if idx % 20 == 0 or idx == len(targets):
-            print(f"[Progress] {idx}/{len(targets)} items...")
+        rec = asdict(build_item_record(cat_item, detail))
+        if args.source == "food":
+            rec["source_type"] = "food"
+        raw_records.append(rec)
+        if idx % 25 == 0 or idx == len(targets):
+            print(f"[Progress] {idx}/{len(targets)} records...")
         if DELAY_SEC > 0:
             time.sleep(DELAY_SEC)
 
-    save_json_pretty(OUTPUT_JSON, results)
+    batch_translate_records(raw_records)
+
+    existing = {}
+    if args.merge and MATERIALS_JSON.exists():
+        existing = json.load(open(MATERIALS_JSON, encoding="utf-8"))
+
+    used_slugs = set(existing.keys())
+    orig_to_key = {
+        v.get("original_name"): k
+        for k, v in existing.items()
+        if isinstance(v, dict) and v.get("original_name")
+    }
+    hash_index = build_image_hash_index(ASSETS_DIR)
+    synced_list: list[dict] = []
+
+    for rec in raw_records:
+        orig = rec.get("original_name", "")
+        if orig and orig in orig_to_key:
+            old_key = orig_to_key[orig]
+            old_rec = existing[old_key]
+            merged = {**rec, **old_rec}
+            for field_name in ("wiki_id", "tags", "tags_zh", "url", "source_type"):
+                if rec.get(field_name) and not old_rec.get(field_name):
+                    merged[field_name] = rec[field_name]
+            existing[old_key] = merged
+            synced_list.append(merged)
+        else:
+            base_slug = to_slug(rec.get("name") or orig or rec["id"]) or rec["id"]
+            slug = base_slug
+            i = 2
+            while slug in used_slugs:
+                slug = f"{base_slug}_{i}"
+                i += 1
+            used_slugs.add(slug)
+            rec["id"] = slug
+            try:
+                rec["image"] = download_image_dedup(rec.get("image", ""), slug, hash_index, ASSETS_DIR)
+            except Exception as exc:
+                print(f"  [Warn] Lỗi tải ảnh {slug}: {exc}")
+            existing[slug] = rec
+            orig_to_key[orig] = slug
+            synced_list.append(rec)
+            if args.merge:
+                write_detail_page(rec)
 
     if args.merge:
-        existing = {}
-        if MATERIALS_JSON.exists():
-            existing = json.load(open(MATERIALS_JSON, encoding="utf-8"))
-        # Map original_name -> existing key để hợp nhất bản ghi trùng
-        orig_to_key = {
-            v.get("original_name"): k
-            for k, v in existing.items()
-            if isinstance(v, dict) and v.get("original_name")
-        }
-        for rec_id, rec in results.items():
-            orig = rec.get("original_name")
-            if orig and orig in orig_to_key:
-                old_key = orig_to_key[orig]
-                old_rec = existing[old_key]
-                merged = {**rec, **old_rec}
-                # Cập nhật các trường mới nếu bản ghi cũ chưa có
-                for field_name in ("wiki_id", "tags", "tags_zh", "url"):
-                    if rec.get(field_name) and not old_rec.get(field_name):
-                        merged[field_name] = rec[field_name]
-                existing[old_key] = merged
-            else:
-                existing[rec_id] = rec
         save_json_pretty(MATERIALS_JSON, existing)
+        cat_key = "food" if args.source == "food" else "daoju"
+        added_cards = sync_cards_to_html(synced_list, cat_key)
+        print(f"[HTML] Đã chèn {added_cards} thẻ mới vào {MATERIALS_HTML}.")
+    else:
+        save_json_pretty(OUTPUT_JSON, {r["id"]: r for r in synced_list})
 
 
 if __name__ == "__main__":
