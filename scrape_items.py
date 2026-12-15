@@ -20,6 +20,7 @@ Yêu cầu:
 
 import argparse
 import gzip
+import hashlib
 import io
 import json
 import re
@@ -27,6 +28,7 @@ import time
 from dataclasses import dataclass, field, asdict
 from pathlib import Path
 from typing import Optional
+from urllib.parse import urlparse
 
 import requests
 
@@ -234,7 +236,45 @@ def build_item_record(cat_item: dict, detail: Optional[dict]) -> ItemRecord:
     )
 
 
-# ─────────────────── Step 3: Save & Check ───────────────────
+# ─────────────────── Step 3: Save, Image Dedup & Check ───────────────────
+ASSETS_DIR = Path("assets/materials")
+
+
+def build_image_hash_index(assets_dir: Path = ASSETS_DIR) -> dict[str, str]:
+    """Lập chỉ mục SHA-256 -> tên file để dùng chung ảnh giữa các bản ghi."""
+    index: dict[str, str] = {}
+    if not assets_dir.exists():
+        return index
+    for p in sorted(assets_dir.iterdir()):
+        if p.is_file():
+            h = hashlib.sha256(p.read_bytes()).hexdigest()
+            index.setdefault(h, p.name)
+    return index
+
+
+def download_image_dedup(
+    img_url: str,
+    item_id: str,
+    hash_index: dict[str, str],
+    assets_dir: Path = ASSETS_DIR,
+) -> str:
+    """Tải ảnh và dùng lại file có sẵn nếu trùng SHA-256, trả về đường dẫn tương đối."""
+    if not img_url or not img_url.startswith("http"):
+        return img_url
+    assets_dir.mkdir(parents=True, exist_ok=True)
+    resp = requests.get(img_url, headers=HEADERS, timeout=20)
+    resp.raise_for_status()
+    content = resp.content
+    h = hashlib.sha256(content).hexdigest()
+    if h in hash_index:
+        return f"../../assets/materials/{hash_index[h]}"
+    ext = Path(urlparse(img_url).path).suffix or ".png"
+    filename = f"{item_id}{ext}"
+    (assets_dir / filename).write_bytes(content)
+    hash_index[h] = filename
+    return f"../../assets/materials/{filename}"
+
+
 def save_json_pretty(path: Path, data: dict | list) -> None:
     """Lưu JSON với indent=2 tách dòng rõ ràng."""
     path.parent.mkdir(parents=True, exist_ok=True)

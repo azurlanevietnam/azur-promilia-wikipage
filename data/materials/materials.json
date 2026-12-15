@@ -1263,7 +1263,7 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "../../assets/materials/hatgiongluamachvangthuong.png",
+    "image": "../../assets/materials/hatgiongluamivangcaocap.png",
     "url": "https://promilia.wiki/items/310001"
   },
   "hatgiongluamivangchatluongcao": {
@@ -1294,7 +1294,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongluamivangchatluongcao.png",
+    "image": "../../assets/materials/hatgiongluamivangcaocap.png",
     "url": "https://promilia.wiki/items/310002"
   },
   "hatgiongluamivangxuatsac": {
@@ -1325,7 +1325,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongluamivangxuatsac.png",
+    "image": "../../assets/materials/hatgiongluamivangcaocap.png",
     "url": "https://promilia.wiki/items/310003"
   },
   "hatgiongluamivanghoanmy": {
@@ -1356,7 +1356,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongluamivanghoanmy.png",
+    "image": "../../assets/materials/hatgiongluamivangcaocap.png",
     "url": "https://promilia.wiki/items/310004"
   },
   "hatgiongluamivangcaocap": {
@@ -1418,7 +1418,7 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "../../assets/materials/hatgiongbaptrantrethuong.png",
+    "image": "../../assets/materials/hatgiongngouutudoidao.png",
     "url": "https://promilia.wiki/items/310006"
   },
   "hatgiongngochatluongcaonhieuhat": {
@@ -1449,7 +1449,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongngochatluongcaonhieuhat.png",
+    "image": "../../assets/materials/hatgiongngouutudoidao.png",
     "url": "https://promilia.wiki/items/310007"
   },
   "hatgiongngouutudoidao": {
@@ -1511,7 +1511,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongngodaydanhoanhao.png",
+    "image": "../../assets/materials/hatgiongngouutudoidao.png",
     "url": "https://promilia.wiki/items/310009"
   },
   "hatgiongngocaocap": {
@@ -1542,7 +1542,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongngocaocap.png",
+    "image": "../../assets/materials/hatgiongngouutudoidao.png",
     "url": "https://promilia.wiki/items/310010"
   },
   "hathonglaloigionthuong": {
@@ -1573,7 +1573,7 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "../../assets/materials/hathonglaloigionthuong.png",
+    "image": "../../assets/materials/hathonglaloigiontuyetthe.png",
     "url": "https://promilia.wiki/items/310011"
   },
   "hathonglotimgionchatluongcao": {
@@ -1604,7 +1604,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hathonglotimgionchatluongcao.png",
+    "image": "../../assets/materials/hathonglaloigiontuyetthe.png",
     "url": "https://promilia.wiki/items/310012"
   },
   "hathonglaloigiontuyetthe": {
@@ -1666,7 +1666,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hathonglaloigionhoanmy.png",
+    "image": "../../assets/materials/hathonglaloigiontuyetthe.png",
     "url": "https://promilia.wiki/items/310014"
   },
   "hatcaithaotraitimgioncaocap": {
@@ -1697,7 +1697,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatcaithaotraitimgioncaocap.png",
+    "image": "../../assets/materials/hathonglaloigiontuyetthe.png",
     "url": "https://promilia.wiki/items/310015"
   },
   "hatkhoailuoiliemthuong": {
@@ -1759,7 +1759,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongkhoaitaytrangnonchatluongcao.png",
+    "image": "../../assets/materials/hatkhoailuoiliemthuong.png",
     "url": "https://promilia.wiki/items/310017"
   },
   "hatkhoaitrangluoiliemcaocap": {
@@ -1790,7 +1790,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatkhoaitrangluoiliemcaocap.png",
+    "image": "../../assets/materials/hatkhoailuoiliemthuong.png",
     "url": "https://promilia.wiki/items/310018"
   },
   "hatkhoaitrangluoiliemhoanmy": {
@@ -1821,7 +1821,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatkhoaitrangluoiliemhoanmy.png",
+    "image": "../../assets/materials/hatkhoailuoiliemthuong.png",
     "url": "https://promilia.wiki/items/310019"
   },
   "hatgiongkhoaitayhinhluoiliemcaocap": {
@@ -1852,7 +1852,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongkhoaitayhinhluoiliemcaocap.png",
+    "image": "../../assets/materials/hatkhoailuoiliemthuong.png",
     "url": "https://promilia.wiki/items/310020"
   },
   "hattieusoithuong": {
@@ -1883,7 +1883,7 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "../../assets/materials/hattieusoithuong.png",
+    "image": "../../assets/materials/hattieusoitroixuat.png",
     "url": "https://promilia.wiki/items/310021"
   },
   "hattieusoichatluongcao": {
@@ -1914,7 +1914,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hattieusoichatluongcao.png",
+    "image": "../../assets/materials/hattieusoitroixuat.png",
     "url": "https://promilia.wiki/items/310022"
   },
   "hattieusoitroixuat": {
@@ -1976,7 +1976,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hattieusoihoanmy.png",
+    "image": "../../assets/materials/hattieusoitroixuat.png",
     "url": "https://promilia.wiki/items/310024"
   },
   "hattieusoithuonghang": {
@@ -2007,7 +2007,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hattieusoithuonghang.png",
+    "image": "../../assets/materials/hattieusoitroixuat.png",
     "url": "https://promilia.wiki/items/310025"
   },
   "hatcachuadothuong": {
@@ -2038,7 +2038,7 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "../../assets/materials/hatcachuadothuong.png",
+    "image": "../../assets/materials/hatcachuadotuyetsac.png",
     "url": "https://promilia.wiki/items/310026"
   },
   "hatcachuabidochatluongcao": {
@@ -2069,7 +2069,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatcachuabidochatluongcao.png",
+    "image": "../../assets/materials/hatcachuadotuyetsac.png",
     "url": "https://promilia.wiki/items/310027"
   },
   "hatcachuadotuyetsac": {
@@ -2131,7 +2131,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatcachuadohoanmy.png",
+    "image": "../../assets/materials/hatcachuadotuyetsac.png",
     "url": "https://promilia.wiki/items/310029"
   },
   "hatgiongcachuadothuonghang": {
@@ -2162,7 +2162,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongcachuadothuonghang.png",
+    "image": "../../assets/materials/hatcachuadotuyetsac.png",
     "url": "https://promilia.wiki/items/310030"
   },
   "hatthuylinhquathuong": {
@@ -2193,7 +2193,7 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "../../assets/materials/hatthuylinhquathuong.png",
+    "image": "../../assets/materials/hatthuylinhquatuyetsac.png",
     "url": "https://promilia.wiki/items/310031"
   },
   "hatgiongduahauthuylinhchatluongcao": {
@@ -2224,7 +2224,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongduahauthuylinhchatluongcao.png",
+    "image": "../../assets/materials/hatthuylinhquatuyetsac.png",
     "url": "https://promilia.wiki/items/310032"
   },
   "hatthuylinhquatuyetsac": {
@@ -2286,7 +2286,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatbithuylinhhoanmy.png",
+    "image": "../../assets/materials/hatthuylinhquatuyetsac.png",
     "url": "https://promilia.wiki/items/310034"
   },
   "hatduanuoclinhthuonghang": {
@@ -2317,7 +2317,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatduanuoclinhthuonghang.png",
+    "image": "../../assets/materials/hatthuylinhquatuyetsac.png",
     "url": "https://promilia.wiki/items/310035"
   },
   "hatgiongbapcaitimruottrangthuong": {
@@ -2348,7 +2348,7 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "../../assets/materials/hatgiongbapcaitimruottrangthuong.png",
+    "image": "../../assets/materials/hatgiongbapcairuottimzhenpin.png",
     "url": "https://promilia.wiki/items/310036"
   },
   "hatgiongbapcairuottimchatluongcao": {
@@ -2379,7 +2379,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongbapcairuottimchatluongcao.png",
+    "image": "../../assets/materials/hatgiongbapcairuottimzhenpin.png",
     "url": "https://promilia.wiki/items/310037"
   },
   "hatgiongbapcairuottimzhuoyue": {
@@ -2410,7 +2410,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongbapcairuottimzhuoyue.png",
+    "image": "../../assets/materials/hatgiongbapcairuottimzhenpin.png",
     "url": "https://promilia.wiki/items/310038"
   },
   "hatgiongbapcaitimduonghoanmy": {
@@ -2441,7 +2441,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongbapcaitimduonghoanmy.png",
+    "image": "../../assets/materials/hatgiongbapcairuottimzhenpin.png",
     "url": "https://promilia.wiki/items/310039"
   },
   "hatgiongbapcairuottimzhenpin": {
@@ -2534,7 +2534,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongbingovangchatluongcao.png",
+    "image": "../../assets/materials/hatbingovangchaybasic.png",
     "url": "https://promilia.wiki/items/310047"
   },
   "hatbingovangongxuatsac": {
@@ -2565,7 +2565,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatbingovangongxuatsac.png",
+    "image": "../../assets/materials/hatbingovangchaybasic.png",
     "url": "https://promilia.wiki/items/310048"
   },
   "hatbingonhantrungmuoihoanmy": {
@@ -2596,7 +2596,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatbingonhantrungmuoihoanmy.png",
+    "image": "../../assets/materials/hatbingovangchaybasic.png",
     "url": "https://promilia.wiki/items/310049"
   },
   "hatbingovangchaycaocap": {
@@ -2627,7 +2627,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatbingovangchaycaocap.png",
+    "image": "../../assets/materials/hatbingovangchaybasic.png",
     "url": "https://promilia.wiki/items/310050"
   },
   "hatcaytramoi": {
@@ -2749,7 +2749,7 @@
     "description_zh": "因子果树的种子，能够重复收获调整奇波因子的果实。只能种植在2x2的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatgiongcayanquayinzhi_2.png",
+    "image": "../../assets/materials/hatgiongcayanquayinzhi.png",
     "url": "https://promilia.wiki/items/310971"
   },
   "hatgiongcayanquayinzhi_3": {
@@ -2778,7 +2778,7 @@
     "description_zh": "因子果树的种子，能够重复收获调整奇波因子的果实。只能种植在2x2的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatgiongcayanquayinzhi_3.png",
+    "image": "../../assets/materials/hatgiongcayanquayinzhi.png",
     "url": "https://promilia.wiki/items/310972"
   },
   "hatgiongcayanquayinzhi_4": {
@@ -2807,7 +2807,7 @@
     "description_zh": "因子果树的种子，能够重复收获调整奇波因子的果实。只能种植在2x2的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatgiongcayanquayinzhi_4.png",
+    "image": "../../assets/materials/hatgiongcayanquayinzhi.png",
     "url": "https://promilia.wiki/items/310973"
   },
   "hatgiongcayanquayinzhi_5": {
@@ -2836,7 +2836,7 @@
     "description_zh": "因子果树的种子，能够重复收获调整奇波因子的果实。只能种植在2x2的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatgiongcayanquayinzhi_5.png",
+    "image": "../../assets/materials/hatgiongcayanquayinzhi.png",
     "url": "https://promilia.wiki/items/310974"
   },
   "hatcayquangontinh": {
@@ -2896,7 +2896,7 @@
     "description_zh": "星语果树的种子，能够重复收获各种为奇波提供经验值的果实。只能种植在1x1的良田上。 首次成熟需要24小时，之后每12小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatcayquangontinh_2.png",
+    "image": "../../assets/materials/hatcayquangontinh.png",
     "url": "https://promilia.wiki/items/310976"
   },
   "hatcayquangontinh_3": {
@@ -2925,7 +2925,7 @@
     "description_zh": "星语果树的种子，能够重复收获各种为奇波提供经验值的果实。只能种植在1x1的良田上。 首次成熟需要24小时，之后每12小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatcayquangontinh_3.png",
+    "image": "../../assets/materials/hatcayquangontinh.png",
     "url": "https://promilia.wiki/items/310977"
   },
   "hatcayquangontinh_4": {
@@ -2954,7 +2954,7 @@
     "description_zh": "星语果树的种子，能够重复收获各种为奇波提供经验值的果实。只能种植在1x1的良田上。 首次成熟需要24小时，之后每12小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatcayquangontinh_4.png",
+    "image": "../../assets/materials/hatcayquangontinh.png",
     "url": "https://promilia.wiki/items/310978"
   },
   "hatcayquangontinh_5": {
@@ -2983,7 +2983,7 @@
     "description_zh": "星语果树的种子，能够重复收获各种为奇波提供经验值的果实。只能种植在1x1的良田上。 首次成熟需要24小时，之后每12小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatcayquangontinh_5.png",
+    "image": "../../assets/materials/hatcayquangontinh.png",
     "url": "https://promilia.wiki/items/310979"
   },
   "hatgiongpipithuong": {
@@ -3014,7 +3014,7 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "../../assets/materials/hatgiongpipithuong.png",
+    "image": "../../assets/materials/hatgiongpipacaocap.png",
     "url": "https://promilia.wiki/items/311909"
   },
   "hatgiongpipachatluongcao": {
@@ -3045,7 +3045,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongpipachatluongcao.png",
+    "image": "../../assets/materials/hatgiongpipacaocap.png",
     "url": "https://promilia.wiki/items/311910"
   },
   "hatgiongpapixuatsac": {
@@ -3076,7 +3076,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongpapixuatsac.png",
+    "image": "../../assets/materials/hatgiongpipacaocap.png",
     "url": "https://promilia.wiki/items/311911"
   },
   "hatgiongpaipaihoanmy": {
@@ -3107,7 +3107,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "../../assets/materials/hatgiongpaipaihoanmy.png",
+    "image": "../../assets/materials/hatgiongpipacaocap.png",
     "url": "https://promilia.wiki/items/311912"
   },
   "hatgiongpipacaocap": {
@@ -3198,7 +3198,7 @@
     "description_zh": "源脉果树的种子，能够重复收获升奇波源脉的源脉果。只能种植在1x1的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatcaytrainguonmach_2.png",
+    "image": "../../assets/materials/hatcaytrainguonmach.png",
     "url": "https://promilia.wiki/items/311915"
   },
   "hatcaytrainguonmach_3": {
@@ -3227,7 +3227,7 @@
     "description_zh": "源脉果树的种子，能够重复收获升奇波源脉的源脉果。只能种植在1x1的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatcaytrainguonmach_3.png",
+    "image": "../../assets/materials/hatcaytrainguonmach.png",
     "url": "https://promilia.wiki/items/311916"
   },
   "hatcaytrainguonmach_4": {
@@ -3256,7 +3256,7 @@
     "description_zh": "源脉果树的种子，能够重复收获升奇波源脉的源脉果。只能种植在1x1的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatcaytrainguonmach_4.png",
+    "image": "../../assets/materials/hatcaytrainguonmach.png",
     "url": "https://promilia.wiki/items/311917"
   },
   "hatcaytrainguonmach_5": {
@@ -3285,7 +3285,7 @@
     "description_zh": "源脉果树的种子，能够重复收获升奇波源脉的源脉果。只能种植在1x1的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "../../assets/materials/hatcaytrainguonmach_5.png",
+    "image": "../../assets/materials/hatcaytrainguonmach.png",
     "url": "https://promilia.wiki/items/311918"
   },
   "luamivangthuong": {
@@ -3318,7 +3318,7 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "../../assets/materials/luamivangthuong.png",
+    "image": "../../assets/materials/luamivangcaocap.png",
     "url": "https://promilia.wiki/items/400101"
   },
   "luamivangchatluongcao": {
@@ -3349,7 +3349,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/luamivangchatluongcao.png",
+    "image": "../../assets/materials/luamivangcaocap.png",
     "url": "https://promilia.wiki/items/400102"
   },
   "banhmivangxuatsac": {
@@ -3380,7 +3380,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/banhmivangxuatsac.png",
+    "image": "../../assets/materials/luamivangcaocap.png",
     "url": "https://promilia.wiki/items/400103"
   },
   "microvanghoanmy": {
@@ -3411,7 +3411,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/microvanghoanmy.png",
+    "image": "../../assets/materials/luamivangcaocap.png",
     "url": "https://promilia.wiki/items/400104"
   },
   "luamivangcaocap": {
@@ -3475,7 +3475,7 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "../../assets/materials/khoaitayhinhluoiliemthongthuong.png",
+    "image": "../../assets/materials/khoaitayhinhluoiliemhoanhao.png",
     "url": "https://promilia.wiki/items/400201"
   },
   "khoaitayhinhluoiliemchatluongcao": {
@@ -3506,7 +3506,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/khoaitayhinhluoiliemchatluongcao.png",
+    "image": "../../assets/materials/khoaitayhinhluoiliemhoanhao.png",
     "url": "https://promilia.wiki/items/400202"
   },
   "khoaitayluoiliemxuatsac": {
@@ -3537,7 +3537,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/khoaitayluoiliemxuatsac.png",
+    "image": "../../assets/materials/khoaitayhinhluoiliemhoanhao.png",
     "url": "https://promilia.wiki/items/400203"
   },
   "khoaitayhinhluoiliemhoanhao": {
@@ -3599,7 +3599,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/khoaitayhinhluoiliemcaocap.png",
+    "image": "../../assets/materials/khoaitayhinhluoiliemhoanhao.png",
     "url": "https://promilia.wiki/items/400205"
   },
   "baptrantrethuong": {
@@ -3632,7 +3632,7 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "../../assets/materials/baptrantrethuong.png",
+    "image": "../../assets/materials/bapdayaptuyetvoi.png",
     "url": "https://promilia.wiki/items/400301"
   },
   "bapchatluongcaomapmap": {
@@ -3663,7 +3663,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/bapchatluongcaomapmap.png",
+    "image": "../../assets/materials/bapdayaptuyetvoi.png",
     "url": "https://promilia.wiki/items/400302"
   },
   "bapdayaptuyetvoi": {
@@ -3725,7 +3725,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/bapdaydanhoanhao.png",
+    "image": "../../assets/materials/bapdayaptuyetvoi.png",
     "url": "https://promilia.wiki/items/400304"
   },
   "bapngotdaydancaocap": {
@@ -3756,7 +3756,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/bapngotdaydancaocap.png",
+    "image": "../../assets/materials/bapdayaptuyetvoi.png",
     "url": "https://promilia.wiki/items/400305"
   },
   "honglaloigionthongthuong": {
@@ -3789,7 +3789,7 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "../../assets/materials/honglaloigionthongthuong.png",
+    "image": "../../assets/materials/honglaloigionxuatchung.png",
     "url": "https://promilia.wiki/items/400401"
   },
   "caithiaruotgionchatluongcao": {
@@ -3820,7 +3820,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/caithiaruotgionchatluongcao.png",
+    "image": "../../assets/materials/honglaloigionxuatchung.png",
     "url": "https://promilia.wiki/items/400402"
   },
   "honglaloigionxuatchung": {
@@ -3882,7 +3882,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/cayhongloloigionhoanmy.png",
+    "image": "../../assets/materials/honglaloigionxuatchung.png",
     "url": "https://promilia.wiki/items/400404"
   },
   "cucaidogioncaocap": {
@@ -3913,7 +3913,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/cucaidogioncaocap.png",
+    "image": "../../assets/materials/honglaloigionxuatchung.png",
     "url": "https://promilia.wiki/items/400405"
   },
   "cachuathuong": {
@@ -3946,7 +3946,7 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "../../assets/materials/cachuathuong.png",
+    "image": "../../assets/materials/cachuadohoanhao.png",
     "url": "https://promilia.wiki/items/400501"
   },
   "cachuadochatluongcao": {
@@ -3977,7 +3977,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/cachuadochatluongcao.png",
+    "image": "../../assets/materials/cachuadohoanhao.png",
     "url": "https://promilia.wiki/items/400502"
   },
   "cadoxuatsac": {
@@ -4008,7 +4008,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/cadoxuatsac.png",
+    "image": "../../assets/materials/cachuadohoanhao.png",
     "url": "https://promilia.wiki/items/400503"
   },
   "cachuadohoanhao": {
@@ -4070,7 +4070,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/catimdothuonghang.png",
+    "image": "../../assets/materials/cachuadohoanhao.png",
     "url": "https://promilia.wiki/items/400505"
   },
   "bapcaicuonthitthuong": {
@@ -4103,7 +4103,7 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "../../assets/materials/bapcaicuonthitthuong.png",
+    "image": "../../assets/materials/banhbaonhantrunglongdaohoanhao.png",
     "url": "https://promilia.wiki/items/400601"
   },
   "bapcaitimchatluongcao": {
@@ -4134,7 +4134,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/bapcaitimchatluongcao.png",
+    "image": "../../assets/materials/banhbaonhantrunglongdaohoanhao.png",
     "url": "https://promilia.wiki/items/400602"
   },
   "bapcaicuonthitxuatsac": {
@@ -4165,7 +4165,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/bapcaicuonthitxuatsac.png",
+    "image": "../../assets/materials/banhbaonhantrunglongdaohoanhao.png",
     "url": "https://promilia.wiki/items/400603"
   },
   "banhbaonhantrunglongdaohoanhao": {
@@ -4227,7 +4227,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/banhbaonhanduongcaocap.png",
+    "image": "../../assets/materials/banhbaonhantrunglongdaohoanhao.png",
     "url": "https://promilia.wiki/items/400605"
   },
   "cayotdaithuong": {
@@ -4260,7 +4260,7 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "../../assets/materials/cayotdaithuong.png",
+    "image": "../../assets/materials/tieusoituyetthe.png",
     "url": "https://promilia.wiki/items/400701"
   },
   "hattieudaichatluongcao": {
@@ -4291,7 +4291,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/hattieudaichatluongcao.png",
+    "image": "../../assets/materials/tieusoituyetthe.png",
     "url": "https://promilia.wiki/items/400702"
   },
   "tieusoituyetthe": {
@@ -4353,7 +4353,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/otsoihoanmy.png",
+    "image": "../../assets/materials/tieusoituyetthe.png",
     "url": "https://promilia.wiki/items/400704"
   },
   "hattieusoicaocap": {
@@ -4384,7 +4384,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/hattieusoicaocap.png",
+    "image": "../../assets/materials/tieusoituyetthe.png",
     "url": "https://promilia.wiki/items/400705"
   },
   "duathuylinhthuong": {
@@ -4415,7 +4415,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/duathuylinhthuong.png",
+    "image": "../../assets/materials/duathuylinhtuyetsac.png",
     "url": "https://promilia.wiki/items/400801"
   },
   "duahauthuylinhchatluongcao": {
@@ -4446,7 +4446,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/duahauthuylinhchatluongcao.png",
+    "image": "../../assets/materials/duathuylinhtuyetsac.png",
     "url": "https://promilia.wiki/items/400802"
   },
   "duathuylinhtuyetsac": {
@@ -4508,7 +4508,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/duathuylinhhoanmy.png",
+    "image": "../../assets/materials/duathuylinhtuyetsac.png",
     "url": "https://promilia.wiki/items/400804"
   },
   "duahauthuylinhcaocap": {
@@ -4539,7 +4539,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/duahauthuylinhcaocap.png",
+    "image": "../../assets/materials/duathuylinhtuyetsac.png",
     "url": "https://promilia.wiki/items/400805"
   },
   "bingovangthongthuong": {
@@ -4570,7 +4570,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/bingovangthongthuong.png",
+    "image": "../../assets/materials/bingovangongxuatsac.png",
     "url": "https://promilia.wiki/items/400901"
   },
   "bidonhantrungmuoichatluongcao": {
@@ -4601,7 +4601,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/bidonhantrungmuoichatluongcao.png",
+    "image": "../../assets/materials/bingovangongxuatsac.png",
     "url": "https://promilia.wiki/items/400902"
   },
   "bingovangongxuatsac": {
@@ -4663,7 +4663,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/bidonhantrungmuoihoanmy.png",
+    "image": "../../assets/materials/bingovangongxuatsac.png",
     "url": "https://promilia.wiki/items/400904"
   },
   "bidonhantrungmuoicaocap": {
@@ -4694,7 +4694,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/bidonhantrungmuoicaocap.png",
+    "image": "../../assets/materials/bingovangongxuatsac.png",
     "url": "https://promilia.wiki/items/400905"
   },
   "banhpiaithuong": {
@@ -4725,7 +4725,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/banhpiaithuong.png",
+    "image": "../../assets/materials/paipaihoanhao.png",
     "url": "https://promilia.wiki/items/401001"
   },
   "banhpiaichatluongcao": {
@@ -4756,7 +4756,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/banhpiaichatluongcao.png",
+    "image": "../../assets/materials/paipaihoanhao.png",
     "url": "https://promilia.wiki/items/401002"
   },
   "banhpipaxuatsac": {
@@ -4787,7 +4787,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/banhpipaxuatsac.png",
+    "image": "../../assets/materials/paipaihoanhao.png",
     "url": "https://promilia.wiki/items/401003"
   },
   "paipaihoanhao": {
@@ -4849,7 +4849,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "../../assets/materials/banhpyecaocap.png",
+    "image": "../../assets/materials/paipaihoanhao.png",
     "url": "https://promilia.wiki/items/401005"
   },
   "nhuyenmoc": {
@@ -5181,7 +5181,7 @@
     "acquisition_sources_zh": [
       "区域采集"
     ],
-    "image": "../../assets/materials/daluavang.png",
+    "image": "../../assets/materials/hematit.png",
     "url": "https://promilia.wiki/items/303005"
   },
   "quangsatrong": {
@@ -5214,7 +5214,7 @@
       "家园-空铁矿场",
       "区域采集"
     ],
-    "image": "../../assets/materials/quangsatrong.png",
+    "image": "../../assets/materials/bactrang.png",
     "url": "https://promilia.wiki/items/303007"
   },
   "nitrat": {
@@ -6313,7 +6313,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botmiluamachvangthongthuong.png",
+    "image": "../../assets/materials/botmiperfectgold.png",
     "url": "https://promilia.wiki/items/1400101"
   },
   "botmijinmaichatluongcao": {
@@ -6344,7 +6344,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botmijinmaichatluongcao.png",
+    "image": "../../assets/materials/botmiperfectgold.png",
     "url": "https://promilia.wiki/items/1400102"
   },
   "botmiluamachvangthuonghang": {
@@ -6375,7 +6375,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botmiluamachvangthuonghang.png",
+    "image": "../../assets/materials/botmiperfectgold.png",
     "url": "https://promilia.wiki/items/1400103"
   },
   "botmiperfectgold": {
@@ -6437,7 +6437,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botmijinmaicaocap.png",
+    "image": "../../assets/materials/botmiperfectgold.png",
     "url": "https://promilia.wiki/items/1400105"
   },
   "khoainghienhinhtrangluoiliemthuong": {
@@ -6468,7 +6468,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/khoainghienhinhtrangluoiliemthuong.png",
+    "image": "../../assets/materials/khoaitaynghienhinhluoiliemtuyethao.png",
     "url": "https://promilia.wiki/items/1400201"
   },
   "khoaitaynghienhinhluoiliemcaocap": {
@@ -6499,7 +6499,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/khoaitaynghienhinhluoiliemcaocap.png",
+    "image": "../../assets/materials/khoaitaynghienhinhluoiliemtuyethao.png",
     "url": "https://promilia.wiki/items/1400202"
   },
   "khoaitaynghienhinhluoiliemtuyethao": {
@@ -6561,7 +6561,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/khoaitaynghienhinhtrangluoiliemhoanhao.png",
+    "image": "../../assets/materials/khoaitaynghienhinhluoiliemtuyethao.png",
     "url": "https://promilia.wiki/items/1400204"
   },
   "khoaitaynghienhinhtrangluoiliemcaocap": {
@@ -6592,7 +6592,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/khoaitaynghienhinhtrangluoiliemcaocap.png",
+    "image": "../../assets/materials/khoaitaynghienhinhluoiliemtuyethao.png",
     "url": "https://promilia.wiki/items/1400205"
   },
   "botothoangdaithuong": {
@@ -6623,7 +6623,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botothoangdaithuong.png",
+    "image": "../../assets/materials/bototsoihoanhao.png",
     "url": "https://promilia.wiki/items/1400301"
   },
   "bototdaichatluongcao": {
@@ -6654,7 +6654,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/bototdaichatluongcao.png",
+    "image": "../../assets/materials/bototsoihoanhao.png",
     "url": "https://promilia.wiki/items/1400302"
   },
   "bototdaithuonghang": {
@@ -6685,7 +6685,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/bototdaithuonghang.png",
+    "image": "../../assets/materials/bototsoihoanhao.png",
     "url": "https://promilia.wiki/items/1400303"
   },
   "bototsoihoanhao": {
@@ -6747,7 +6747,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botothoangdacaocap.png",
+    "image": "../../assets/materials/bototsoihoanhao.png",
     "url": "https://promilia.wiki/items/1400305"
   },
   "sotcachuathongthuong": {
@@ -6778,7 +6778,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/sotcachuathongthuong.png",
+    "image": "../../assets/materials/sotcachua.png",
     "url": "https://promilia.wiki/items/1400401"
   },
   "sotcachuachatluongcao": {
@@ -6809,7 +6809,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/sotcachuachatluongcao.png",
+    "image": "../../assets/materials/sotcachua.png",
     "url": "https://promilia.wiki/items/1400402"
   },
   "sotcachuatuyethao": {
@@ -6840,7 +6840,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/sotcachuatuyethao.png",
+    "image": "../../assets/materials/sotcachua.png",
     "url": "https://promilia.wiki/items/1400403"
   },
   "sotcachuahoanhao": {
@@ -6871,7 +6871,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/sotcachuahoanhao.png",
+    "image": "../../assets/materials/sotcachua.png",
     "url": "https://promilia.wiki/items/1400404"
   },
   "sotcachua": {
@@ -6933,7 +6933,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botngothongthuong.png",
+    "image": "../../assets/materials/botngohoanhao.png",
     "url": "https://promilia.wiki/items/1400501"
   },
   "botngochatluongcao": {
@@ -6964,7 +6964,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botngochatluongcao.png",
+    "image": "../../assets/materials/botngohoanhao.png",
     "url": "https://promilia.wiki/items/1400502"
   },
   "botngothuonghang": {
@@ -6995,7 +6995,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botngothuonghang.png",
+    "image": "../../assets/materials/botngohoanhao.png",
     "url": "https://promilia.wiki/items/1400503"
   },
   "botngohoanhao": {
@@ -7057,7 +7057,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botngocaocap.png",
+    "image": "../../assets/materials/botngohoanhao.png",
     "url": "https://promilia.wiki/items/1400505"
   },
   "botbanhpiahthongthuong": {
@@ -7088,7 +7088,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botbanhpiahthongthuong.png",
+    "image": "../../assets/materials/botperfectpie.png",
     "url": "https://promilia.wiki/items/1400601"
   },
   "botlambanhtartchatluongcao": {
@@ -7119,7 +7119,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botlambanhtartchatluongcao.png",
+    "image": "../../assets/materials/botperfectpie.png",
     "url": "https://promilia.wiki/items/1400602"
   },
   "botbanhpiaixuatsac": {
@@ -7150,7 +7150,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botbanhpiaixuatsac.png",
+    "image": "../../assets/materials/botperfectpie.png",
     "url": "https://promilia.wiki/items/1400603"
   },
   "botperfectpie": {
@@ -7212,7 +7212,7 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "../../assets/materials/botpapicaocap.png",
+    "image": "../../assets/materials/botperfectpie.png",
     "url": "https://promilia.wiki/items/1400605"
   },
   "kyucbinhthuong": {
