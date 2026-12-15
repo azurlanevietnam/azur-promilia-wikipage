@@ -1238,7 +1238,7 @@
   "hatgiongluamachvangthuong": {
     "id": "hatgiongluamachvangthuong",
     "wiki_id": "310001",
-    "name": "Hạt Giống Lúa Mạch Vàng Thường",
+    "name": "Hạt Giống Lúa Mì Vàng Phổ Thông",
     "original_name": "普通金麦种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1263,13 +1263,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed01.png",
+    "image": "../../assets/materials/hatgiongluamachvangthuong.png",
     "url": "https://promilia.wiki/items/310001"
   },
   "hatgiongluamivangchatluongcao": {
     "id": "hatgiongluamivangchatluongcao",
     "wiki_id": "310002",
-    "name": "Hạt giống Lúa Mì Vàng chất lượng cao",
+    "name": "Hạt Giống Lúa Mì Vàng Ưu Tú",
     "original_name": "优质金麦种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1294,13 +1294,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed01.png",
+    "image": "../../assets/materials/hatgiongluamivangchatluongcao.png",
     "url": "https://promilia.wiki/items/310002"
   },
   "hatgiongluamivangxuatsac": {
     "id": "hatgiongluamivangxuatsac",
     "wiki_id": "310003",
-    "name": "Hạt Giống Lúa Mì Vàng Xuất Sắc",
+    "name": "Hạt Giống Lúa Mì Vàng Trác Việt",
     "original_name": "卓越金麦种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1325,7 +1325,7 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed01.png",
+    "image": "../../assets/materials/hatgiongluamivangxuatsac.png",
     "url": "https://promilia.wiki/items/310003"
   },
   "hatgiongluamivanghoanmy": {
@@ -1356,13 +1356,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed01.png",
+    "image": "../../assets/materials/hatgiongluamivanghoanmy.png",
     "url": "https://promilia.wiki/items/310004"
   },
   "hatgiongluamivangcaocap": {
     "id": "hatgiongluamivangcaocap",
     "wiki_id": "310005",
-    "name": "Hạt Giống Lúa Mì Vàng Cao Cấp",
+    "name": "Hạt Giống Lúa Mì Vàng Trân Phẩm",
     "original_name": "臻品金麦种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1387,13 +1387,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed01.png",
+    "image": "../../assets/materials/hatgiongluamivangcaocap.png",
     "url": "https://promilia.wiki/items/310005"
   },
   "hatgiongbaptrantrethuong": {
     "id": "hatgiongbaptrantrethuong",
     "wiki_id": "310006",
-    "name": "Hạt Giống Bắp Tràn Trề Thường",
+    "name": "Hạt Giống Ngô Trĩu Hạt Phổ Thông",
     "original_name": "普通丰盈玉米种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1418,13 +1418,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed02.png",
+    "image": "../../assets/materials/hatgiongbaptrantrethuong.png",
     "url": "https://promilia.wiki/items/310006"
   },
   "hatgiongngochatluongcaonhieuhat": {
     "id": "hatgiongngochatluongcaonhieuhat",
     "wiki_id": "310007",
-    "name": "Hạt giống ngô chất lượng cao, nhiều hạt",
+    "name": "Hạt Giống Ngô Trĩu Hạt Ưu Tú",
     "original_name": "优质丰盈玉米种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1449,13 +1449,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed02.png",
+    "image": "../../assets/materials/hatgiongngochatluongcaonhieuhat.png",
     "url": "https://promilia.wiki/items/310007"
   },
   "hatgiongngouutudoidao": {
     "id": "hatgiongngouutudoidao",
     "wiki_id": "310008",
-    "name": "Hạt giống ngô ưu tú dồi dào",
+    "name": "Hạt Giống Ngô Trĩu Hạt Trác Việt",
     "original_name": "卓越丰盈玉米种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1480,13 +1480,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed02.png",
+    "image": "../../assets/materials/hatgiongngouutudoidao.png",
     "url": "https://promilia.wiki/items/310008"
   },
   "hatgiongngodaydanhoanhao": {
     "id": "hatgiongngodaydanhoanhao",
     "wiki_id": "310009",
-    "name": "Hạt giống ngô đầy đặn hoàn hảo",
+    "name": "Hạt Giống Ngô Trĩu Hạt Hoàn Mỹ",
     "original_name": "完美丰盈玉米种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1511,13 +1511,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed02.png",
+    "image": "../../assets/materials/hatgiongngodaydanhoanhao.png",
     "url": "https://promilia.wiki/items/310009"
   },
   "hatgiongngocaocap": {
     "id": "hatgiongngocaocap",
     "wiki_id": "310010",
-    "name": "Hạt giống ngô cao cấp",
+    "name": "Hạt Giống Ngô Trĩu Hạt Trân Phẩm",
     "original_name": "臻品丰盈玉米种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1542,13 +1542,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed02.png",
+    "image": "../../assets/materials/hatgiongngocaocap.png",
     "url": "https://promilia.wiki/items/310010"
   },
   "hathonglaloigionthuong": {
     "id": "hathonglaloigionthuong",
     "wiki_id": "310011",
-    "name": "Hạt Hồng La Lõi Giòn Thường",
+    "name": "Hạt Giống Cải Đỏ Lõi Giòn Phổ Thông",
     "original_name": "普通脆心红萝种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1573,13 +1573,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed05.png",
+    "image": "../../assets/materials/hathonglaloigionthuong.png",
     "url": "https://promilia.wiki/items/310011"
   },
   "hathonglotimgionchatluongcao": {
     "id": "hathonglotimgionchatluongcao",
     "wiki_id": "310012",
-    "name": "Hạt Hồng Lô Tim Giòn Chất Lượng Cao",
+    "name": "Hạt Giống Cải Đỏ Lõi Giòn Ưu Tú",
     "original_name": "优质脆心红萝种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1604,13 +1604,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed05.png",
+    "image": "../../assets/materials/hathonglotimgionchatluongcao.png",
     "url": "https://promilia.wiki/items/310012"
   },
   "hathonglaloigiontuyetthe": {
     "id": "hathonglaloigiontuyetthe",
     "wiki_id": "310013",
-    "name": "Hạt Hồng La Lõi Giòn Tuyệt Thế",
+    "name": "Hạt Giống Cải Đỏ Lõi Giòn Trác Việt",
     "original_name": "卓越脆心红萝种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1635,13 +1635,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed05.png",
+    "image": "../../assets/materials/hathonglaloigiontuyetthe.png",
     "url": "https://promilia.wiki/items/310013"
   },
   "hathonglaloigionhoanmy": {
     "id": "hathonglaloigionhoanmy",
     "wiki_id": "310014",
-    "name": "Hạt Hồng La Lõi Giòn Hoàn Mỹ",
+    "name": "Hạt Giống Cải Đỏ Lõi Giòn Hoàn Mỹ",
     "original_name": "完美脆心红萝种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1666,13 +1666,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed05.png",
+    "image": "../../assets/materials/hathonglaloigionhoanmy.png",
     "url": "https://promilia.wiki/items/310014"
   },
   "hatcaithaotraitimgioncaocap": {
     "id": "hatcaithaotraitimgioncaocap",
     "wiki_id": "310015",
-    "name": "Hạt Cải Thảo Trái Tim Giòn Cao Cấp",
+    "name": "Hạt Giống Cải Đỏ Lõi Giòn Trân Phẩm",
     "original_name": "臻品脆心红萝种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1697,13 +1697,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed05.png",
+    "image": "../../assets/materials/hatcaithaotraitimgioncaocap.png",
     "url": "https://promilia.wiki/items/310015"
   },
   "hatkhoailuoiliemthuong": {
     "id": "hatkhoailuoiliemthuong",
     "wiki_id": "310016",
-    "name": "Hạt Khoai Lưỡi Liềm Thường",
+    "name": "Hạt Giống Khoai Trăng Non Phổ Thông",
     "original_name": "普通新月薯种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1728,13 +1728,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed07.png",
+    "image": "../../assets/materials/hatkhoailuoiliemthuong.png",
     "url": "https://promilia.wiki/items/310016"
   },
   "hatgiongkhoaitaytrangnonchatluongcao": {
     "id": "hatgiongkhoaitaytrangnonchatluongcao",
     "wiki_id": "310017",
-    "name": "Hạt Giống Khoai Tây Trăng Non Chất Lượng Cao",
+    "name": "Hạt Giống Khoai Trăng Non Ưu Tú",
     "original_name": "优质新月薯种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1759,13 +1759,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed07.png",
+    "image": "../../assets/materials/hatgiongkhoaitaytrangnonchatluongcao.png",
     "url": "https://promilia.wiki/items/310017"
   },
   "hatkhoaitrangluoiliemcaocap": {
     "id": "hatkhoaitrangluoiliemcaocap",
     "wiki_id": "310018",
-    "name": "Hạt Khoai Trăng Lưỡi Liềm Cao Cấp",
+    "name": "Hạt Giống Khoai Trăng Non Trác Việt",
     "original_name": "卓越新月薯种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1790,13 +1790,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed07.png",
+    "image": "../../assets/materials/hatkhoaitrangluoiliemcaocap.png",
     "url": "https://promilia.wiki/items/310018"
   },
   "hatkhoaitrangluoiliemhoanmy": {
     "id": "hatkhoaitrangluoiliemhoanmy",
     "wiki_id": "310019",
-    "name": "Hạt Khoai Trăng Lưỡi Liềm Hoàn Mỹ",
+    "name": "Hạt Giống Khoai Trăng Non Hoàn Mỹ",
     "original_name": "完美新月薯种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1821,13 +1821,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed07.png",
+    "image": "../../assets/materials/hatkhoaitrangluoiliemhoanmy.png",
     "url": "https://promilia.wiki/items/310019"
   },
   "hatgiongkhoaitayhinhluoiliemcaocap": {
     "id": "hatgiongkhoaitayhinhluoiliemcaocap",
     "wiki_id": "310020",
-    "name": "Hạt giống khoai tây hình lưỡi liềm cao cấp",
+    "name": "Hạt Giống Khoai Trăng Non Trân Phẩm",
     "original_name": "臻品新月薯种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1852,13 +1852,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed07.png",
+    "image": "../../assets/materials/hatgiongkhoaitayhinhluoiliemcaocap.png",
     "url": "https://promilia.wiki/items/310020"
   },
   "hattieusoithuong": {
     "id": "hattieusoithuong",
     "wiki_id": "310021",
-    "name": "Hạt Tiêu Sói Thường",
+    "name": "Hạt Giống Ớt Sói Phổ Thông",
     "original_name": "普通狼椒种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1883,13 +1883,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed08.png",
+    "image": "../../assets/materials/hattieusoithuong.png",
     "url": "https://promilia.wiki/items/310021"
   },
   "hattieusoichatluongcao": {
     "id": "hattieusoichatluongcao",
     "wiki_id": "310022",
-    "name": "Hạt Tiêu Sói chất lượng cao",
+    "name": "Hạt Giống Ớt Sói Ưu Tú",
     "original_name": "优质狼椒种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1914,13 +1914,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed08.png",
+    "image": "../../assets/materials/hattieusoichatluongcao.png",
     "url": "https://promilia.wiki/items/310022"
   },
   "hattieusoitroixuat": {
     "id": "hattieusoitroixuat",
     "wiki_id": "310023",
-    "name": "Hạt Tiêu Sói Trội Xuất",
+    "name": "Hạt Giống Ớt Sói Trác Việt",
     "original_name": "卓越狼椒种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1945,13 +1945,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed08.png",
+    "image": "../../assets/materials/hattieusoitroixuat.png",
     "url": "https://promilia.wiki/items/310023"
   },
   "hattieusoihoanmy": {
     "id": "hattieusoihoanmy",
     "wiki_id": "310024",
-    "name": "Hạt Tiêu Sói Hoàn Mỹ",
+    "name": "Hạt Giống Ớt Sói Hoàn Mỹ",
     "original_name": "完美狼椒种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -1976,13 +1976,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed08.png",
+    "image": "../../assets/materials/hattieusoihoanmy.png",
     "url": "https://promilia.wiki/items/310024"
   },
   "hattieusoithuonghang": {
     "id": "hattieusoithuonghang",
     "wiki_id": "310025",
-    "name": "Hạt Tiêu Sói Thượng Hạng",
+    "name": "Hạt Giống Ớt Sói Trân Phẩm",
     "original_name": "臻品狼椒种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2007,13 +2007,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed08.png",
+    "image": "../../assets/materials/hattieusoithuonghang.png",
     "url": "https://promilia.wiki/items/310025"
   },
   "hatcachuadothuong": {
     "id": "hatcachuadothuong",
     "wiki_id": "310026",
-    "name": "Hạt Cà Chua Đỏ Thường",
+    "name": "Hạt Giống Cà Chua Đỏ Phổ Thông",
     "original_name": "普通红茄种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2038,13 +2038,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed10.png",
+    "image": "../../assets/materials/hatcachuadothuong.png",
     "url": "https://promilia.wiki/items/310026"
   },
   "hatcachuabidochatluongcao": {
     "id": "hatcachuabidochatluongcao",
     "wiki_id": "310027",
-    "name": "Hạt cà chua bi đỏ chất lượng cao",
+    "name": "Hạt Giống Cà Chua Đỏ Ưu Tú",
     "original_name": "优质红茄种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2069,13 +2069,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed10.png",
+    "image": "../../assets/materials/hatcachuabidochatluongcao.png",
     "url": "https://promilia.wiki/items/310027"
   },
   "hatcachuadotuyetsac": {
     "id": "hatcachuadotuyetsac",
     "wiki_id": "310028",
-    "name": "Hạt Cà Chua Đỏ Tuyệt Sắc",
+    "name": "Hạt Giống Cà Chua Đỏ Trác Việt",
     "original_name": "卓越红茄种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2100,13 +2100,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed10.png",
+    "image": "../../assets/materials/hatcachuadotuyetsac.png",
     "url": "https://promilia.wiki/items/310028"
   },
   "hatcachuadohoanmy": {
     "id": "hatcachuadohoanmy",
     "wiki_id": "310029",
-    "name": "Hạt Cà Chua Đỏ Hoàn Mỹ",
+    "name": "Hạt Giống Cà Chua Đỏ Hoàn Mỹ",
     "original_name": "完美红茄种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2131,13 +2131,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed10.png",
+    "image": "../../assets/materials/hatcachuadohoanmy.png",
     "url": "https://promilia.wiki/items/310029"
   },
   "hatgiongcachuadothuonghang": {
     "id": "hatgiongcachuadothuonghang",
     "wiki_id": "310030",
-    "name": "Hạt giống cà chua đỏ thượng hạng",
+    "name": "Hạt Giống Cà Chua Đỏ Trân Phẩm",
     "original_name": "臻品红茄种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2162,13 +2162,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed10.png",
+    "image": "../../assets/materials/hatgiongcachuadothuonghang.png",
     "url": "https://promilia.wiki/items/310030"
   },
   "hatthuylinhquathuong": {
     "id": "hatthuylinhquathuong",
     "wiki_id": "310031",
-    "name": "Hạt Thủy Linh Qua Thường",
+    "name": "Hạt Giống Dưa Thủy Linh Phổ Thông",
     "original_name": "普通水灵瓜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2193,13 +2193,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed06.png",
+    "image": "../../assets/materials/hatthuylinhquathuong.png",
     "url": "https://promilia.wiki/items/310031"
   },
   "hatgiongduahauthuylinhchatluongcao": {
     "id": "hatgiongduahauthuylinhchatluongcao",
     "wiki_id": "310032",
-    "name": "Hạt giống dưa hấu Thủy Linh chất lượng cao",
+    "name": "Hạt Giống Dưa Thủy Linh Ưu Tú",
     "original_name": "优质水灵瓜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2224,13 +2224,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed06.png",
+    "image": "../../assets/materials/hatgiongduahauthuylinhchatluongcao.png",
     "url": "https://promilia.wiki/items/310032"
   },
   "hatthuylinhquatuyetsac": {
     "id": "hatthuylinhquatuyetsac",
     "wiki_id": "310033",
-    "name": "Hạt Thủy Linh Qua Tuyệt Sắc",
+    "name": "Hạt Giống Dưa Thủy Linh Trác Việt",
     "original_name": "卓越水灵瓜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2255,13 +2255,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed06.png",
+    "image": "../../assets/materials/hatthuylinhquatuyetsac.png",
     "url": "https://promilia.wiki/items/310033"
   },
   "hatbithuylinhhoanmy": {
     "id": "hatbithuylinhhoanmy",
     "wiki_id": "310034",
-    "name": "Hạt Bí Thủy Linh Hoàn Mỹ",
+    "name": "Hạt Giống Dưa Thủy Linh Hoàn Mỹ",
     "original_name": "完美水灵瓜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2286,13 +2286,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed06.png",
+    "image": "../../assets/materials/hatbithuylinhhoanmy.png",
     "url": "https://promilia.wiki/items/310034"
   },
   "hatduanuoclinhthuonghang": {
     "id": "hatduanuoclinhthuonghang",
     "wiki_id": "310035",
-    "name": "Hạt Dưa Nước Linh Thượng Hạng",
+    "name": "Hạt Giống Dưa Thủy Linh Trân Phẩm",
     "original_name": "臻品水灵瓜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2317,13 +2317,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed06.png",
+    "image": "../../assets/materials/hatduanuoclinhthuonghang.png",
     "url": "https://promilia.wiki/items/310035"
   },
   "hatgiongbapcaitimruottrangthuong": {
     "id": "hatgiongbapcaitimruottrangthuong",
     "wiki_id": "310036",
-    "name": "Hạt giống bắp cải tím ruột trắng thường",
+    "name": "Hạt Giống Bắp Cải Lõi Ngọt Phổ Thông",
     "original_name": "普通糖心包菜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2348,13 +2348,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed03.png",
+    "image": "../../assets/materials/hatgiongbapcaitimruottrangthuong.png",
     "url": "https://promilia.wiki/items/310036"
   },
   "hatgiongbapcairuottimchatluongcao": {
     "id": "hatgiongbapcairuottimchatluongcao",
     "wiki_id": "310037",
-    "name": "Hạt giống bắp cải ruột tím chất lượng cao",
+    "name": "Hạt Giống Bắp Cải Lõi Ngọt Ưu Tú",
     "original_name": "优质糖心包菜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2379,13 +2379,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed03.png",
+    "image": "../../assets/materials/hatgiongbapcairuottimchatluongcao.png",
     "url": "https://promilia.wiki/items/310037"
   },
   "hatgiongbapcairuottimzhuoyue": {
     "id": "hatgiongbapcairuottimzhuoyue",
     "wiki_id": "310038",
-    "name": "Hạt giống bắp cải ruột tím Zhuoyue",
+    "name": "Hạt Giống Bắp Cải Lõi Ngọt Trác Việt",
     "original_name": "卓越糖心包菜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2410,13 +2410,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed03.png",
+    "image": "../../assets/materials/hatgiongbapcairuottimzhuoyue.png",
     "url": "https://promilia.wiki/items/310038"
   },
   "hatgiongbapcaitimduonghoanmy": {
     "id": "hatgiongbapcaitimduonghoanmy",
     "wiki_id": "310039",
-    "name": "Hạt giống Bắp Cải Tim Đường Hoàn Mỹ",
+    "name": "Hạt Giống Bắp Cải Lõi Ngọt Hoàn Mỹ",
     "original_name": "完美糖心包菜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2441,13 +2441,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed03.png",
+    "image": "../../assets/materials/hatgiongbapcaitimduonghoanmy.png",
     "url": "https://promilia.wiki/items/310039"
   },
   "hatgiongbapcairuottimzhenpin": {
     "id": "hatgiongbapcairuottimzhenpin",
     "wiki_id": "310040",
-    "name": "Hạt giống bắp cải ruột tím Zhenpin",
+    "name": "Hạt Giống Bắp Cải Lõi Ngọt Trân Phẩm",
     "original_name": "臻品糖心包菜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2472,13 +2472,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed03.png",
+    "image": "../../assets/materials/hatgiongbapcairuottimzhenpin.png",
     "url": "https://promilia.wiki/items/310040"
   },
   "hatbingovangchaybasic": {
     "id": "hatbingovangchaybasic",
     "wiki_id": "310046",
-    "name": "Hạt Bí Ngô Vàng Chảy Basic",
+    "name": "Hạt Giống Bí Ngô Cát Vàng Phổ Thông",
     "original_name": "普通金沙南瓜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2503,13 +2503,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed04.png",
+    "image": "../../assets/materials/hatbingovangchaybasic.png",
     "url": "https://promilia.wiki/items/310046"
   },
   "hatgiongbingovangchatluongcao": {
     "id": "hatgiongbingovangchatluongcao",
     "wiki_id": "310047",
-    "name": "Hạt giống bí ngô vàng chất lượng cao",
+    "name": "Hạt Giống Bí Ngô Cát Vàng Ưu Tú",
     "original_name": "优质金沙南瓜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2534,13 +2534,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed04.png",
+    "image": "../../assets/materials/hatgiongbingovangchatluongcao.png",
     "url": "https://promilia.wiki/items/310047"
   },
   "hatbingovangongxuatsac": {
     "id": "hatbingovangongxuatsac",
     "wiki_id": "310048",
-    "name": "Hạt Bí Ngô Vàng Óng Xuất Sắc",
+    "name": "Hạt Giống Bí Ngô Cát Vàng Trác Việt",
     "original_name": "卓越金沙南瓜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2565,13 +2565,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed04.png",
+    "image": "../../assets/materials/hatbingovangongxuatsac.png",
     "url": "https://promilia.wiki/items/310048"
   },
   "hatbingonhantrungmuoihoanmy": {
     "id": "hatbingonhantrungmuoihoanmy",
     "wiki_id": "310049",
-    "name": "Hạt Bí Ngô Nhân Trứng Muối Hoàn Mỹ",
+    "name": "Hạt Giống Bí Ngô Cát Vàng Hoàn Mỹ",
     "original_name": "完美金沙南瓜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2596,13 +2596,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed04.png",
+    "image": "../../assets/materials/hatbingonhantrungmuoihoanmy.png",
     "url": "https://promilia.wiki/items/310049"
   },
   "hatbingovangchaycaocap": {
     "id": "hatbingovangchaycaocap",
     "wiki_id": "310050",
-    "name": "Hạt Bí Ngô Vàng Chảy Cao Cấp",
+    "name": "Hạt Giống Bí Ngô Cát Vàng Trân Phẩm",
     "original_name": "臻品金沙南瓜种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2627,13 +2627,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed04.png",
+    "image": "../../assets/materials/hatbingovangchaycaocap.png",
     "url": "https://promilia.wiki/items/310050"
   },
   "hatcaytramoi": {
     "id": "hatcaytramoi",
     "wiki_id": "310901",
-    "name": "Hạt cây trâm ổi",
+    "name": "Hạt Giống Gai Trăng",
     "original_name": "月麻种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2658,13 +2658,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed11.png",
+    "image": "../../assets/materials/hatcaytramoi.png",
     "url": "https://promilia.wiki/items/310901"
   },
   "hatgiongbongmay": {
     "id": "hatgiongbongmay",
     "wiki_id": "310902",
-    "name": "Hạt giống Bông Mây",
+    "name": "Hạt Giống Bông Mây",
     "original_name": "云棉种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -2689,13 +2689,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed12.png",
+    "image": "../../assets/materials/hatgiongbongmay.png",
     "url": "https://promilia.wiki/items/310902"
   },
   "hatgiongcayanquayinzhi": {
     "id": "hatgiongcayanquayinzhi",
     "wiki_id": "310970",
-    "name": "Hạt giống cây ăn quả Yinzhi",
+    "name": "Hạt Giống Cây Quả Nhân Tử",
     "original_name": "因子果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -2720,13 +2720,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3-backpack/tex_icon_item_seedex02.png",
+    "image": "../../assets/materials/hatgiongcayanquayinzhi.png",
     "url": "https://promilia.wiki/items/310970"
   },
   "hatgiongcayanquayinzhi_2": {
     "id": "hatgiongcayanquayinzhi_2",
     "wiki_id": "310971",
-    "name": "Hạt giống cây ăn quả Yinzhi",
+    "name": "Hạt Giống Cây Quả Nhân Tử",
     "original_name": "因子果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -2749,13 +2749,13 @@
     "description_zh": "因子果树的种子，能够重复收获调整奇波因子的果实。只能种植在2x2的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/media/cbt3-backpack/tex_icon_item_seedex02.png",
+    "image": "../../assets/materials/hatgiongcayanquayinzhi_2.png",
     "url": "https://promilia.wiki/items/310971"
   },
   "hatgiongcayanquayinzhi_3": {
     "id": "hatgiongcayanquayinzhi_3",
     "wiki_id": "310972",
-    "name": "Hạt giống cây ăn quả Yinzhi",
+    "name": "Hạt Giống Cây Quả Nhân Tử",
     "original_name": "因子果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -2778,13 +2778,13 @@
     "description_zh": "因子果树的种子，能够重复收获调整奇波因子的果实。只能种植在2x2的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/media/cbt3-backpack/tex_icon_item_seedex02.png",
+    "image": "../../assets/materials/hatgiongcayanquayinzhi_3.png",
     "url": "https://promilia.wiki/items/310972"
   },
   "hatgiongcayanquayinzhi_4": {
     "id": "hatgiongcayanquayinzhi_4",
     "wiki_id": "310973",
-    "name": "Hạt giống cây ăn quả Yinzhi",
+    "name": "Hạt Giống Cây Quả Nhân Tử",
     "original_name": "因子果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -2807,13 +2807,13 @@
     "description_zh": "因子果树的种子，能够重复收获调整奇波因子的果实。只能种植在2x2的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/media/cbt3-backpack/tex_icon_item_seedex02.png",
+    "image": "../../assets/materials/hatgiongcayanquayinzhi_4.png",
     "url": "https://promilia.wiki/items/310973"
   },
   "hatgiongcayanquayinzhi_5": {
     "id": "hatgiongcayanquayinzhi_5",
     "wiki_id": "310974",
-    "name": "Hạt giống cây ăn quả Yinzhi",
+    "name": "Hạt Giống Cây Quả Nhân Tử",
     "original_name": "因子果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -2836,13 +2836,13 @@
     "description_zh": "因子果树的种子，能够重复收获调整奇波因子的果实。只能种植在2x2的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/media/cbt3-backpack/tex_icon_item_seedex02.png",
+    "image": "../../assets/materials/hatgiongcayanquayinzhi_5.png",
     "url": "https://promilia.wiki/items/310974"
   },
   "hatcayquangontinh": {
     "id": "hatcayquangontinh",
     "wiki_id": "310975",
-    "name": "Hạt Cây Quả Ngôn Tinh",
+    "name": "Hạt Giống Cây Quả Ngôn Tinh",
     "original_name": "星语果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -2867,13 +2867,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3-backpack/tex_icon_item_seedex01.png",
+    "image": "../../assets/materials/hatcayquangontinh.png",
     "url": "https://promilia.wiki/items/310975"
   },
   "hatcayquangontinh_2": {
     "id": "hatcayquangontinh_2",
     "wiki_id": "310976",
-    "name": "Hạt Cây Quả Ngôn Tinh",
+    "name": "Hạt Giống Cây Quả Ngôn Tinh",
     "original_name": "星语果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -2896,13 +2896,13 @@
     "description_zh": "星语果树的种子，能够重复收获各种为奇波提供经验值的果实。只能种植在1x1的良田上。 首次成熟需要24小时，之后每12小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/media/cbt3-backpack/tex_icon_item_seedex01.png",
+    "image": "../../assets/materials/hatcayquangontinh_2.png",
     "url": "https://promilia.wiki/items/310976"
   },
   "hatcayquangontinh_3": {
     "id": "hatcayquangontinh_3",
     "wiki_id": "310977",
-    "name": "Hạt Cây Quả Ngôn Tinh",
+    "name": "Hạt Giống Cây Quả Ngôn Tinh",
     "original_name": "星语果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -2925,13 +2925,13 @@
     "description_zh": "星语果树的种子，能够重复收获各种为奇波提供经验值的果实。只能种植在1x1的良田上。 首次成熟需要24小时，之后每12小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/media/cbt3-backpack/tex_icon_item_seedex01.png",
+    "image": "../../assets/materials/hatcayquangontinh_3.png",
     "url": "https://promilia.wiki/items/310977"
   },
   "hatcayquangontinh_4": {
     "id": "hatcayquangontinh_4",
     "wiki_id": "310978",
-    "name": "Hạt Cây Quả Ngôn Tinh",
+    "name": "Hạt Giống Cây Quả Ngôn Tinh",
     "original_name": "星语果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -2954,13 +2954,13 @@
     "description_zh": "星语果树的种子，能够重复收获各种为奇波提供经验值的果实。只能种植在1x1的良田上。 首次成熟需要24小时，之后每12小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/media/cbt3-backpack/tex_icon_item_seedex01.png",
+    "image": "../../assets/materials/hatcayquangontinh_4.png",
     "url": "https://promilia.wiki/items/310978"
   },
   "hatcayquangontinh_5": {
     "id": "hatcayquangontinh_5",
     "wiki_id": "310979",
-    "name": "Hạt Cây Quả Ngôn Tinh",
+    "name": "Hạt Giống Cây Quả Ngôn Tinh",
     "original_name": "星语果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -2983,13 +2983,13 @@
     "description_zh": "星语果树的种子，能够重复收获各种为奇波提供经验值的果实。只能种植在1x1的良田上。 首次成熟需要24小时，之后每12小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/media/cbt3-backpack/tex_icon_item_seedex01.png",
+    "image": "../../assets/materials/hatcayquangontinh_5.png",
     "url": "https://promilia.wiki/items/310979"
   },
   "hatgiongpipithuong": {
     "id": "hatgiongpipithuong",
     "wiki_id": "311909",
-    "name": "Hạt giống Pipi thường",
+    "name": "Hạt Giống Quả Pipa Phổ Thông",
     "original_name": "普通派派种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3014,13 +3014,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed19.png",
+    "image": "../../assets/materials/hatgiongpipithuong.png",
     "url": "https://promilia.wiki/items/311909"
   },
   "hatgiongpipachatluongcao": {
     "id": "hatgiongpipachatluongcao",
     "wiki_id": "311910",
-    "name": "Hạt giống Pipa chất lượng cao",
+    "name": "Hạt Giống Quả Pipa Ưu Tú",
     "original_name": "优质派派种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3045,13 +3045,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed19.png",
+    "image": "../../assets/materials/hatgiongpipachatluongcao.png",
     "url": "https://promilia.wiki/items/311910"
   },
   "hatgiongpapixuatsac": {
     "id": "hatgiongpapixuatsac",
     "wiki_id": "311911",
-    "name": "Hạt giống Papi xuất sắc",
+    "name": "Hạt Giống Quả Pipa Trác Việt",
     "original_name": "卓越派派种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3076,13 +3076,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed19.png",
+    "image": "../../assets/materials/hatgiongpapixuatsac.png",
     "url": "https://promilia.wiki/items/311911"
   },
   "hatgiongpaipaihoanmy": {
     "id": "hatgiongpaipaihoanmy",
     "wiki_id": "311912",
-    "name": "Hạt giống Pai Pai Hoàn Mỹ",
+    "name": "Hạt Giống Quả Pipa Hoàn Mỹ",
     "original_name": "完美派派种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3107,13 +3107,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed19.png",
+    "image": "../../assets/materials/hatgiongpaipaihoanmy.png",
     "url": "https://promilia.wiki/items/311912"
   },
   "hatgiongpipacaocap": {
     "id": "hatgiongpipacaocap",
     "wiki_id": "311913",
-    "name": "Hạt giống Pipa Cao Cấp",
+    "name": "Hạt Giống Quả Pipa Trân Phẩm",
     "original_name": "臻品派派种子",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3138,13 +3138,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_seed19.png",
+    "image": "../../assets/materials/hatgiongpipacaocap.png",
     "url": "https://promilia.wiki/items/311913"
   },
   "hatcaytrainguonmach": {
     "id": "hatcaytrainguonmach",
     "wiki_id": "311914",
-    "name": "Hạt Cây Trái Nguồn Mạch",
+    "name": "Hạt Giống Cây Quả Nguyên Mạch",
     "original_name": "源脉果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -3169,13 +3169,13 @@
     "acquisition_sources_zh": [
       "栗栗花小铺购买"
     ],
-    "image": "https://promilia.wiki/api/media/v1/5280a6fb15c2ae8296773edf5111644ca0d1aa659ca3894cb6918a62e8bda856",
+    "image": "../../assets/materials/hatcaytrainguonmach.png",
     "url": "https://promilia.wiki/items/311914"
   },
   "hatcaytrainguonmach_2": {
     "id": "hatcaytrainguonmach_2",
     "wiki_id": "311915",
-    "name": "Hạt Cây Trái Nguồn Mạch",
+    "name": "Hạt Giống Cây Quả Nguyên Mạch",
     "original_name": "源脉果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -3198,13 +3198,13 @@
     "description_zh": "源脉果树的种子，能够重复收获升奇波源脉的源脉果。只能种植在1x1的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/api/media/v1/5280a6fb15c2ae8296773edf5111644ca0d1aa659ca3894cb6918a62e8bda856",
+    "image": "../../assets/materials/hatcaytrainguonmach_2.png",
     "url": "https://promilia.wiki/items/311915"
   },
   "hatcaytrainguonmach_3": {
     "id": "hatcaytrainguonmach_3",
     "wiki_id": "311916",
-    "name": "Hạt Cây Trái Nguồn Mạch",
+    "name": "Hạt Giống Cây Quả Nguyên Mạch",
     "original_name": "源脉果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -3227,13 +3227,13 @@
     "description_zh": "源脉果树的种子，能够重复收获升奇波源脉的源脉果。只能种植在1x1的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/api/media/v1/5280a6fb15c2ae8296773edf5111644ca0d1aa659ca3894cb6918a62e8bda856",
+    "image": "../../assets/materials/hatcaytrainguonmach_3.png",
     "url": "https://promilia.wiki/items/311916"
   },
   "hatcaytrainguonmach_4": {
     "id": "hatcaytrainguonmach_4",
     "wiki_id": "311917",
-    "name": "Hạt Cây Trái Nguồn Mạch",
+    "name": "Hạt Giống Cây Quả Nguyên Mạch",
     "original_name": "源脉果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -3256,13 +3256,13 @@
     "description_zh": "源脉果树的种子，能够重复收获升奇波源脉的源脉果。只能种植在1x1的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/api/media/v1/5280a6fb15c2ae8296773edf5111644ca0d1aa659ca3894cb6918a62e8bda856",
+    "image": "../../assets/materials/hatcaytrainguonmach_4.png",
     "url": "https://promilia.wiki/items/311917"
   },
   "hatcaytrainguonmach_5": {
     "id": "hatcaytrainguonmach_5",
     "wiki_id": "311918",
-    "name": "Hạt Cây Trái Nguồn Mạch",
+    "name": "Hạt Giống Cây Quả Nguyên Mạch",
     "original_name": "源脉果树种子",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -3285,13 +3285,13 @@
     "description_zh": "源脉果树的种子，能够重复收获升奇波源脉的源脉果。只能种植在1x1的良田上。 首次成熟需要48小时，之后每24小时可重复收获一次。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/api/media/v1/5280a6fb15c2ae8296773edf5111644ca0d1aa659ca3894cb6918a62e8bda856",
+    "image": "../../assets/materials/hatcaytrainguonmach_5.png",
     "url": "https://promilia.wiki/items/311918"
   },
   "luamivangthuong": {
     "id": "luamivangthuong",
     "wiki_id": "400101",
-    "name": "Lúa Mì Vàng Thường",
+    "name": "Lúa Mì Vàng Phổ Thông",
     "original_name": "普通金麦",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3318,13 +3318,13 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop01.png",
+    "image": "../../assets/materials/luamivangthuong.png",
     "url": "https://promilia.wiki/items/400101"
   },
   "luamivangchatluongcao": {
     "id": "luamivangchatluongcao",
     "wiki_id": "400102",
-    "name": "Lúa mì vàng chất lượng cao",
+    "name": "Lúa Mì Vàng Ưu Tú",
     "original_name": "优质金麦",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3349,13 +3349,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop01.png",
+    "image": "../../assets/materials/luamivangchatluongcao.png",
     "url": "https://promilia.wiki/items/400102"
   },
   "banhmivangxuatsac": {
     "id": "banhmivangxuatsac",
     "wiki_id": "400103",
-    "name": "Bánh Mì Vàng Xuất Sắc",
+    "name": "Lúa Mì Vàng Trác Việt",
     "original_name": "卓越金麦",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3380,13 +3380,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop01.png",
+    "image": "../../assets/materials/banhmivangxuatsac.png",
     "url": "https://promilia.wiki/items/400103"
   },
   "microvanghoanmy": {
     "id": "microvanghoanmy",
     "wiki_id": "400104",
-    "name": "Micro Vàng Hoàn Mỹ",
+    "name": "Lúa Mì Vàng Hoàn Mỹ",
     "original_name": "完美金麦",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3411,13 +3411,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop01.png",
+    "image": "../../assets/materials/microvanghoanmy.png",
     "url": "https://promilia.wiki/items/400104"
   },
   "luamivangcaocap": {
     "id": "luamivangcaocap",
     "wiki_id": "400105",
-    "name": "Lúa mì vàng cao cấp",
+    "name": "Lúa Mì Vàng Trân Phẩm",
     "original_name": "臻品金麦",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3442,13 +3442,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop01.png",
+    "image": "../../assets/materials/luamivangcaocap.png",
     "url": "https://promilia.wiki/items/400105"
   },
   "khoaitayhinhluoiliemthongthuong": {
     "id": "khoaitayhinhluoiliemthongthuong",
     "wiki_id": "400201",
-    "name": "Khoai tây hình lưỡi liềm thông thường",
+    "name": "Khoai Trăng Non Phổ Thông",
     "original_name": "普通新月薯",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3475,13 +3475,13 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop07.png",
+    "image": "../../assets/materials/khoaitayhinhluoiliemthongthuong.png",
     "url": "https://promilia.wiki/items/400201"
   },
   "khoaitayhinhluoiliemchatluongcao": {
     "id": "khoaitayhinhluoiliemchatluongcao",
     "wiki_id": "400202",
-    "name": "Khoai tây hình lưỡi liềm chất lượng cao",
+    "name": "Khoai Trăng Non Ưu Tú",
     "original_name": "优质新月薯",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3506,13 +3506,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop07.png",
+    "image": "../../assets/materials/khoaitayhinhluoiliemchatluongcao.png",
     "url": "https://promilia.wiki/items/400202"
   },
   "khoaitayluoiliemxuatsac": {
     "id": "khoaitayluoiliemxuatsac",
     "wiki_id": "400203",
-    "name": "Khoai Tây Lưỡi Liềm Xuất Sắc",
+    "name": "Khoai Trăng Non Trác Việt",
     "original_name": "卓越新月薯",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3537,13 +3537,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop07.png",
+    "image": "../../assets/materials/khoaitayluoiliemxuatsac.png",
     "url": "https://promilia.wiki/items/400203"
   },
   "khoaitayhinhluoiliemhoanhao": {
     "id": "khoaitayhinhluoiliemhoanhao",
     "wiki_id": "400204",
-    "name": "Khoai tây hình lưỡi liềm hoàn hảo",
+    "name": "Khoai Trăng Non Hoàn Mỹ",
     "original_name": "完美新月薯",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3568,13 +3568,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop07.png",
+    "image": "../../assets/materials/khoaitayhinhluoiliemhoanhao.png",
     "url": "https://promilia.wiki/items/400204"
   },
   "khoaitayhinhluoiliemcaocap": {
     "id": "khoaitayhinhluoiliemcaocap",
     "wiki_id": "400205",
-    "name": "Khoai tây hình lưỡi liềm cao cấp",
+    "name": "Khoai Trăng Non Trân Phẩm",
     "original_name": "臻品新月薯",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3599,13 +3599,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop07.png",
+    "image": "../../assets/materials/khoaitayhinhluoiliemcaocap.png",
     "url": "https://promilia.wiki/items/400205"
   },
   "baptrantrethuong": {
     "id": "baptrantrethuong",
     "wiki_id": "400301",
-    "name": "Bắp Tràn Trề Thường",
+    "name": "Ngô Trĩu Hạt Phổ Thông",
     "original_name": "普通丰盈玉米",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3632,13 +3632,13 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop02.png",
+    "image": "../../assets/materials/baptrantrethuong.png",
     "url": "https://promilia.wiki/items/400301"
   },
   "bapchatluongcaomapmap": {
     "id": "bapchatluongcaomapmap",
     "wiki_id": "400302",
-    "name": "Bắp chất lượng cao, mập mạp",
+    "name": "Ngô Trĩu Hạt Ưu Tú",
     "original_name": "优质丰盈玉米",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3663,13 +3663,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop02.png",
+    "image": "../../assets/materials/bapchatluongcaomapmap.png",
     "url": "https://promilia.wiki/items/400302"
   },
   "bapdayaptuyetvoi": {
     "id": "bapdayaptuyetvoi",
     "wiki_id": "400303",
-    "name": "Bắp đầy ắp tuyệt vời",
+    "name": "Ngô Trĩu Hạt Trác Việt",
     "original_name": "卓越丰盈玉米",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3694,13 +3694,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop02.png",
+    "image": "../../assets/materials/bapdayaptuyetvoi.png",
     "url": "https://promilia.wiki/items/400303"
   },
   "bapdaydanhoanhao": {
     "id": "bapdaydanhoanhao",
     "wiki_id": "400304",
-    "name": "Bắp đầy đặn hoàn hảo",
+    "name": "Ngô Trĩu Hạt Hoàn Mỹ",
     "original_name": "完美丰盈玉米",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3725,13 +3725,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop02.png",
+    "image": "../../assets/materials/bapdaydanhoanhao.png",
     "url": "https://promilia.wiki/items/400304"
   },
   "bapngotdaydancaocap": {
     "id": "bapngotdaydancaocap",
     "wiki_id": "400305",
-    "name": "Bắp ngọt đầy đặn cao cấp",
+    "name": "Ngô Trĩu Hạt Trân Phẩm",
     "original_name": "臻品丰盈玉米",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3756,13 +3756,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop02.png",
+    "image": "../../assets/materials/bapngotdaydancaocap.png",
     "url": "https://promilia.wiki/items/400305"
   },
   "honglaloigionthongthuong": {
     "id": "honglaloigionthongthuong",
     "wiki_id": "400401",
-    "name": "Hồng La Lõi Giòn Thông Thường",
+    "name": "Cải Đỏ Lõi Giòn Phổ Thông",
     "original_name": "普通脆心红萝",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3789,13 +3789,13 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop05.png",
+    "image": "../../assets/materials/honglaloigionthongthuong.png",
     "url": "https://promilia.wiki/items/400401"
   },
   "caithiaruotgionchatluongcao": {
     "id": "caithiaruotgionchatluongcao",
     "wiki_id": "400402",
-    "name": "Cải thìa ruột giòn chất lượng cao",
+    "name": "Cải Đỏ Lõi Giòn Ưu Tú",
     "original_name": "优质脆心红萝",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3820,13 +3820,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop05.png",
+    "image": "../../assets/materials/caithiaruotgionchatluongcao.png",
     "url": "https://promilia.wiki/items/400402"
   },
   "honglaloigionxuatchung": {
     "id": "honglaloigionxuatchung",
     "wiki_id": "400403",
-    "name": "Hồng La Lõi Giòn Xuất Chúng",
+    "name": "Cải Đỏ Lõi Giòn Trác Việt",
     "original_name": "卓越脆心红萝",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3851,13 +3851,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop05.png",
+    "image": "../../assets/materials/honglaloigionxuatchung.png",
     "url": "https://promilia.wiki/items/400403"
   },
   "cayhongloloigionhoanmy": {
     "id": "cayhongloloigionhoanmy",
     "wiki_id": "400404",
-    "name": "Cây Hồng Lô Lõi Giòn Hoàn Mỹ",
+    "name": "Cải Đỏ Lõi Giòn Hoàn Mỹ",
     "original_name": "完美脆心红萝",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3882,13 +3882,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop05.png",
+    "image": "../../assets/materials/cayhongloloigionhoanmy.png",
     "url": "https://promilia.wiki/items/400404"
   },
   "cucaidogioncaocap": {
     "id": "cucaidogioncaocap",
     "wiki_id": "400405",
-    "name": "Củ Cải Đỏ Giòn Cao Cấp",
+    "name": "Cải Đỏ Lõi Giòn Trân Phẩm",
     "original_name": "臻品脆心红萝",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3913,13 +3913,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop05.png",
+    "image": "../../assets/materials/cucaidogioncaocap.png",
     "url": "https://promilia.wiki/items/400405"
   },
   "cachuathuong": {
     "id": "cachuathuong",
     "wiki_id": "400501",
-    "name": "Cà chua thường",
+    "name": "Cà Chua Đỏ Phổ Thông",
     "original_name": "普通红茄",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3946,13 +3946,13 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop10.png",
+    "image": "../../assets/materials/cachuathuong.png",
     "url": "https://promilia.wiki/items/400501"
   },
   "cachuadochatluongcao": {
     "id": "cachuadochatluongcao",
     "wiki_id": "400502",
-    "name": "Cà chua đỏ chất lượng cao",
+    "name": "Cà Chua Đỏ Ưu Tú",
     "original_name": "优质红茄",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -3977,13 +3977,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop10.png",
+    "image": "../../assets/materials/cachuadochatluongcao.png",
     "url": "https://promilia.wiki/items/400502"
   },
   "cadoxuatsac": {
     "id": "cadoxuatsac",
     "wiki_id": "400503",
-    "name": "Cà đỏ xuất sắc",
+    "name": "Cà Chua Đỏ Trác Việt",
     "original_name": "卓越红茄",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4008,13 +4008,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop10.png",
+    "image": "../../assets/materials/cadoxuatsac.png",
     "url": "https://promilia.wiki/items/400503"
   },
   "cachuadohoanhao": {
     "id": "cachuadohoanhao",
     "wiki_id": "400504",
-    "name": "Cà chua đỏ hoàn hảo",
+    "name": "Cà Chua Đỏ Hoàn Mỹ",
     "original_name": "完美红茄",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4039,13 +4039,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop10.png",
+    "image": "../../assets/materials/cachuadohoanhao.png",
     "url": "https://promilia.wiki/items/400504"
   },
   "catimdothuonghang": {
     "id": "catimdothuonghang",
     "wiki_id": "400505",
-    "name": "Cà tím đỏ thượng hạng",
+    "name": "Cà Chua Đỏ Trân Phẩm",
     "original_name": "臻品红茄",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4070,13 +4070,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop10.png",
+    "image": "../../assets/materials/catimdothuonghang.png",
     "url": "https://promilia.wiki/items/400505"
   },
   "bapcaicuonthitthuong": {
     "id": "bapcaicuonthitthuong",
     "wiki_id": "400601",
-    "name": "Bắp Cải Cuộn Thịt Thường",
+    "name": "Bắp Cải Lõi Ngọt Phổ Thông",
     "original_name": "普通糖心包菜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4103,13 +4103,13 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop03.png",
+    "image": "../../assets/materials/bapcaicuonthitthuong.png",
     "url": "https://promilia.wiki/items/400601"
   },
   "bapcaitimchatluongcao": {
     "id": "bapcaitimchatluongcao",
     "wiki_id": "400602",
-    "name": "Bắp cải tím chất lượng cao",
+    "name": "Bắp Cải Lõi Ngọt Ưu Tú",
     "original_name": "优质糖心包菜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4134,13 +4134,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop03.png",
+    "image": "../../assets/materials/bapcaitimchatluongcao.png",
     "url": "https://promilia.wiki/items/400602"
   },
   "bapcaicuonthitxuatsac": {
     "id": "bapcaicuonthitxuatsac",
     "wiki_id": "400603",
-    "name": "Bắp Cải Cuộn Thịt Xuất Sắc",
+    "name": "Bắp Cải Lõi Ngọt Trác Việt",
     "original_name": "卓越糖心包菜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4165,13 +4165,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop03.png",
+    "image": "../../assets/materials/bapcaicuonthitxuatsac.png",
     "url": "https://promilia.wiki/items/400603"
   },
   "banhbaonhantrunglongdaohoanhao": {
     "id": "banhbaonhantrunglongdaohoanhao",
     "wiki_id": "400604",
-    "name": "Bánh bao nhân trứng lòng đào hoàn hảo",
+    "name": "Bắp Cải Lõi Ngọt Hoàn Mỹ",
     "original_name": "完美糖心包菜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4196,13 +4196,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop03.png",
+    "image": "../../assets/materials/banhbaonhantrunglongdaohoanhao.png",
     "url": "https://promilia.wiki/items/400604"
   },
   "banhbaonhanduongcaocap": {
     "id": "banhbaonhanduongcaocap",
     "wiki_id": "400605",
-    "name": "Bánh bao nhân đường cao cấp",
+    "name": "Bắp Cải Lõi Ngọt Trân Phẩm",
     "original_name": "臻品糖心包菜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4227,13 +4227,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop03.png",
+    "image": "../../assets/materials/banhbaonhanduongcaocap.png",
     "url": "https://promilia.wiki/items/400605"
   },
   "cayotdaithuong": {
     "id": "cayotdaithuong",
     "wiki_id": "400701",
-    "name": "Cây ớt dại thường",
+    "name": "Ớt Sói Phổ Thông",
     "original_name": "普通狼椒",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4260,13 +4260,13 @@
       "家园种植",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop08.png",
+    "image": "../../assets/materials/cayotdaithuong.png",
     "url": "https://promilia.wiki/items/400701"
   },
   "hattieudaichatluongcao": {
     "id": "hattieudaichatluongcao",
     "wiki_id": "400702",
-    "name": "Hạt tiêu dại chất lượng cao",
+    "name": "Ớt Sói Ưu Tú",
     "original_name": "优质狼椒",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4291,13 +4291,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop08.png",
+    "image": "../../assets/materials/hattieudaichatluongcao.png",
     "url": "https://promilia.wiki/items/400702"
   },
   "tieusoituyetthe": {
     "id": "tieusoituyetthe",
     "wiki_id": "400703",
-    "name": "Tiêu Sói Tuyệt Thế",
+    "name": "Ớt Sói Trác Việt",
     "original_name": "卓越狼椒",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4322,7 +4322,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop08.png",
+    "image": "../../assets/materials/tieusoituyetthe.png",
     "url": "https://promilia.wiki/items/400703"
   },
   "otsoihoanmy": {
@@ -4353,13 +4353,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop08.png",
+    "image": "../../assets/materials/otsoihoanmy.png",
     "url": "https://promilia.wiki/items/400704"
   },
   "hattieusoicaocap": {
     "id": "hattieusoicaocap",
     "wiki_id": "400705",
-    "name": "Hạt Tiêu Sói Cao Cấp",
+    "name": "Ớt Sói Trân Phẩm",
     "original_name": "臻品狼椒",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4384,13 +4384,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop08.png",
+    "image": "../../assets/materials/hattieusoicaocap.png",
     "url": "https://promilia.wiki/items/400705"
   },
   "duathuylinhthuong": {
     "id": "duathuylinhthuong",
     "wiki_id": "400801",
-    "name": "Dưa Thủy Linh thường",
+    "name": "Dưa Thủy Linh Phổ Thông",
     "original_name": "普通水灵瓜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4415,13 +4415,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop06.png",
+    "image": "../../assets/materials/duathuylinhthuong.png",
     "url": "https://promilia.wiki/items/400801"
   },
   "duahauthuylinhchatluongcao": {
     "id": "duahauthuylinhchatluongcao",
     "wiki_id": "400802",
-    "name": "Dưa hấu Thủy Linh chất lượng cao",
+    "name": "Dưa Thủy Linh Ưu Tú",
     "original_name": "优质水灵瓜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4446,13 +4446,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop06.png",
+    "image": "../../assets/materials/duahauthuylinhchatluongcao.png",
     "url": "https://promilia.wiki/items/400802"
   },
   "duathuylinhtuyetsac": {
     "id": "duathuylinhtuyetsac",
     "wiki_id": "400803",
-    "name": "Dưa Thủy Linh Tuyệt Sắc",
+    "name": "Dưa Thủy Linh Trác Việt",
     "original_name": "卓越水灵瓜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4477,7 +4477,7 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop06.png",
+    "image": "../../assets/materials/duathuylinhtuyetsac.png",
     "url": "https://promilia.wiki/items/400803"
   },
   "duathuylinhhoanmy": {
@@ -4508,13 +4508,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop06.png",
+    "image": "../../assets/materials/duathuylinhhoanmy.png",
     "url": "https://promilia.wiki/items/400804"
   },
   "duahauthuylinhcaocap": {
     "id": "duahauthuylinhcaocap",
     "wiki_id": "400805",
-    "name": "Dưa Hấu Thủy Linh Cao Cấp",
+    "name": "Dưa Thủy Linh Trân Phẩm",
     "original_name": "臻品水灵瓜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4539,13 +4539,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop06.png",
+    "image": "../../assets/materials/duahauthuylinhcaocap.png",
     "url": "https://promilia.wiki/items/400805"
   },
   "bingovangthongthuong": {
     "id": "bingovangthongthuong",
     "wiki_id": "400901",
-    "name": "Bí Ngô Vàng Thông Thường",
+    "name": "Bí Ngô Cát Vàng Phổ Thông",
     "original_name": "普通金沙南瓜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4570,13 +4570,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop04.png",
+    "image": "../../assets/materials/bingovangthongthuong.png",
     "url": "https://promilia.wiki/items/400901"
   },
   "bidonhantrungmuoichatluongcao": {
     "id": "bidonhantrungmuoichatluongcao",
     "wiki_id": "400902",
-    "name": "Bí đỏ nhân trứng muối chất lượng cao",
+    "name": "Bí Ngô Cát Vàng Ưu Tú",
     "original_name": "优质金沙南瓜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4601,13 +4601,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop04.png",
+    "image": "../../assets/materials/bidonhantrungmuoichatluongcao.png",
     "url": "https://promilia.wiki/items/400902"
   },
   "bingovangongxuatsac": {
     "id": "bingovangongxuatsac",
     "wiki_id": "400903",
-    "name": "Bí Ngô Vàng Óng Xuất Sắc",
+    "name": "Bí Ngô Cát Vàng Trác Việt",
     "original_name": "卓越金沙南瓜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4632,13 +4632,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop04.png",
+    "image": "../../assets/materials/bingovangongxuatsac.png",
     "url": "https://promilia.wiki/items/400903"
   },
   "bidonhantrungmuoihoanmy": {
     "id": "bidonhantrungmuoihoanmy",
     "wiki_id": "400904",
-    "name": "Bí Đỏ Nhân Trứng Muối Hoàn Mỹ",
+    "name": "Bí Ngô Cát Vàng Hoàn Mỹ",
     "original_name": "完美金沙南瓜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4663,13 +4663,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop04.png",
+    "image": "../../assets/materials/bidonhantrungmuoihoanmy.png",
     "url": "https://promilia.wiki/items/400904"
   },
   "bidonhantrungmuoicaocap": {
     "id": "bidonhantrungmuoicaocap",
     "wiki_id": "400905",
-    "name": "Bí Đỏ Nhân Trứng Muối Cao Cấp",
+    "name": "Bí Ngô Cát Vàng Trân Phẩm",
     "original_name": "臻品金沙南瓜",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4694,13 +4694,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop04.png",
+    "image": "../../assets/materials/bidonhantrungmuoicaocap.png",
     "url": "https://promilia.wiki/items/400905"
   },
   "banhpiaithuong": {
     "id": "banhpiaithuong",
     "wiki_id": "401001",
-    "name": "Bánh Piai thường",
+    "name": "Quả Pipa Phổ Thông",
     "original_name": "普通派派",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4725,13 +4725,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop13.png",
+    "image": "../../assets/materials/banhpiaithuong.png",
     "url": "https://promilia.wiki/items/401001"
   },
   "banhpiaichatluongcao": {
     "id": "banhpiaichatluongcao",
     "wiki_id": "401002",
-    "name": "Bánh Piai chất lượng cao",
+    "name": "Quả Pipa Ưu Tú",
     "original_name": "优质派派",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4756,13 +4756,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop13.png",
+    "image": "../../assets/materials/banhpiaichatluongcao.png",
     "url": "https://promilia.wiki/items/401002"
   },
   "banhpipaxuatsac": {
     "id": "banhpipaxuatsac",
     "wiki_id": "401003",
-    "name": "Bánh Pipa xuất sắc",
+    "name": "Quả Pipa Trác Việt",
     "original_name": "卓越派派",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4787,13 +4787,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop13.png",
+    "image": "../../assets/materials/banhpipaxuatsac.png",
     "url": "https://promilia.wiki/items/401003"
   },
   "paipaihoanhao": {
     "id": "paipaihoanhao",
     "wiki_id": "401004",
-    "name": "Pai Pai hoàn hảo",
+    "name": "Quả Pipa Hoàn Mỹ",
     "original_name": "完美派派",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4818,13 +4818,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop13.png",
+    "image": "../../assets/materials/paipaihoanhao.png",
     "url": "https://promilia.wiki/items/401004"
   },
   "banhpyecaocap": {
     "id": "banhpyecaocap",
     "wiki_id": "401005",
-    "name": "Bánh Pye cao cấp",
+    "name": "Quả Pipa Trân Phẩm",
     "original_name": "臻品派派",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4849,13 +4849,13 @@
     "acquisition_sources_zh": [
       "家园种植"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_crop13.png",
+    "image": "../../assets/materials/banhpyecaocap.png",
     "url": "https://promilia.wiki/items/401005"
   },
   "nhuyenmoc": {
     "id": "nhuyenmoc",
     "wiki_id": "300000",
-    "name": "nhuyễn mộc",
+    "name": "Gỗ Mềm",
     "original_name": "软木",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4882,13 +4882,13 @@
       "家园-林果园",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_wood01.png",
+    "image": "../../assets/materials/nhuyenmoc.png",
     "url": "https://promilia.wiki/items/300000"
   },
   "gochac": {
     "id": "gochac",
     "wiki_id": "300001",
-    "name": "gỗ chắc",
+    "name": "Gỗ Cứng",
     "original_name": "硬木",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -4915,13 +4915,13 @@
       "家园-林果园",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_wood02.png",
+    "image": "../../assets/materials/gochac.png",
     "url": "https://promilia.wiki/items/300001"
   },
   "dabui": {
     "id": "dabui",
     "wiki_id": "301000",
-    "name": "Đá Bụi",
+    "name": "Trần Thạch",
     "original_name": "尘石",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -4950,13 +4950,13 @@
       "家园-闪锡矿场",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_stone01.png",
+    "image": "../../assets/materials/dabui.png",
     "url": "https://promilia.wiki/items/301000"
   },
   "kiennham": {
     "id": "kiennham",
     "wiki_id": "301001",
-    "name": "kiên nham",
+    "name": "Kiên Nham",
     "original_name": "坚岩",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -4985,13 +4985,13 @@
       "家园-空铁矿场",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_stone02.png",
+    "image": "../../assets/materials/kiennham.png",
     "url": "https://promilia.wiki/items/301001"
   },
   "dathurach": {
     "id": "dathurach",
     "wiki_id": "302001",
-    "name": "Da thú rách",
+    "name": "Da Thú Rách",
     "original_name": "破损的兽皮",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5018,13 +5018,13 @@
       "家园-投食点",
       "奇波掉落"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_skin01.png",
+    "image": "../../assets/materials/dathurach.png",
     "url": "https://promilia.wiki/items/302001"
   },
   "dathunguyenven": {
     "id": "dathunguyenven",
     "wiki_id": "302002",
-    "name": "Da thú nguyên vẹn",
+    "name": "Da Thú Nguyên Vẹn",
     "original_name": "完整的兽皮",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -5051,13 +5051,13 @@
       "家园-投食点",
       "奇波掉落"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_skin02.png",
+    "image": "../../assets/materials/dathunguyenven.png",
     "url": "https://promilia.wiki/items/302002"
   },
   "dongsunfat": {
     "id": "dongsunfat",
     "wiki_id": "303000",
-    "name": "Đồng sunfat",
+    "name": "Quặng Phong Đồng",
     "original_name": "风铜矿",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5084,13 +5084,13 @@
       "家园-风铜矿场",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_ore04.png",
+    "image": "../../assets/materials/dongsunfat.png",
     "url": "https://promilia.wiki/items/303000"
   },
   "cassiterit": {
     "id": "cassiterit",
     "wiki_id": "303001",
-    "name": "Cassiterit",
+    "name": "Quặng Thiểm Tích",
     "original_name": "闪锡矿",
     "rarity": 2,
     "category": "Đạo Cụ",
@@ -5117,13 +5117,13 @@
       "家园-闪锡矿场",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_ore07.png",
+    "image": "../../assets/materials/cassiterit.png",
     "url": "https://promilia.wiki/items/303001"
   },
   "hematit": {
     "id": "hematit",
     "wiki_id": "303004",
-    "name": "Hematit",
+    "name": "Quặng Kính Thiết",
     "original_name": "镜铁矿",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -5150,13 +5150,13 @@
       "家园-镜铁矿场",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_ore16.png",
+    "image": "../../assets/materials/hematit.png",
     "url": "https://promilia.wiki/items/303004"
   },
   "daluavang": {
     "id": "daluavang",
     "wiki_id": "303005",
-    "name": "Đá Lửa Vàng",
+    "name": "Quặng Thương Hỏa Hoàng",
     "original_name": "苍火黄矿",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5181,13 +5181,13 @@
     "acquisition_sources_zh": [
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_ore16.png",
+    "image": "../../assets/materials/daluavang.png",
     "url": "https://promilia.wiki/items/303005"
   },
   "quangsatrong": {
     "id": "quangsatrong",
     "wiki_id": "303007",
-    "name": "Quặng sắt rỗng",
+    "name": "Quặng Không Thiết",
     "original_name": "空铁矿",
     "rarity": 4,
     "category": "Đạo Cụ",
@@ -5214,13 +5214,13 @@
       "家园-空铁矿场",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_ore06.png",
+    "image": "../../assets/materials/quangsatrong.png",
     "url": "https://promilia.wiki/items/303007"
   },
   "nitrat": {
     "id": "nitrat",
     "wiki_id": "303008",
-    "name": "Nitrat",
+    "name": "Quặng Thiểm Tiêu",
     "original_name": "闪硝矿",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5245,13 +5245,13 @@
     "acquisition_sources_zh": [
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_stone05.png",
+    "image": "../../assets/materials/nitrat.png",
     "url": "https://promilia.wiki/items/303008"
   },
   "bactrang": {
     "id": "bactrang",
     "wiki_id": "303018",
-    "name": "bạc trắng",
+    "name": "Bạc Trắng",
     "original_name": "白银",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -5274,13 +5274,13 @@
     "acquisition_sources_zh": [
       "家园-空铁矿场"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_ore06.png",
+    "image": "../../assets/materials/bactrang.png",
     "url": "https://promilia.wiki/items/303018"
   },
   "thitthutuoi": {
     "id": "thitthutuoi",
     "wiki_id": "308000",
-    "name": "Thịt thú tươi",
+    "name": "Thịt Thú Tươi",
     "original_name": "新鲜的兽肉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5305,13 +5305,13 @@
     "acquisition_sources_zh": [
       "家园-投食点"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_meat01.png",
+    "image": "../../assets/materials/thitthutuoi.png",
     "url": "https://promilia.wiki/items/308000"
   },
   "thitgiacamtuoi": {
     "id": "thitgiacamtuoi",
     "wiki_id": "308003",
-    "name": "Thịt gia cầm tươi",
+    "name": "Thịt Gia Cầm Tươi",
     "original_name": "新鲜的禽肉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5336,7 +5336,7 @@
     "acquisition_sources_zh": [
       "家园-投食点"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_meat04.png",
+    "image": "../../assets/materials/thitgiacamtuoi.png",
     "url": "https://promilia.wiki/items/308003"
   },
   "anhsangsaoroimanhvun": {
@@ -5369,13 +5369,13 @@
       "区域采集",
       "家园-星辉矿场"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_capturematerial01.png",
+    "image": "../../assets/materials/anhsangsaoroimanhvun.png",
     "url": "https://promilia.wiki/items/312001"
   },
   "datho": {
     "id": "datho",
     "wiki_id": "313001",
-    "name": "Da thô",
+    "name": "Da Thuộc Thô",
     "original_name": "粗糙皮革",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5402,13 +5402,13 @@
       "家园-制革台",
       "家园-制革铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_leather01.png",
+    "image": "../../assets/materials/datho.png",
     "url": "https://promilia.wiki/items/313001"
   },
   "dathuoctinhxao": {
     "id": "dathuoctinhxao",
     "wiki_id": "313002",
-    "name": "Da thuộc tinh xảo",
+    "name": "Da Thuộc Tinh Xảo",
     "original_name": "精鞣皮革",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -5433,13 +5433,13 @@
     "acquisition_sources_zh": [
       "家园-制革铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_leather02.png",
+    "image": "../../assets/materials/dathuoctinhxao.png",
     "url": "https://promilia.wiki/items/313002"
   },
   "vaibongmay": {
     "id": "vaibongmay",
     "wiki_id": "313011",
-    "name": "Vải bông mây",
+    "name": "Vải Bông Mây",
     "original_name": "云棉布",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -5464,13 +5464,13 @@
     "acquisition_sources_zh": [
       "家园-纺织铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_textile01.png",
+    "image": "../../assets/materials/vaibongmay.png",
     "url": "https://promilia.wiki/items/313011"
   },
   "vaigaidau": {
     "id": "vaigaidau",
     "wiki_id": "313013",
-    "name": "Vải gai dầu",
+    "name": "Vải Gai Trăng",
     "original_name": "月麻布",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5497,13 +5497,13 @@
       "家园-纺车",
       "家园-纺织铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_textile03.png",
+    "image": "../../assets/materials/vaigaidau.png",
     "url": "https://promilia.wiki/items/313013"
   },
   "soi": {
     "id": "soi",
     "wiki_id": "317001",
-    "name": "sợi",
+    "name": "Sợi Thô",
     "original_name": "纤维",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5530,13 +5530,13 @@
       "家园-林果园",
       "区域采集"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_fibre05.png",
+    "image": "../../assets/materials/soi.png",
     "url": "https://promilia.wiki/items/317001"
   },
   "tamgoban": {
     "id": "tamgoban",
     "wiki_id": "350000",
-    "name": "Tấm gỗ bần",
+    "name": "Ván Gỗ Mềm",
     "original_name": "软木板",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5563,13 +5563,13 @@
       "家园-工作台",
       "家园-工作室"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_woodmaterial01.png",
+    "image": "../../assets/materials/tamgoban.png",
     "url": "https://promilia.wiki/items/350000"
   },
   "vangocung": {
     "id": "vangocung",
     "wiki_id": "350001",
-    "name": "Ván gỗ cứng",
+    "name": "Ván Gỗ Cứng",
     "original_name": "硬木板",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -5594,13 +5594,13 @@
     "acquisition_sources_zh": [
       "家园-工作室"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_woodmaterial02.png",
+    "image": "../../assets/materials/vangocung.png",
     "url": "https://promilia.wiki/items/350001"
   },
   "gothan": {
     "id": "gothan",
     "wiki_id": "350006",
-    "name": "gỗ than",
+    "name": "Than Gỗ",
     "original_name": "木炭",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5627,13 +5627,13 @@
       "家园-熔炉",
       "家园-熔炼铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_woodmaterial99.png",
+    "image": "../../assets/materials/gothan.png",
     "url": "https://promilia.wiki/items/350006"
   },
   "gachdabui": {
     "id": "gachdabui",
     "wiki_id": "351000",
-    "name": "Gạch đá bụi",
+    "name": "Gạch Trần Thạch",
     "original_name": "尘石砖",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5660,13 +5660,13 @@
       "家园-熔炉",
       "家园-熔炼铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_stonematerial01.png",
+    "image": "../../assets/materials/gachdabui.png",
     "url": "https://promilia.wiki/items/351000"
   },
   "gachdacung": {
     "id": "gachdacung",
     "wiki_id": "351001",
-    "name": "Gạch đá cứng",
+    "name": "Gạch Kiên Nham",
     "original_name": "坚岩砖",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -5691,13 +5691,13 @@
     "acquisition_sources_zh": [
       "家园-熔炼铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_stonematerial02.png",
+    "image": "../../assets/materials/gachdacung.png",
     "url": "https://promilia.wiki/items/351001"
   },
   "thoidonggio": {
     "id": "thoidonggio",
     "wiki_id": "353000",
-    "name": "Thỏi đồng gió",
+    "name": "Thỏi Phong Đồng",
     "original_name": "风铜锭",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5724,13 +5724,13 @@
       "家园-熔炉",
       "家园-熔炼铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_metal03.png",
+    "image": "../../assets/materials/thoidonggio.png",
     "url": "https://promilia.wiki/items/353000"
   },
   "thoisatguong": {
     "id": "thoisatguong",
     "wiki_id": "353002",
-    "name": "Thỏi Sắt Gương",
+    "name": "Thỏi Kính Thiết",
     "original_name": "镜铁锭",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -5755,13 +5755,13 @@
     "acquisition_sources_zh": [
       "家园-熔炼铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_metal10.png",
+    "image": "../../assets/materials/thoisatguong.png",
     "url": "https://promilia.wiki/items/353002"
   },
   "thoisatrong": {
     "id": "thoisatrong",
     "wiki_id": "353005",
-    "name": "Thỏi sắt rỗng",
+    "name": "Thỏi Không Thiết",
     "original_name": "空铁锭",
     "rarity": 4,
     "category": "Đạo Cụ",
@@ -5786,13 +5786,13 @@
     "acquisition_sources_zh": [
       "家园-熔炼铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_metal01.png",
+    "image": "../../assets/materials/thoisatrong.png",
     "url": "https://promilia.wiki/items/353005"
   },
   "muoi": {
     "id": "muoi",
     "wiki_id": "353006",
-    "name": "muối",
+    "name": "Muối",
     "original_name": "盐",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5817,13 +5817,13 @@
     "acquisition_sources_zh": [
       "家园-呱呱小铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_metal08.png",
+    "image": "../../assets/materials/muoi.png",
     "url": "https://promilia.wiki/items/353006"
   },
   "hoangngoc": {
     "id": "hoangngoc",
     "wiki_id": "353007",
-    "name": "Hoằng Ngọc",
+    "name": "Hoàng Ngọc",
     "original_name": "黄玉",
     "rarity": 2,
     "category": "Đạo Cụ",
@@ -5850,13 +5850,13 @@
       "家园-风铜矿场",
       "家园-闪锡矿场"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_metal09.png",
+    "image": "../../assets/materials/hoangngoc.png",
     "url": "https://promilia.wiki/items/353007"
   },
   "lamtinh": {
     "id": "lamtinh",
     "wiki_id": "353012",
-    "name": "lam tinh",
+    "name": "Lam Tinh",
     "original_name": "蓝晶",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -5881,13 +5881,13 @@
     "acquisition_sources_zh": [
       "家园-镜铁矿场"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_metal16.png",
+    "image": "../../assets/materials/lamtinh.png",
     "url": "https://promilia.wiki/items/353012"
   },
   "thoidongthanh": {
     "id": "thoidongthanh",
     "wiki_id": "353016",
-    "name": "Thỏi Đồng Thanh",
+    "name": "Thỏi Thanh Đồng",
     "original_name": "青铜锭",
     "rarity": 2,
     "category": "Đạo Cụ",
@@ -5914,13 +5914,13 @@
       "家园-熔炉",
       "家园-熔炼铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_metal07.png",
+    "image": "../../assets/materials/thoidongthanh.png",
     "url": "https://promilia.wiki/items/353016"
   },
   "duongtrang": {
     "id": "duongtrang",
     "wiki_id": "360004",
-    "name": "Đường trắng",
+    "name": "Đường Trắng",
     "original_name": "白糖",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -5945,13 +5945,13 @@
     "acquisition_sources_zh": [
       "家园-呱呱小铺"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_homeproduct104.png",
+    "image": "../../assets/materials/duongtrang.png",
     "url": "https://promilia.wiki/items/360004"
   },
   "bongluamivangonganh": {
     "id": "bongluamivangonganh",
     "wiki_id": "400106",
-    "name": "Bông lúa mì vàng óng ánh",
+    "name": "Lúa Mì Vàng Chói Lọi",
     "original_name": "耀目的金麦",
     "rarity": 5,
     "category": "Đạo Cụ",
@@ -5976,13 +5976,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3-items/tex_icon_item_goldcrop06.png",
+    "image": "../../assets/materials/bongluamivangonganh.png",
     "url": "https://promilia.wiki/items/400106"
   },
   "khoaitayhinhtrangluoiliemlaplanh": {
     "id": "khoaitayhinhtrangluoiliemlaplanh",
     "wiki_id": "400206",
-    "name": "Khoai tây hình trăng lưỡi liềm lấp lánh",
+    "name": "Khoai Trăng Non Chói Lọi",
     "original_name": "耀目的新月薯",
     "rarity": 5,
     "category": "Đạo Cụ",
@@ -6007,13 +6007,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3-items/tex_icon_item_goldcrop05.png",
+    "image": "../../assets/materials/khoaitayhinhtrangluoiliemlaplanh.png",
     "url": "https://promilia.wiki/items/400206"
   },
   "bapdaydanrucro": {
     "id": "bapdaydanrucro",
     "wiki_id": "400306",
-    "name": "Bắp đầy đặn rực rỡ",
+    "name": "Ngô Trĩu Hạt Chói Lọi",
     "original_name": "耀目的丰盈玉米",
     "rarity": 5,
     "category": "Đạo Cụ",
@@ -6038,13 +6038,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3-items/tex_icon_item_goldcrop02.png",
+    "image": "../../assets/materials/bapdaydanrucro.png",
     "url": "https://promilia.wiki/items/400306"
   },
   "hoahonglotimgionchoimat": {
     "id": "hoahonglotimgionchoimat",
     "wiki_id": "400406",
-    "name": "Hoa Hồng Lô Tim Giòn Chói Mắt",
+    "name": "Cải Đỏ Lõi Giòn Chói Lọi",
     "original_name": "耀目的脆心红萝",
     "rarity": 5,
     "category": "Đạo Cụ",
@@ -6069,13 +6069,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3-items/tex_icon_item_goldcrop01.png",
+    "image": "../../assets/materials/hoahonglotimgionchoimat.png",
     "url": "https://promilia.wiki/items/400406"
   },
   "cadorucro": {
     "id": "cadorucro",
     "wiki_id": "400506",
-    "name": "Cà đỏ rực rỡ",
+    "name": "Cà Chua Đỏ Chói Lọi",
     "original_name": "耀目的红茄",
     "rarity": 5,
     "category": "Đạo Cụ",
@@ -6100,13 +6100,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3-items/tex_icon_item_goldcrop09.png",
+    "image": "../../assets/materials/cadorucro.png",
     "url": "https://promilia.wiki/items/400506"
   },
   "bapcaicuonnhanduongbatmat": {
     "id": "bapcaicuonnhanduongbatmat",
     "wiki_id": "400606",
-    "name": "Bắp cải cuộn nhân đường bắt mắt",
+    "name": "Bắp Cải Lõi Ngọt Chói Lọi",
     "original_name": "耀目的糖心包菜",
     "rarity": 5,
     "category": "Đạo Cụ",
@@ -6131,13 +6131,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3-items/tex_icon_item_goldcrop08.png",
+    "image": "../../assets/materials/bapcaicuonnhanduongbatmat.png",
     "url": "https://promilia.wiki/items/400606"
   },
   "hattieusoichoimat": {
     "id": "hattieusoichoimat",
     "wiki_id": "400706",
-    "name": "Hạt tiêu sói chói mắt",
+    "name": "Ớt Sói Chói Lọi",
     "original_name": "耀目的狼椒",
     "rarity": 5,
     "category": "Đạo Cụ",
@@ -6162,13 +6162,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3-items/tex_icon_item_goldcrop07.png",
+    "image": "../../assets/materials/hattieusoichoimat.png",
     "url": "https://promilia.wiki/items/400706"
   },
   "quathuylinhlaplanh": {
     "id": "quathuylinhlaplanh",
     "wiki_id": "400806",
-    "name": "Quả Thủy Linh lấp lánh",
+    "name": "Dưa Thủy Linh Chói Lọi",
     "original_name": "耀目的水灵瓜",
     "rarity": 5,
     "category": "Đạo Cụ",
@@ -6193,13 +6193,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3-items/tex_icon_item_goldcrop03.png",
+    "image": "../../assets/materials/quathuylinhlaplanh.png",
     "url": "https://promilia.wiki/items/400806"
   },
   "bingovangonganh": {
     "id": "bingovangonganh",
     "wiki_id": "400906",
-    "name": "Bí Ngô Vàng Óng Ánh",
+    "name": "Bí Ngô Cát Vàng Chói Lọi",
     "original_name": "耀目的金沙南瓜",
     "rarity": 5,
     "category": "Đạo Cụ",
@@ -6224,13 +6224,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3-items/tex_icon_item_goldcrop04.png",
+    "image": "../../assets/materials/bingovangonganh.png",
     "url": "https://promilia.wiki/items/400906"
   },
   "papaichoimat": {
     "id": "papaichoimat",
     "wiki_id": "401006",
-    "name": "Papai chói mắt",
+    "name": "Quả Pipa Chói Lọi",
     "original_name": "耀目的派派",
     "rarity": 5,
     "category": "Đạo Cụ",
@@ -6255,13 +6255,13 @@
     "acquisition_sources_zh": [
       "家园种植作物时有概率获取"
     ],
-    "image": "https://promilia.wiki/media/cbt3-items/tex_icon_item_goldcrop10.png",
+    "image": "../../assets/materials/papaichoimat.png",
     "url": "https://promilia.wiki/items/401006"
   },
   "lalongchim": {
     "id": "lalongchim",
     "wiki_id": "602004",
-    "name": "Lá lông chim",
+    "name": "Lá Lông Vũ",
     "original_name": "纤羽叶",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6282,13 +6282,13 @@
     "description_zh": "新芽山谷特有的大型复叶植物，翼人一族相信它们起源于鹰神翱翔高天时掉落的羽毛，化作叶片后也依然蕴含有云端风暴的力量。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_fieldxysg04.png",
+    "image": "../../assets/materials/lalongchim.png",
     "url": "https://promilia.wiki/items/602004"
   },
   "botmiluamachvangthongthuong": {
     "id": "botmiluamachvangthongthuong",
     "wiki_id": "1400101",
-    "name": "Bột mì lúa mạch vàng thông thường",
+    "name": "Bột Lúa Mì Vàng Phổ Thông",
     "original_name": "普通金麦面粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6313,13 +6313,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct01.png",
+    "image": "../../assets/materials/botmiluamachvangthongthuong.png",
     "url": "https://promilia.wiki/items/1400101"
   },
   "botmijinmaichatluongcao": {
     "id": "botmijinmaichatluongcao",
     "wiki_id": "1400102",
-    "name": "Bột mì Jinmai chất lượng cao",
+    "name": "Bột Lúa Mì Vàng Ưu Tú",
     "original_name": "优质金麦面粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6344,13 +6344,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct01.png",
+    "image": "../../assets/materials/botmijinmaichatluongcao.png",
     "url": "https://promilia.wiki/items/1400102"
   },
   "botmiluamachvangthuonghang": {
     "id": "botmiluamachvangthuonghang",
     "wiki_id": "1400103",
-    "name": "Bột mì lúa mạch vàng thượng hạng",
+    "name": "Bột Lúa Mì Vàng Trác Việt",
     "original_name": "卓越金麦面粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6375,13 +6375,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct01.png",
+    "image": "../../assets/materials/botmiluamachvangthuonghang.png",
     "url": "https://promilia.wiki/items/1400103"
   },
   "botmiperfectgold": {
     "id": "botmiperfectgold",
     "wiki_id": "1400104",
-    "name": "Bột mì Perfect Gold",
+    "name": "Bột Lúa Mì Vàng Hoàn Mỹ",
     "original_name": "完美金麦面粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6406,13 +6406,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct01.png",
+    "image": "../../assets/materials/botmiperfectgold.png",
     "url": "https://promilia.wiki/items/1400104"
   },
   "botmijinmaicaocap": {
     "id": "botmijinmaicaocap",
     "wiki_id": "1400105",
-    "name": "Bột mì Jinmai cao cấp",
+    "name": "Bột Lúa Mì Vàng Trân Phẩm",
     "original_name": "臻品金麦面粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6437,13 +6437,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct01.png",
+    "image": "../../assets/materials/botmijinmaicaocap.png",
     "url": "https://promilia.wiki/items/1400105"
   },
   "khoainghienhinhtrangluoiliemthuong": {
     "id": "khoainghienhinhtrangluoiliemthuong",
     "wiki_id": "1400201",
-    "name": "Khoai nghiền hình trăng lưỡi liềm thường",
+    "name": "Khoai Trăng Non Nghiền Phổ Thông",
     "original_name": "普通新月薯泥",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6468,13 +6468,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct03.png",
+    "image": "../../assets/materials/khoainghienhinhtrangluoiliemthuong.png",
     "url": "https://promilia.wiki/items/1400201"
   },
   "khoaitaynghienhinhluoiliemcaocap": {
     "id": "khoaitaynghienhinhluoiliemcaocap",
     "wiki_id": "1400202",
-    "name": "Khoai tây nghiền hình lưỡi liềm cao cấp",
+    "name": "Khoai Trăng Non Nghiền Ưu Tú",
     "original_name": "优质新月薯泥",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6499,13 +6499,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct03.png",
+    "image": "../../assets/materials/khoaitaynghienhinhluoiliemcaocap.png",
     "url": "https://promilia.wiki/items/1400202"
   },
   "khoaitaynghienhinhluoiliemtuyethao": {
     "id": "khoaitaynghienhinhluoiliemtuyethao",
     "wiki_id": "1400203",
-    "name": "Khoai tây nghiền hình lưỡi liềm tuyệt hảo",
+    "name": "Khoai Trăng Non Nghiền Trác Việt",
     "original_name": "卓越新月薯泥",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6530,13 +6530,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct03.png",
+    "image": "../../assets/materials/khoaitaynghienhinhluoiliemtuyethao.png",
     "url": "https://promilia.wiki/items/1400203"
   },
   "khoaitaynghienhinhtrangluoiliemhoanhao": {
     "id": "khoaitaynghienhinhtrangluoiliemhoanhao",
     "wiki_id": "1400204",
-    "name": "Khoai tây nghiền hình trăng lưỡi liềm hoàn hảo",
+    "name": "Khoai Trăng Non Nghiền Hoàn Mỹ",
     "original_name": "完美新月薯泥",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6561,13 +6561,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct03.png",
+    "image": "../../assets/materials/khoaitaynghienhinhtrangluoiliemhoanhao.png",
     "url": "https://promilia.wiki/items/1400204"
   },
   "khoaitaynghienhinhtrangluoiliemcaocap": {
     "id": "khoaitaynghienhinhtrangluoiliemcaocap",
     "wiki_id": "1400205",
-    "name": "Khoai tây nghiền hình trăng lưỡi liềm cao cấp",
+    "name": "Khoai Trăng Non Nghiền Trân Phẩm",
     "original_name": "臻品新月薯泥",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6592,13 +6592,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct03.png",
+    "image": "../../assets/materials/khoaitaynghienhinhtrangluoiliemcaocap.png",
     "url": "https://promilia.wiki/items/1400205"
   },
   "botothoangdaithuong": {
     "id": "botothoangdaithuong",
     "wiki_id": "1400301",
-    "name": "Bột ớt hoang dại thường",
+    "name": "Bột Ớt Sói Phổ Thông",
     "original_name": "普通狼椒粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6623,13 +6623,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct02.png",
+    "image": "../../assets/materials/botothoangdaithuong.png",
     "url": "https://promilia.wiki/items/1400301"
   },
   "bototdaichatluongcao": {
     "id": "bototdaichatluongcao",
     "wiki_id": "1400302",
-    "name": "Bột ớt dại chất lượng cao",
+    "name": "Bột Ớt Sói Ưu Tú",
     "original_name": "优质狼椒粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6654,13 +6654,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct02.png",
+    "image": "../../assets/materials/bototdaichatluongcao.png",
     "url": "https://promilia.wiki/items/1400302"
   },
   "bototdaithuonghang": {
     "id": "bototdaithuonghang",
     "wiki_id": "1400303",
-    "name": "Bột ớt dại thượng hạng",
+    "name": "Bột Ớt Sói Trác Việt",
     "original_name": "卓越狼椒粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6685,13 +6685,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct02.png",
+    "image": "../../assets/materials/bototdaithuonghang.png",
     "url": "https://promilia.wiki/items/1400303"
   },
   "bototsoihoanhao": {
     "id": "bototsoihoanhao",
     "wiki_id": "1400304",
-    "name": "Bột ớt sói hoàn hảo",
+    "name": "Bột Ớt Sói Hoàn Mỹ",
     "original_name": "完美狼椒粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6716,13 +6716,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct02.png",
+    "image": "../../assets/materials/bototsoihoanhao.png",
     "url": "https://promilia.wiki/items/1400304"
   },
   "botothoangdacaocap": {
     "id": "botothoangdacaocap",
     "wiki_id": "1400305",
-    "name": "Bột ớt hoang dã cao cấp",
+    "name": "Bột Ớt Sói Trân Phẩm",
     "original_name": "臻品狼椒粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6747,13 +6747,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct02.png",
+    "image": "../../assets/materials/botothoangdacaocap.png",
     "url": "https://promilia.wiki/items/1400305"
   },
   "sotcachuathongthuong": {
     "id": "sotcachuathongthuong",
     "wiki_id": "1400401",
-    "name": "Sốt cà chua thông thường",
+    "name": "Sốt Cà Chua Đỏ Phổ Thông",
     "original_name": "普通红茄酱",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6778,13 +6778,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct05.png",
+    "image": "../../assets/materials/sotcachuathongthuong.png",
     "url": "https://promilia.wiki/items/1400401"
   },
   "sotcachuachatluongcao": {
     "id": "sotcachuachatluongcao",
     "wiki_id": "1400402",
-    "name": "Sốt cà chua chất lượng cao",
+    "name": "Sốt Cà Chua Đỏ Ưu Tú",
     "original_name": "优质红茄酱",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6809,13 +6809,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct05.png",
+    "image": "../../assets/materials/sotcachuachatluongcao.png",
     "url": "https://promilia.wiki/items/1400402"
   },
   "sotcachuatuyethao": {
     "id": "sotcachuatuyethao",
     "wiki_id": "1400403",
-    "name": "Sốt cà chua tuyệt hảo",
+    "name": "Sốt Cà Chua Đỏ Trác Việt",
     "original_name": "卓越红茄酱",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6840,13 +6840,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct05.png",
+    "image": "../../assets/materials/sotcachuatuyethao.png",
     "url": "https://promilia.wiki/items/1400403"
   },
   "sotcachuahoanhao": {
     "id": "sotcachuahoanhao",
     "wiki_id": "1400404",
-    "name": "Sốt cà chua hoàn hảo",
+    "name": "Sốt Cà Chua Đỏ Hoàn Mỹ",
     "original_name": "完美红茄酱",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6871,13 +6871,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct05.png",
+    "image": "../../assets/materials/sotcachuahoanhao.png",
     "url": "https://promilia.wiki/items/1400404"
   },
   "sotcachua": {
     "id": "sotcachua",
     "wiki_id": "1400405",
-    "name": "Sốt cà chua臻品红茄酱",
+    "name": "Sốt Cà Chua Đỏ Trân Phẩm",
     "original_name": "臻品红茄酱",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6902,13 +6902,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct05.png",
+    "image": "../../assets/materials/sotcachua.png",
     "url": "https://promilia.wiki/items/1400405"
   },
   "botngothongthuong": {
     "id": "botngothongthuong",
     "wiki_id": "1400501",
-    "name": "Bột ngô thông thường",
+    "name": "Bột Ngô Phổ Thông",
     "original_name": "普通玉米粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6933,13 +6933,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct04.png",
+    "image": "../../assets/materials/botngothongthuong.png",
     "url": "https://promilia.wiki/items/1400501"
   },
   "botngochatluongcao": {
     "id": "botngochatluongcao",
     "wiki_id": "1400502",
-    "name": "Bột ngô chất lượng cao",
+    "name": "Bột Ngô Ưu Tú",
     "original_name": "优质玉米粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6964,13 +6964,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct04.png",
+    "image": "../../assets/materials/botngochatluongcao.png",
     "url": "https://promilia.wiki/items/1400502"
   },
   "botngothuonghang": {
     "id": "botngothuonghang",
     "wiki_id": "1400503",
-    "name": "Bột ngô thượng hạng",
+    "name": "Bột Ngô Trác Việt",
     "original_name": "卓越玉米粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -6995,13 +6995,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct04.png",
+    "image": "../../assets/materials/botngothuonghang.png",
     "url": "https://promilia.wiki/items/1400503"
   },
   "botngohoanhao": {
     "id": "botngohoanhao",
     "wiki_id": "1400504",
-    "name": "Bột ngô hoàn hảo",
+    "name": "Bột Ngô Hoàn Mỹ",
     "original_name": "完美玉米粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -7026,13 +7026,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct04.png",
+    "image": "../../assets/materials/botngohoanhao.png",
     "url": "https://promilia.wiki/items/1400504"
   },
   "botngocaocap": {
     "id": "botngocaocap",
     "wiki_id": "1400505",
-    "name": "Bột ngô cao cấp",
+    "name": "Bột Ngô Trân Phẩm",
     "original_name": "臻品玉米粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -7057,13 +7057,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct04.png",
+    "image": "../../assets/materials/botngocaocap.png",
     "url": "https://promilia.wiki/items/1400505"
   },
   "botbanhpiahthongthuong": {
     "id": "botbanhpiahthongthuong",
     "wiki_id": "1400601",
-    "name": "Bột bánh Piah thông thường",
+    "name": "Bột Quả Pipa Phổ Thông",
     "original_name": "普通派派粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -7088,13 +7088,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct06.png",
+    "image": "../../assets/materials/botbanhpiahthongthuong.png",
     "url": "https://promilia.wiki/items/1400601"
   },
   "botlambanhtartchatluongcao": {
     "id": "botlambanhtartchatluongcao",
     "wiki_id": "1400602",
-    "name": "Bột làm bánh tart chất lượng cao",
+    "name": "Bột Quả Pipa Ưu Tú",
     "original_name": "优质派派粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -7119,13 +7119,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct06.png",
+    "image": "../../assets/materials/botlambanhtartchatluongcao.png",
     "url": "https://promilia.wiki/items/1400602"
   },
   "botbanhpiaixuatsac": {
     "id": "botbanhpiaixuatsac",
     "wiki_id": "1400603",
-    "name": "Bột Bánh Piai Xuất Sắc",
+    "name": "Bột Quả Pipa Trác Việt",
     "original_name": "卓越派派粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -7150,13 +7150,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct06.png",
+    "image": "../../assets/materials/botbanhpiaixuatsac.png",
     "url": "https://promilia.wiki/items/1400603"
   },
   "botperfectpie": {
     "id": "botperfectpie",
     "wiki_id": "1400604",
-    "name": "Bột Perfect Pie",
+    "name": "Bột Quả Pipa Hoàn Mỹ",
     "original_name": "完美派派粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -7181,13 +7181,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct06.png",
+    "image": "../../assets/materials/botperfectpie.png",
     "url": "https://promilia.wiki/items/1400604"
   },
   "botpapicaocap": {
     "id": "botpapicaocap",
     "wiki_id": "1400605",
-    "name": "Bột Papi cao cấp",
+    "name": "Bột Quả Pipa Trân Phẩm",
     "original_name": "臻品派派粉",
     "rarity": 1,
     "category": "Đạo Cụ",
@@ -7212,13 +7212,13 @@
     "acquisition_sources_zh": [
       "家园-磨坊"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_millproduct06.png",
+    "image": "../../assets/materials/botpapicaocap.png",
     "url": "https://promilia.wiki/items/1400605"
   },
   "kyucbinhthuong": {
     "id": "kyucbinhthuong",
     "wiki_id": "1810011",
-    "name": "Ký ức bình thường",
+    "name": "Ký Ức Bình Phàm",
     "original_name": "平凡记忆",
     "rarity": 3,
     "category": "Đạo Cụ",
@@ -7239,7 +7239,7 @@
     "description_zh": "从无限彼方的记忆之海中找回的一沓片段，散发着平凡却令人怀念的气息。",
     "acquisition_sources": [],
     "acquisition_sources_zh": [],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_soulessencecard01.png",
+    "image": "../../assets/materials/kyucbinhthuong.png",
     "url": "https://promilia.wiki/items/1810011"
   },
   "giotnuoctolinh": {
@@ -7270,7 +7270,7 @@
     "acquisition_sources_zh": [
       "家园-炼金台"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_metallurgy_19.png",
+    "image": "../../assets/materials/giotnuoctolinh.png",
     "url": "https://promilia.wiki/items/2020001"
   },
   "muatolinh": {
@@ -7301,7 +7301,7 @@
     "acquisition_sources_zh": [
       "家园-炼金台"
     ],
-    "image": "https://promilia.wiki/media/cbt3/Tex_icon_item_metallurgy_20.png",
+    "image": "../../assets/materials/muatolinh.png",
     "url": "https://promilia.wiki/items/2020002"
   }
 }
