@@ -484,6 +484,47 @@ def sync_cards_to_html(new_items: list[dict], cat_key: str) -> int:
     return len(cards_html)
 
 
+def enrich_existing_purchase_prices() -> None:
+    """Cào bổ sung 直接收购基准价 (exchangeUsage.sellEntry.price) cho các bản ghi đã có theo wiki_id."""
+    if not MATERIALS_JSON.exists():
+        print(f"[Enrich] Không tìm thấy {MATERIALS_JSON}")
+        return
+    existing = json.load(open(MATERIALS_JSON, encoding="utf-8"))
+    targets = [
+        (key, rec)
+        for key, rec in existing.items()
+        if isinstance(rec, dict) and rec.get("wiki_id")
+    ]
+    print(f"[Enrich] Bắt đầu kiểm tra {len(targets)} bản ghi có wiki_id...")
+
+    def _fetch_price(key: str, rec: dict) -> tuple[str, Optional[int | float]]:
+        wiki_id = str(rec["wiki_id"])
+        is_food = rec.get("source_type") == "food" or "/food/" in str(rec.get("url", ""))
+        module = "food" if is_food else "items"
+        detail_url = f"/content/v2/details/{module}/{wiki_id}.json.gz"
+        try:
+            detail = fetch_detail(detail_url)
+            sell_entry = (detail.get("exchangeUsage") or {}).get("sellEntry")
+            if isinstance(sell_entry, dict) and sell_entry.get("price") is not None:
+                return key, sell_entry["price"]
+        except Exception as exc:
+            print(f"  [Warn] Lỗi tải {detail_url}: {exc}")
+        return key, None
+
+    updated = 0
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        futures = [ex.submit(_fetch_price, k, r) for k, r in targets]
+        for idx, fut in enumerate(as_completed(futures), 1):
+            key, price = fut.result()
+            if price is not None:
+                existing[key]["purchase_price"] = price
+                updated += 1
+            if idx % 50 == 0 or idx == len(targets):
+                print(f"[Enrich] {idx}/{len(targets)} (có giá: {updated})")
+
+    save_json_pretty(MATERIALS_JSON, existing)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Cào dữ liệu items/food từ promilia.wiki")
     parser.add_argument("--source", choices=["items", "food"], default="items", help="Nguồn catalog (items hoặc food)")
@@ -491,8 +532,13 @@ def main() -> None:
     parser.add_argument("--all", action="store_true", help="Lấy tất cả items (bỏ qua lọc tag phụ)")
     parser.add_argument("--limit", type=int, default=None, help="Giới hạn số lượng item để test nhanh")
     parser.add_argument("--merge", action="store_true", help="Gộp kết quả vào data/materials/materials.json và đồng bộ HTML")
+    parser.add_argument("--enrich-prices", action="store_true", help="Cào bổ sung 直接收购基准价 cho các bản ghi đã có theo wiki_id")
     parser.add_argument("--check", action="store_true", help="Chỉ kiểm tra file output hiện có")
     args = parser.parse_args()
+
+    if args.enrich_prices:
+        enrich_existing_purchase_prices()
+        return
 
     if args.check:
         check_output(MATERIALS_JSON if args.merge else OUTPUT_JSON)

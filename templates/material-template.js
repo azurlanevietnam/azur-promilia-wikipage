@@ -267,7 +267,7 @@
 
           <div class="screen-overview-layout">
             <div class="screen-visual-frame r${rNum}-frame">
-              <img class="screen-visual-icon" src="${rel}assets/materials/${m.id}.png" alt="${m.name}">
+              <img class="screen-visual-icon" src="${m.image ? (m.image.startsWith('http') || m.image.startsWith('/') ? m.image : `${rel}${m.image.replace(/^(\.\.\/)+/, '')}`) : `${rel}assets/materials/${m.id}.png`}" alt="${m.name}">
               <div class="screen-stars-row" title="${rNum} sao">
                 ${Array.from({ length: rNum }, () => `<img src="${rel}assets/star.png" class="screen-star-unit" alt="★">`).join('')}
               </div>
