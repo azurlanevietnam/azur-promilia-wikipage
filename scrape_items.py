@@ -484,6 +484,119 @@ def sync_cards_to_html(new_items: list[dict], cat_key: str) -> int:
     return len(cards_html)
 
 
+def extract_recipe_and_satiety(
+    detail: dict,
+    wiki_id_map: dict[str, dict],
+) -> tuple[list[dict], Optional[int | float]]:
+    """Trích xuất công thức (productRecipes) và độ no Kibo (奇波饱腹值) từ detail JSON."""
+    kibo_satiety: Optional[int | float] = None
+    for attr in detail.get("attributes") or []:
+        if isinstance(attr, dict) and attr.get("label") == "奇波饱腹值":
+            val = str(attr.get("value", "")).strip()
+            m = re.search(r"(\d+(?:\.\d+)?)", val)
+            if m:
+                num_str = m.group(1)
+                kibo_satiety = float(num_str) if "." in num_str else int(num_str)
+            break
+
+    recipe: list[dict] = []
+    prod_recipes = detail.get("productRecipes") or []
+    if prod_recipes and isinstance(prod_recipes[0], dict):
+        for req in prod_recipes[0].get("required") or []:
+            if not isinstance(req, dict):
+                continue
+            name_zh = str(req.get("name", "")).strip()
+            href = str(req.get("href", "")).strip()
+            qty = req.get("quantity", 1)
+            m_id = re.search(r"/items/(\d+)", href)
+            req_wiki_id = m_id.group(1) if m_id else ""
+            mat_info = wiki_id_map.get(req_wiki_id, {})
+            entry: dict = {
+                "name": mat_info.get("name") or translate_zh_to_vi(name_zh),
+                "name_zh": name_zh,
+                "quantity": qty,
+            }
+            if req_wiki_id:
+                entry["wiki_id"] = req_wiki_id
+            if mat_info.get("id"):
+                entry["id"] = mat_info["id"]
+            if mat_info.get("image"):
+                entry["image"] = mat_info["image"]
+            if mat_info.get("rarity") is not None:
+                entry["rarity"] = mat_info["rarity"]
+            recipe.append(entry)
+
+    return recipe, kibo_satiety
+
+
+def enrich_recipes_and_satiety() -> None:
+    """Cào bổ sung công thức và độ no Kibo cho tag 料理 (food) và 材料 (items)."""
+    if not MATERIALS_JSON.exists():
+        print(f"[Error] Không tìm thấy {MATERIALS_JSON}")
+        return
+
+    existing: dict[str, dict] = json.load(open(MATERIALS_JSON, encoding="utf-8"))
+    wiki_id_map: dict[str, dict] = {}
+    orig_to_key: dict[str, str] = {}
+    for k, v in existing.items():
+        if not isinstance(v, dict):
+            continue
+        if v.get("wiki_id"):
+            wiki_id_map[str(v["wiki_id"])] = v
+        if v.get("original_name"):
+            orig_to_key[v["original_name"]] = k
+
+    targets: list[tuple[str, dict]] = []
+    food_cat = download_catalog("food")
+    for item in food_cat:
+        if "料理" in (item.get("tags") or []):
+            targets.append(("food", item))
+
+    items_cat = download_catalog("items")
+    for item in items_cat:
+        if "材料" in (item.get("tags") or []):
+            targets.append(("items", item))
+
+    print(f"[Enrich] Tổng số bản ghi cần kiểm tra (料理 + 材料): {len(targets)}")
+
+    def _fetch_one(src: str, cat_item: dict) -> tuple[dict, Optional[dict]]:
+        detail_url = cat_item.get("detailUrl") or f"/content/v2/details/{src}/{cat_item.get('id')}.json.gz"
+        try:
+            return cat_item, fetch_detail(detail_url)
+        except Exception:
+            return cat_item, None
+
+    updated_recipe = 0
+    updated_satiety = 0
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        futures = [pool.submit(_fetch_one, src, item) for src, item in targets]
+        for idx, fut in enumerate(as_completed(futures), 1):
+            cat_item, detail = fut.result()
+            if not detail:
+                continue
+            wiki_id = str(cat_item.get("id") or "")
+            orig_name = str(cat_item.get("title") or cat_item.get("name") or "").strip()
+            target_rec = wiki_id_map.get(wiki_id)
+            if not target_rec and orig_name in orig_to_key:
+                target_rec = existing[orig_to_key[orig_name]]
+            if not target_rec:
+                continue
+
+            recipe, kibo_satiety = extract_recipe_and_satiety(detail, wiki_id_map)
+            if recipe:
+                target_rec["recipe"] = recipe
+                updated_recipe += 1
+            if kibo_satiety is not None:
+                target_rec["kibo_satiety"] = kibo_satiety
+                updated_satiety += 1
+
+            if idx % 100 == 0 or idx == len(targets):
+                print(f"  [Enrich] {idx}/{len(targets)} (recipe={updated_recipe}, kibo_satiety={updated_satiety})")
+
+    save_json_pretty(MATERIALS_JSON, existing)
+    print(f"[Enrich] Hoàn tất: {updated_recipe} công thức, {updated_satiety} độ no Kibo.")
+
+
 def enrich_existing_purchase_prices() -> None:
     """Cào bổ sung 直接收购基准价 (exchangeUsage.sellEntry.price) cho các bản ghi đã có theo wiki_id."""
     if not MATERIALS_JSON.exists():
@@ -533,11 +646,16 @@ def main() -> None:
     parser.add_argument("--limit", type=int, default=None, help="Giới hạn số lượng item để test nhanh")
     parser.add_argument("--merge", action="store_true", help="Gộp kết quả vào data/materials/materials.json và đồng bộ HTML")
     parser.add_argument("--enrich-prices", action="store_true", help="Cào bổ sung 直接收购基准价 cho các bản ghi đã có theo wiki_id")
+    parser.add_argument("--enrich-recipes", action="store_true", help="Cào bổ sung công thức và độ no Kibo cho tag 料理 (food) và 材料 (items)")
     parser.add_argument("--check", action="store_true", help="Chỉ kiểm tra file output hiện có")
     args = parser.parse_args()
 
     if args.enrich_prices:
         enrich_existing_purchase_prices()
+        return
+
+    if args.enrich_recipes:
+        enrich_recipes_and_satiety()
         return
 
     if args.check:

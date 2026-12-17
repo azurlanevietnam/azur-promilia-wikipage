@@ -246,7 +246,7 @@
             </a>
             <a href="#screen-mat-equipments" class="fremm-gauge-item is-future" data-index="1" data-target="screen-mat-equipments" style="top: calc(13 * var(--gauge-tick-spacing, 28px));">
               <span class="fremm-item-dash"></span>
-              <span class="fremm-item-label">TRANG BỊ SỬ DỤNG</span>
+              <span class="fremm-item-label">${Array.isArray(m.recipe) && m.recipe.length > 0 ? 'CÔNG THỨC' : 'TRANG BỊ SỬ DỤNG'}</span>
             </a>
             <a href="#screen-mat-sources" class="fremm-gauge-item is-future" data-index="2" data-target="screen-mat-sources" style="top: calc(14 * var(--gauge-tick-spacing, 28px));">
               <span class="fremm-item-dash"></span>
@@ -286,12 +286,25 @@
                   <div class="meta-k">Độ hiếm</div>
                   <div class="meta-v ${rarityInfo.cls}">${rarityInfo.name}</div>
                 </div>
-                ${m.sell_price !== undefined ? `
+                ${m.sell_price !== undefined ? (() => {
+                  const currencyId = m.sell_currency || 'dongxulaplanh';
+                  return `
                 <div class="screen-meta-box">
                   <div class="meta-k">Giá bán</div>
-                  <div class="meta-v">${m.sell_price} Uni</div>
+                  <div class="meta-v" style="display:flex;align-items:center;gap:6px;">
+                    <span>${m.sell_price}</span>
+                    <a href="${rel}pages/materials/${currencyId}.html" title="Đồng Xu Lấp Lánh" style="display:inline-flex;align-items:center;">
+                      <img src="${rel}assets/materials/${currencyId}.png" alt="Đồng Xu Lấp Lánh" style="width:18px;height:18px;object-fit:contain;border-radius:0;">
+                    </a>
+                  </div>
+                </div>`;
+                })() : ''}
+                ${m.kibo_satiety !== undefined ? `
+                <div class="screen-meta-box">
+                  <div class="meta-k">Độ no Kibo</div>
+                  <div class="meta-v">${m.kibo_satiety}</div>
                 </div>` : ''}
-                <div class="screen-meta-box" style="${m.sell_price !== undefined ? '' : 'grid-column: span 2;'}">
+                <div class="screen-meta-box" style="grid-column: 1 / -1;">
                   <div class="meta-k">Giới thiệu</div>
                   <div class="meta-v" title="${introText}">${introText}</div>
                 </div>
@@ -304,13 +317,39 @@
           </div>
         </section>
 
-        <!-- SCREEN 2: TRANG BỊ SỬ DỤNG -->
+        <!-- SCREEN 2: CÔNG THỨC / TRANG BỊ SỬ DỤNG -->
         <section id="screen-mat-equipments" class="detail-screen" data-step="2">
           <div class="screen-header">
-            <h2>Trang Bị Sử Dụng</h2>
+            <h2>${Array.isArray(m.recipe) && m.recipe.length > 0 ? 'Công Thức' : 'Trang Bị Sử Dụng'}</h2>
           </div>
 
-          ${sortedEquips.length > 0 ? `
+          ${Array.isArray(m.recipe) && m.recipe.length > 0 ? `
+            <div class="bwiki-items-grid" style="justify-content: flex-start; align-items: flex-start;">
+              ${m.recipe.map(r => {
+                const imgSrc = r.image
+                  ? (r.image.startsWith('http') || r.image.startsWith('/') ? r.image : `${rel}${r.image.replace(/^(\.\.\/)+/, '')}`)
+                  : (r.id ? `${rel}assets/materials/${r.id}.png` : `${rel}assets/materials/${m.id}.png`);
+                const rRarity = r.rarity || 1;
+                const inner = `
+                  <div class="bwiki-item-visual">
+                    <img src="${imgSrc}" class="bwiki-item-img" alt="${r.name}" loading="lazy">
+                  </div>
+                  <div class="bwiki-item-name-box">
+                    <span class="bwiki-item-name-text">${r.name}</span>
+                  </div>
+                `;
+                const cardHtml = r.id
+                  ? `<a href="${rel}pages/materials/${r.id}.html" class="bwiki-item-card r${rRarity}" title="${r.name}">${inner}</a>`
+                  : `<div class="bwiki-item-card r${rRarity}" title="${r.name}">${inner}</div>`;
+                return `
+                  <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;">
+                    ${cardHtml}
+                    <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-primary, #1f2937); line-height: 1.2;">× ${r.quantity}</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          ` : sortedEquips.length > 0 ? `
             ${availableCats.length > 1 ? `
               <div class="mat-equips-toolbar">
                 <div class="mat-cat-filter-tabs" id="mat-cat-filter-tabs">

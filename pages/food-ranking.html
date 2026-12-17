@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xếp Hạng Món Ăn - Azur Promilia Wiki</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../style/food-ranking.css" />
+    <script src="../templates/layout.js" defer></script>
+    <script src="../script/food-ranking.js" defer></script>
+  </head>
+  <body data-active-tab="food-ranking" data-depth="1">
+    <div class="cosmic-stars"></div>
+
+    <header id="site-navbar" class="navbar"></header>
+
+    <main class="container food-rank-main">
+      <div class="food-rank-header">
+        <h1>Xếp Hạng Món Ăn</h1>
+      </div>
+
+      <div class="food-rank-controls">
+        <div class="food-rank-tabs" role="tablist">
+          <button
+            type="button"
+            class="food-rank-tab active"
+            role="tab"
+            aria-selected="true"
+            data-tab="profit"
+          >
+            Giá Bán / Giá Nguyên Liệu Gốc
+          </button>
+          <button
+            type="button"
+            class="food-rank-tab"
+            role="tab"
+            aria-selected="false"
+            data-tab="satiety"
+          >
+            Độ No Kibo / Giá Nguyên Liệu Gốc
+          </button>
+        </div>
+
+        <div class="food-rank-filters">
+          <div class="food-rank-rarity-group" id="food-rarity-filters">
+            <button type="button" class="food-rarity-btn active" data-rarity="all">Tất cả</button>
+            <button type="button" class="food-rarity-btn" data-rarity="5">Vàng</button>
+            <button type="button" class="food-rarity-btn" data-rarity="4">Tím</button>
+            <button type="button" class="food-rarity-btn" data-rarity="3">Lam</button>
+            <button type="button" class="food-rarity-btn" data-rarity="2">Lục</button>
+            <button type="button" class="food-rarity-btn" data-rarity="1">Trắng</button>
+          </div>
+
+          <div class="food-rank-search-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input type="text" id="food-rank-search" aria-label="Tìm kiếm món ăn" />
+          </div>
+        </div>
+      </div>
+
+      <section class="food-rank-table-wrap" aria-live="polite">
+        <div id="food-rank-content"></div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="footer"></footer>
+  </body>
+</html>
