@@ -5116,7 +5116,18 @@
     "url": "https://promilia.wiki/items/300001",
     "purchase_price": 3,
     "sell_price": 3,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Gỗ Mềm",
+        "name_zh": "软木",
+        "quantity": 6,
+        "wiki_id": "300000",
+        "id": "nhuyenmoc",
+        "image": "../../assets/materials/nhuyenmoc.png",
+        "rarity": 1
+      }
+    ]
   },
   "dabui": {
     "id": "dabui",
@@ -5192,7 +5203,18 @@
     "url": "https://promilia.wiki/items/301001",
     "purchase_price": 3,
     "sell_price": 3,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Trần Thạch",
+        "name_zh": "尘石",
+        "quantity": 6,
+        "wiki_id": "301000",
+        "id": "dabui",
+        "image": "../../assets/materials/dabui.png",
+        "rarity": 1
+      }
+    ]
   },
   "dathurach": {
     "id": "dathurach",
@@ -5264,7 +5286,27 @@
     "url": "https://promilia.wiki/items/302002",
     "purchase_price": 3,
     "sell_price": 3,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Da Thú Rách",
+        "name_zh": "破损的兽皮",
+        "quantity": 5,
+        "wiki_id": "302001",
+        "id": "dathurach",
+        "image": "../../assets/materials/dathurach.png",
+        "rarity": 1
+      },
+      {
+        "name": "Dung Dịch Tinh Chất",
+        "name_zh": "星质原液",
+        "quantity": 1,
+        "wiki_id": "302011",
+        "id": "dungdichtinhchat",
+        "image": "../../assets/materials/dungdichtinhchat.png",
+        "rarity": 1
+      }
+    ]
   },
   "dongsunfat": {
     "id": "dongsunfat",
@@ -5689,7 +5731,18 @@
     "url": "https://promilia.wiki/items/313001",
     "purchase_price": 5,
     "sell_price": 5,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Da Thú Rách",
+        "name_zh": "破损的兽皮",
+        "quantity": 3,
+        "wiki_id": "302001",
+        "id": "dathurach",
+        "image": "../../assets/materials/dathurach.png",
+        "rarity": 1
+      }
+    ]
   },
   "dathuoctinhxao": {
     "id": "dathuoctinhxao",
@@ -5723,7 +5776,18 @@
     "url": "https://promilia.wiki/items/313002",
     "purchase_price": 11,
     "sell_price": 11,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Da Thú Nguyên Vẹn",
+        "name_zh": "完整的兽皮",
+        "quantity": 3,
+        "wiki_id": "302002",
+        "id": "dathunguyenven",
+        "image": "../../assets/materials/dathunguyenven.png",
+        "rarity": 3
+      }
+    ]
   },
   "vaibongmay": {
     "id": "vaibongmay",
@@ -5757,7 +5821,15 @@
     "url": "https://promilia.wiki/items/313011",
     "purchase_price": 29,
     "sell_price": 29,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Bông Mây",
+        "name_zh": "云棉",
+        "quantity": 3,
+        "wiki_id": "305902"
+      }
+    ]
   },
   "vaigaidau": {
     "id": "vaigaidau",
@@ -5793,7 +5865,15 @@
     "url": "https://promilia.wiki/items/313013",
     "purchase_price": 27,
     "sell_price": 27,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Đay Trăng",
+        "name_zh": "月麻",
+        "quantity": 3,
+        "wiki_id": "305901"
+      }
+    ]
   },
   "soi": {
     "id": "soi",
@@ -5865,7 +5945,18 @@
     "url": "https://promilia.wiki/items/350000",
     "purchase_price": 5,
     "sell_price": 5,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Gỗ Mềm",
+        "name_zh": "软木",
+        "quantity": 3,
+        "wiki_id": "300000",
+        "id": "nhuyenmoc",
+        "image": "../../assets/materials/nhuyenmoc.png",
+        "rarity": 1
+      }
+    ]
   },
   "vangocung": {
     "id": "vangocung",
@@ -5899,7 +5990,18 @@
     "url": "https://promilia.wiki/items/350001",
     "purchase_price": 11,
     "sell_price": 11,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Gỗ Cứng",
+        "name_zh": "硬木",
+        "quantity": 3,
+        "wiki_id": "300001",
+        "id": "gochac",
+        "image": "../../assets/materials/gochac.png",
+        "rarity": 3
+      }
+    ]
   },
   "gothan": {
     "id": "gothan",
@@ -5971,7 +6073,18 @@
     "url": "https://promilia.wiki/items/351000",
     "purchase_price": 5,
     "sell_price": 5,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Trần Thạch",
+        "name_zh": "尘石",
+        "quantity": 3,
+        "wiki_id": "301000",
+        "id": "dabui",
+        "image": "../../assets/materials/dabui.png",
+        "rarity": 1
+      }
+    ]
   },
   "gachdacung": {
     "id": "gachdacung",
@@ -6005,7 +6118,18 @@
     "url": "https://promilia.wiki/items/351001",
     "purchase_price": 11,
     "sell_price": 11,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Kiên Nham",
+        "name_zh": "坚岩",
+        "quantity": 3,
+        "wiki_id": "301001",
+        "id": "kiennham",
+        "image": "../../assets/materials/kiennham.png",
+        "rarity": 3
+      }
+    ]
   },
   "thoidonggio": {
     "id": "thoidonggio",
@@ -6041,7 +6165,27 @@
     "url": "https://promilia.wiki/items/353000",
     "purchase_price": 11,
     "sell_price": 11,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Quặng Phong Đồng",
+        "name_zh": "风铜矿",
+        "quantity": 3,
+        "wiki_id": "303000",
+        "id": "dongsunfat",
+        "image": "../../assets/materials/dongsunfat.png",
+        "rarity": 1
+      },
+      {
+        "name": "Than Gỗ",
+        "name_zh": "木炭",
+        "quantity": 1,
+        "wiki_id": "350006",
+        "id": "gothan",
+        "image": "../../assets/materials/gothan.png",
+        "rarity": 1
+      }
+    ]
   },
   "thoisatguong": {
     "id": "thoisatguong",
@@ -6075,7 +6219,27 @@
     "url": "https://promilia.wiki/items/353002",
     "purchase_price": 16,
     "sell_price": 16,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Quặng Kính Thiết",
+        "name_zh": "镜铁矿",
+        "quantity": 3,
+        "wiki_id": "303004",
+        "id": "hematit",
+        "image": "../../assets/materials/hematit.png",
+        "rarity": 3
+      },
+      {
+        "name": "Than Gỗ",
+        "name_zh": "木炭",
+        "quantity": 1,
+        "wiki_id": "350006",
+        "id": "gothan",
+        "image": "../../assets/materials/gothan.png",
+        "rarity": 1
+      }
+    ]
   },
   "thoisatrong": {
     "id": "thoisatrong",
@@ -6109,7 +6273,27 @@
     "url": "https://promilia.wiki/items/353005",
     "purchase_price": 18,
     "sell_price": 18,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Quặng Không Thiết",
+        "name_zh": "空铁矿",
+        "quantity": 3,
+        "wiki_id": "303007",
+        "id": "quangsatrong",
+        "image": "../../assets/materials/bactrang.png",
+        "rarity": 4
+      },
+      {
+        "name": "Than Gỗ",
+        "name_zh": "木炭",
+        "quantity": 1,
+        "wiki_id": "350006",
+        "id": "gothan",
+        "image": "../../assets/materials/gothan.png",
+        "rarity": 1
+      }
+    ]
   },
   "muoi": {
     "id": "muoi",
@@ -6143,7 +6327,18 @@
     "url": "https://promilia.wiki/items/353006",
     "purchase_price": 1,
     "sell_price": 1,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Trần Thạch",
+        "name_zh": "尘石",
+        "quantity": 3,
+        "wiki_id": "301000",
+        "id": "dabui",
+        "image": "../../assets/materials/dabui.png",
+        "rarity": 1
+      }
+    ]
   },
   "hoangngoc": {
     "id": "hoangngoc",
@@ -6249,7 +6444,36 @@
     "url": "https://promilia.wiki/items/353016",
     "purchase_price": 13,
     "sell_price": 13,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Quặng Thiểm Tích",
+        "name_zh": "闪锡矿",
+        "quantity": 2,
+        "wiki_id": "303001",
+        "id": "cassiterit",
+        "image": "../../assets/materials/cassiterit.png",
+        "rarity": 2
+      },
+      {
+        "name": "Than Gỗ",
+        "name_zh": "木炭",
+        "quantity": 1,
+        "wiki_id": "350006",
+        "id": "gothan",
+        "image": "../../assets/materials/gothan.png",
+        "rarity": 1
+      },
+      {
+        "name": "Quặng Phong Đồng",
+        "name_zh": "风铜矿",
+        "quantity": 1,
+        "wiki_id": "303000",
+        "id": "dongsunfat",
+        "image": "../../assets/materials/dongsunfat.png",
+        "rarity": 1
+      }
+    ]
   },
   "duongtrang": {
     "id": "duongtrang",
@@ -23554,5 +23778,1054 @@
     ],
     "image": "../../assets/materials/dongxulaplanh.png",
     "url": "https://promilia.wiki/items/103"
+  },
+  "tuonggogamiao": {
+    "id": "tuonggogamiao",
+    "wiki_id": "1200001",
+    "name": "Tượng Gỗ Gà Miao",
+    "original_name": "苗鸡木雕",
+    "rarity": 2,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "2 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "2星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Tác phẩm điêu khắc gỗ thủ công mang phong cách của Làng Sharuru, khắc họa sinh động vẻ đáng yêu của gà Miao. Chỉ cần nhìn thấy nó, là sẽ nhớ lại khoảng thời gian khó quên đã trải qua ở Làng Sharuru…",
+    "description_zh": "具有夏露露村风格的手工木雕制品，栩栩如生地刻画了苗鸡的可爱神态。只要看到它，就会回忆起在夏露露村中度过的那段难忘时光…",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/tuonggogamiao.png",
+    "url": "https://promilia.wiki/items/1200001",
+    "purchase_price": 88,
+    "recipe": [
+      {
+        "name": "Ván Gỗ Mềm",
+        "name_zh": "软木板",
+        "quantity": 5,
+        "wiki_id": "350000",
+        "id": "tamgoban",
+        "image": "../../assets/materials/tamgoban.png",
+        "rarity": 1
+      }
+    ]
+  },
+  "tuongdathansoimini": {
+    "id": "tuongdathansoimini",
+    "wiki_id": "1200002",
+    "name": "Tượng Đá Thần Sói Mini",
+    "original_name": "迷你狼神石俑",
+    "rarity": 2,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "2 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "2星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Dưới hình thức tượng đất sét, ghi lại việc thờ cúng Thần Sói thịnh hành trong số các tộc Người thú ở làng Sharuru. Tượng Thần Sói bằng đất nung tượng trưng cho lòng dũng cảm, chắc chắn sẽ bảo vệ con đường phía trước của người sở hữu.",
+    "description_zh": "用陶土塑像的形式，记录了夏露露村兽人中盛行的狼神崇拜。象征着勇气的狼神陶俑，一定会守护着持有者前进的道路。",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/tuongdathansoimini.png",
+    "url": "https://promilia.wiki/items/1200002",
+    "purchase_price": 88,
+    "recipe": [
+      {
+        "name": "Gạch Trần Thạch",
+        "name_zh": "尘石砖",
+        "quantity": 5,
+        "wiki_id": "351000",
+        "id": "gachdabui",
+        "image": "../../assets/materials/gachdabui.png",
+        "rarity": 1
+      }
+    ]
+  },
+  "dotrangtrigadoriabangda": {
+    "id": "dotrangtrigadoriabangda",
+    "wiki_id": "1200003",
+    "name": "Đồ Trang Trí Gadoria Bằng Da",
+    "original_name": "皮制加多利摆件",
+    "rarity": 2,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "2 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "2星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Đồ trang trí nhỏ hình Gadoli làm bằng da phối màu, sờ vào thấy mịn màng, rất có trọng lượng. Gadori sẽ sớm trưởng thành thành một Gadu đáng tin cậy, và món đồ trang trí này ghi lại thời thơ ấu nhàn nhã và ngắn ngủi của chúng.",
+    "description_zh": "拼色皮革制作的加多利小摆件，手感光滑，很有分量。加多利很快便会成长为可靠的加杜，这枚摆件记录了它们悠闲而短暂的童年时光。",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/dotrangtrigadoriabangda.png",
+    "url": "https://promilia.wiki/items/1200003",
+    "purchase_price": 53,
+    "recipe": [
+      {
+        "name": "Da Thuộc Thô",
+        "name_zh": "粗糙皮革",
+        "quantity": 3,
+        "wiki_id": "313001",
+        "id": "datho",
+        "image": "../../assets/materials/datho.png",
+        "rarity": 1
+      }
+    ]
+  },
+  "hopnhacnguaquay": {
+    "id": "hopnhacnguaquay",
+    "wiki_id": "1200005",
+    "name": "Hộp Nhạc Ngựa Quay",
+    "original_name": "旋转小马音乐盒",
+    "rarity": 5,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "5 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "5星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Chiếc hộp nhạc bằng gỗ tinh xảo, trên đó có một chú ngựa gỗ nhỏ đang đứng yên. Khi tiếng nhạc vang lên, chú ngựa nhỏ sẽ nhẹ nhàng nhảy múa theo giai điệu du dương.",
+    "description_zh": "精致的木质音乐盒，上面憩停着木雕小马。当音乐响起时，小马便会伴随着悠扬的旋律缓缓跃动。",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/hopnhacnguaquay.png",
+    "url": "https://promilia.wiki/items/1200005",
+    "purchase_price": 1015,
+    "recipe": [
+      {
+        "name": "Ván Gỗ Cứng",
+        "name_zh": "硬木板",
+        "quantity": 5,
+        "wiki_id": "350001",
+        "id": "vangocung",
+        "image": "../../assets/materials/vangocung.png",
+        "rarity": 3
+      },
+      {
+        "name": "Thỏi Không Thiết",
+        "name_zh": "空铁锭",
+        "quantity": 5,
+        "wiki_id": "353005",
+        "id": "thoisatrong",
+        "image": "../../assets/materials/thoisatrong.png",
+        "rarity": 4
+      }
+    ]
+  },
+  "tranhphongcanhbangdaphoimau": {
+    "id": "tranhphongcanhbangdaphoimau",
+    "wiki_id": "1200007",
+    "name": "Tranh Phong Cảnh Bằng Da Phối Màu",
+    "original_name": "拼色皮革风景画",
+    "rarity": 4,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "4 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "4星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Bức tranh phong cảnh được ghép từ da, nội dung bức tranh là cảnh quan độc đáo của thành phố Frelis.",
+    "description_zh": "用皮革拼贴而成的风景画，画的内容是弗利斯的独特风光。",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/tranhphongcanhbangdaphoimau.png",
+    "url": "https://promilia.wiki/items/1200007",
+    "purchase_price": 165,
+    "recipe": [
+      {
+        "name": "Da Thuộc Tinh Xảo",
+        "name_zh": "精鞣皮革",
+        "quantity": 3,
+        "wiki_id": "313002",
+        "id": "dathuoctinhxao",
+        "image": "../../assets/materials/dathuoctinhxao.png",
+        "rarity": 3
+      }
+    ]
+  },
+  "tuongdieukhacbangsatnghethuatchovuon": {
+    "id": "tuongdieukhacbangsatnghethuatchovuon",
+    "wiki_id": "1200008",
+    "name": "Tượng Điêu Khắc Bằng Sắt Nghệ Thuật Cho Vườn",
+    "original_name": "铁艺花园雕塑",
+    "rarity": 5,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "5 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "5星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Tượng Gulu Gulu bằng gang, là một bức tượng nhỏ trang trí có thể đặt trong vườn.",
+    "description_zh": "铸铁材质的菇噜噜雕像，是可以摆在花园中的装饰小雕像。",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/tuongdieukhacbangsatnghethuatchovuon.png",
+    "url": "https://promilia.wiki/items/1200008",
+    "purchase_price": 630,
+    "recipe": [
+      {
+        "name": "Thỏi Không Thiết",
+        "name_zh": "空铁锭",
+        "quantity": 5,
+        "wiki_id": "353005",
+        "id": "thoisatrong",
+        "image": "../../assets/materials/thoisatrong.png",
+        "rarity": 4
+      }
+    ]
+  },
+  "tronggoguongrung": {
+    "id": "tronggoguongrung",
+    "wiki_id": "1200015",
+    "name": "Trống Gỗ Gương Rừng",
+    "original_name": "森镜木鼓",
+    "rarity": 3,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "3 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "3星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Bên trong thân trống có giấu những lời cầu nguyện dành cho tổ tiên, vì vậy dù chỉ lắc nhẹ cũng sẽ phát ra tiếng xào xạc. Mặt trống làm bằng da có in họa tiết hươu rừng, có lẽ là hy vọng những linh hồn rừng cây này sẽ truyền những lời cầu nguyện này đến gió và cây cối.",
+    "description_zh": "鼓身之中藏有写给祖灵的祷祝之语，所以即便只是摇动也会发出沙沙的声响，皮革做的鼓面上印有森境鹿的纹样，或许是希望这些林间精灵能将这些祷祝传递给风与木。",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/tronggoguongrung.png",
+    "url": "https://promilia.wiki/items/1200015",
+    "purchase_price": 200,
+    "recipe": [
+      {
+        "name": "Ván Gỗ Mềm",
+        "name_zh": "软木板",
+        "quantity": 5,
+        "wiki_id": "350000",
+        "id": "tamgoban",
+        "image": "../../assets/materials/tamgoban.png",
+        "rarity": 1
+      },
+      {
+        "name": "Da Thuộc Thô",
+        "name_zh": "粗糙皮革",
+        "quantity": 5,
+        "wiki_id": "313001",
+        "id": "datho",
+        "image": "../../assets/materials/datho.png",
+        "rarity": 1
+      }
+    ]
+  },
+  "loguli": {
+    "id": "loguli",
+    "wiki_id": "1200016",
+    "name": "Lò Guli",
+    "original_name": "古力炉",
+    "rarity": 4,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "4 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "4星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Ngoài việc trang trí, nó còn có rất nhiều công dụng khác. Đặt hương vào đốt có thể làm lư hương, đặt nến vào sẽ trở thành đèn xách tay di động. Chỉ là không biết nếu Piguli nhìn thấy sẽ nghĩ gì.",
+    "description_zh": "除了做装饰外其实还有很多用处，放置熏香燃烧可做香炉，放置烛火则成为便携式手提灯，只是不知猪古力看到的话会作何感想。",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/loguli.png",
+    "url": "https://promilia.wiki/items/1200016",
+    "purchase_price": 275,
+    "recipe": [
+      {
+        "name": "Gạch Kiên Nham",
+        "name_zh": "坚岩砖",
+        "quantity": 5,
+        "wiki_id": "351001",
+        "id": "gachdacung",
+        "image": "../../assets/materials/gachdacung.png",
+        "rarity": 3
+      }
+    ]
+  },
+  "chuonggioamvang": {
+    "id": "chuonggioamvang",
+    "wiki_id": "1200017",
+    "name": "Chuông Gió Âm Vang",
+    "original_name": "浮音风铃",
+    "rarity": 2,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "2 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "2星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Dường như đây là kiểu dáng mới xuất hiện gần đây, không biết là ai có đôi tai thính, đôi mắt sáng và đôi tay khéo léo đã là người đầu tiên phát hiện ra sự tương đồng tinh tế giữa tiếng va chạm của các miếng đồng và tiếng kêu của Tiểu Âm Phù.",
+    "description_zh": "似乎是近些时候才出现的样式，不知是哪位耳聪目明又心灵手巧的家伙，第一个发现了铜片的撞击与小音浮的叫声有微妙的相似。",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/chuonggioamvang.png",
+    "url": "https://promilia.wiki/items/1200017",
+    "purchase_price": 116,
+    "recipe": [
+      {
+        "name": "Thỏi Phong Đồng",
+        "name_zh": "风铜锭",
+        "quantity": 3,
+        "wiki_id": "353000",
+        "id": "thoidonggio",
+        "image": "../../assets/materials/thoidonggio.png",
+        "rarity": 1
+      }
+    ]
+  },
+  "dotrangtringhithuccongbang": {
+    "id": "dotrangtringhithuccongbang",
+    "wiki_id": "1200019",
+    "name": "Đồ Trang Trí Nghi Thức Công Bằng",
+    "original_name": "公正之仪摆件",
+    "rarity": 4,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "4 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "4星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Nó thể hiện tinh thần công bằng, cởi mở của Thành Bang Tự Do Phờ Lít, ý nghĩa biểu tượng của nó lớn hơn nhiều so với tính thực dụng, nhưng nếu thực sự dùng nó để cân những món đồ nhỏ cũng không phải là không được.",
+    "description_zh": "昭示着自由城邦弗利斯公平、开放的精神，其象征意味远大于实用性，但要真用它称量些小东西，也不是不行。",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/dotrangtringhithuccongbang.png",
+    "url": "https://promilia.wiki/items/1200019",
+    "purchase_price": 400,
+    "recipe": [
+      {
+        "name": "Thỏi Kính Thiết",
+        "name_zh": "镜铁锭",
+        "quantity": 5,
+        "wiki_id": "353002",
+        "id": "thoisatguong",
+        "image": "../../assets/materials/thoisatguong.png",
+        "rarity": 3
+      }
+    ]
+  },
+  "dochoimongguocbanggocokhopnoi": {
+    "id": "dochoimongguocbanggocokhopnoi",
+    "wiki_id": "1200020",
+    "name": "Đồ Chơi Móng Guốc Bằng Gỗ Có Khớp Nối",
+    "original_name": "木关节岩蹄玩具",
+    "rarity": 4,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "4 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "4星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Nếu chỉ là một bức tượng đơn thuần thì thật là lãng phí những bước nhảy đặc trưng của Tiểu Nham Đề, vì vậy loại đồ chơi có thể cử động này đã ra đời.",
+    "description_zh": "如果只是单纯的塑像，实在可惜了小岩蹄那特色的跳步，于是这种可动的小玩具便应运而生了。",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/dochoimongguocbanggocokhopnoi.png",
+    "url": "https://promilia.wiki/items/1200020",
+    "purchase_price": 275,
+    "recipe": [
+      {
+        "name": "Ván Gỗ Cứng",
+        "name_zh": "硬木板",
+        "quantity": 5,
+        "wiki_id": "350001",
+        "id": "vangocung",
+        "image": "../../assets/materials/vangocung.png",
+        "rarity": 3
+      }
+    ]
+  },
+  "trangtricuasokinhmau": {
+    "id": "trangtricuasokinhmau",
+    "wiki_id": "1200021",
+    "name": "Trang Trí Cửa Sổ Kính Màu",
+    "original_name": "彩窗装饰",
+    "rarity": 5,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "5 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "5星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Ánh nắng mặt trời xuyên qua lớp pha lê xanh được mài nhẵn, hắt những vệt bóng lốm đốm lên mặt bàn, mang lại cảm giác yên tĩnh và thanh lịch. Sao có thể nói đây không phải là một sự thay thế giá rẻ cho cửa sổ kính màu của Vries được chứ?",
+    "description_zh": "阳光透过打磨光滑的蓝晶，在桌上投下斑驳的影子，给人一种静谧而典雅的感觉，怎么不算是弗利斯彩窗的一种平价替代呢？",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/trangtricuasokinhmau.png",
+    "url": "https://promilia.wiki/items/1200021",
+    "purchase_price": 1015,
+    "recipe": [
+      {
+        "name": "Gạch Kiên Nham",
+        "name_zh": "坚岩砖",
+        "quantity": 5,
+        "wiki_id": "351001",
+        "id": "gachdacung",
+        "image": "../../assets/materials/gachdacung.png",
+        "rarity": 3
+      },
+      {
+        "name": "Thỏi Không Thiết",
+        "name_zh": "空铁锭",
+        "quantity": 5,
+        "wiki_id": "353005",
+        "id": "thoisatrong",
+        "image": "../../assets/materials/thoisatrong.png",
+        "rarity": 4
+      }
+    ]
+  },
+  "hoptrangsucchamkhac": {
+    "id": "hoptrangsucchamkhac",
+    "wiki_id": "1200022",
+    "name": "Hộp Trang Sức Chạm Khắc",
+    "original_name": "雕花首饰盒",
+    "rarity": 3,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "3 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "3星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Thân hộp bằng gỗ được chạm khắc những họa tiết cầu kỳ, nắp hộp được khéo léo gắn một lớp thủy tinh màu xanh lam trong suốt. Như vậy, không cần lo lắng về việc phải mở từng hộp một khi tìm đồ trang sức nữa.",
+    "description_zh": "木制的盒身上雕刻着繁复的图案，盒顶又贴心的用蓝晶做了透面，这下不用担心找首饰时，还要挨个打开盒子的麻烦了。",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/hoptrangsucchamkhac.png",
+    "url": "https://promilia.wiki/items/1200022",
+    "purchase_price": 200,
+    "recipe": [
+      {
+        "name": "Gạch Trần Thạch",
+        "name_zh": "尘石砖",
+        "quantity": 5,
+        "wiki_id": "351000",
+        "id": "gachdabui",
+        "image": "../../assets/materials/gachdabui.png",
+        "rarity": 1
+      },
+      {
+        "name": "Ván Gỗ Mềm",
+        "name_zh": "软木板",
+        "quantity": 5,
+        "wiki_id": "350000",
+        "id": "tamgoban",
+        "image": "../../assets/materials/tamgoban.png",
+        "rarity": 1
+      }
+    ]
+  },
+  "maolongvunhe": {
+    "id": "maolongvunhe",
+    "wiki_id": "1200025",
+    "name": "Mão Lông Vũ Nhẹ",
+    "original_name": "轻羽冠",
+    "rarity": 3,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "3 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "3星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Người Cánh tin rằng việc đeo trang sức quá nặng sẽ làm chậm phản ứng của gió. Vì vậy, họ khảm những viên đá quý vào khung kim loại, để vẻ đẹp và hiệu quả bay lượn cùng tồn tại.",
+    "description_zh": "翼人族相信，佩戴过重的装饰会拖慢风的回应。因此他们将贵重宝石嵌入金属框架之中，让美感与飞行效率共存。",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/maolongvunhe.png",
+    "url": "https://promilia.wiki/items/1200025",
+    "purchase_price": 208,
+    "recipe": [
+      {
+        "name": "Thỏi Thanh Đồng",
+        "name_zh": "青铜锭",
+        "quantity": 4,
+        "wiki_id": "353016",
+        "id": "thoidongthanh",
+        "image": "../../assets/materials/thoidongthanh.png",
+        "rarity": 2
+      }
+    ]
+  },
+  "matdaychuyenquanghao": {
+    "id": "matdaychuyenquanghao",
+    "wiki_id": "1200026",
+    "name": "Mặt Dây Chuyền Quang Hào",
+    "original_name": "凝辉吊坠",
+    "rarity": 4,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "4 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "4星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Khảm hạt nhân kết tinh vào mặt dây chuyền bằng gỗ, vừa giữ được vẻ mộc mạc, tự nhiên, vừa tăng thêm phần bí ẩn.",
+    "description_zh": "将凝形晶核镶嵌于木制吊坠中，保留粗粝自然气息的同时多了一分神秘感。",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/matdaychuyenquanghao.png",
+    "url": "https://promilia.wiki/items/1200026",
+    "purchase_price": 210,
+    "recipe": [
+      {
+        "name": "Tinh Hạch Ngưng Hình",
+        "name_zh": "凝形晶核",
+        "quantity": 5,
+        "wiki_id": "302024",
+        "id": "tinhhachngunghinh",
+        "image": "../../assets/materials/tinhhachngunghinh.png",
+        "rarity": 3
+      },
+      {
+        "name": "Quặng Phong Đồng",
+        "name_zh": "风铜矿",
+        "quantity": 1,
+        "wiki_id": "303000",
+        "id": "dongsunfat",
+        "image": "../../assets/materials/dongsunfat.png",
+        "rarity": 1
+      }
+    ]
+  },
+  "vongtrangsucchubimat": {
+    "id": "vongtrangsucchubimat",
+    "wiki_id": "1200027",
+    "name": "Vòng Trang Sức Chữ Bí Mật",
+    "original_name": "密文环饰",
+    "rarity": 2,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "2 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "2星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Người ta nói rằng nếu đập vỡ Bánh Xe Mật Mã và khảm nó vào đồ trang trí bằng gỗ trên cửa, nó sẽ có tác dụng bảo vệ——dù cho không ai có thể hiểu được những ký tự bị vỡ đó.",
+    "description_zh": "据说将密文轮盘打碎镶嵌在木质门饰上，能够起到护佑的作用——即使并没有人能看懂那些破碎的文字。",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/vongtrangsucchubimat.png",
+    "url": "https://promilia.wiki/items/1200027",
+    "purchase_price": 41,
+    "recipe": [
+      {
+        "name": "Bánh Xe Mật Văn",
+        "name_zh": "密文轮盘",
+        "quantity": 5,
+        "wiki_id": "302025",
+        "id": "banhxematvan",
+        "image": "../../assets/materials/banhxematvan.png",
+        "rarity": 1
+      },
+      {
+        "name": "Gỗ Mềm",
+        "name_zh": "软木",
+        "quantity": 1,
+        "wiki_id": "300000",
+        "id": "nhuyenmoc",
+        "image": "../../assets/materials/nhuyenmoc.png",
+        "rarity": 1
+      }
+    ]
+  },
+  "choinoncayhungque": {
+    "id": "choinoncayhungque",
+    "wiki_id": "1200028",
+    "name": "Chồi Non Cây Húng Quế",
+    "original_name": "新芽塔香",
+    "rarity": 4,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "4 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "4星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Hương trầm được làm từ Cát Bản Nguyên thường được coi là thứ \"gần với mùi hương của chính Thung Lũng Chồi Non nhất\".",
+    "description_zh": "加入本质之砂制成的熏香，常被认为是「最接近新芽山谷本身味道」的东西。",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/choinoncayhungque.png",
+    "url": "https://promilia.wiki/items/1200028",
+    "purchase_price": 260,
+    "recipe": [
+      {
+        "name": "Cát Bản Thể",
+        "name_zh": "本质之砂",
+        "quantity": 5,
+        "wiki_id": "302023",
+        "id": "catbanthan",
+        "image": "../../assets/materials/catbanthan.png",
+        "rarity": 3
+      },
+      {
+        "name": "Gỗ Mềm",
+        "name_zh": "软木",
+        "quantity": 1,
+        "wiki_id": "300000",
+        "id": "nhuyenmoc",
+        "image": "../../assets/materials/nhuyenmoc.png",
+        "rarity": 1
+      },
+      {
+        "name": "Gạch Kiên Nham",
+        "name_zh": "坚岩砖",
+        "quantity": 1,
+        "wiki_id": "351001",
+        "id": "gachdacung",
+        "image": "../../assets/materials/gachdacung.png",
+        "rarity": 3
+      }
+    ]
+  },
+  "tinhcaungungchat": {
+    "id": "tinhcaungungchat",
+    "wiki_id": "1200029",
+    "name": "Tinh Cầu Ngưng Chất",
+    "original_name": "凝质晶球",
+    "rarity": 2,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "2 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "2星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Tinh chất nguyên tố sau nhiều lần rèn giũa trở nên đặc chắc, rồi được mài dũa thành hình cầu, nghe nói có thể dùng để bói toán hoặc cầu chúc may mắn.",
+    "description_zh": "元素凝质被反复锤炼后变得密实，其后经过打磨变成球状，据说能够用来占卜，或是祈祷好运。",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/tinhcaungungchat.webp",
+    "url": "https://promilia.wiki/items/1200029",
+    "purchase_price": 38,
+    "recipe": [
+      {
+        "name": "Ngưng Chất Nguyên Tố",
+        "name_zh": "元素凝质",
+        "quantity": 5,
+        "wiki_id": "302026",
+        "id": "ngungchatnguyento",
+        "image": "../../assets/materials/ngungchatnguyento.png",
+        "rarity": 1
+      }
+    ]
+  },
+  "khanquangcolongmem": {
+    "id": "khanquangcolongmem",
+    "wiki_id": "1200030",
+    "name": "Khăn Quàng Cổ Lông Mềm",
+    "original_name": "软绒围巾",
+    "rarity": 2,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "2 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "2星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Mỗi khi gió lạnh thổi qua đường phố, mọi người sẽ quấn những chiếc khăn len mềm mại như thế này, vội vã băng qua quảng trường rực rỡ ánh đèn.",
+    "description_zh": "每当冷风穿过街道，人们便会围上这样的软绒围巾，匆匆穿过亮起灯火的广场。",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/khanquangcolongmem.png",
+    "url": "https://promilia.wiki/items/1200030",
+    "purchase_price": 38,
+    "recipe": [
+      {
+        "name": "Lông Tơ Mịn Màng",
+        "name_zh": "细密软绒",
+        "quantity": 5,
+        "wiki_id": "302012",
+        "id": "longtominmang",
+        "image": "../../assets/materials/longtominmang.png",
+        "rarity": 1
+      }
+    ]
+  },
+  "dotrangtrisunglinh": {
+    "id": "dotrangtrisunglinh",
+    "wiki_id": "1200031",
+    "name": "Đồ Trang Trí Sừng Linh",
+    "original_name": "灵角摆饰",
+    "rarity": 4,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "4 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "4星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Từng có một nghệ nhân nói rằng: \"Cách trang trí tốt nhất không phải là che giấu thiên nhiên, mà là để thiên nhiên hòa nhập một cách vừa phải vào trật tự\".",
+    "description_zh": "曾有工匠言，「最好的装饰不是掩盖自然，而是让自然适度进入秩序」。",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/dotrangtrisunglinh.png",
+    "url": "https://promilia.wiki/items/1200031",
+    "purchase_price": 200,
+    "recipe": [
+      {
+        "name": "Sừng Linh Thú",
+        "name_zh": "兽灵之角",
+        "quantity": 5,
+        "wiki_id": "302019",
+        "id": "sunglinhthu",
+        "image": "../../assets/materials/sunglinhthu.png",
+        "rarity": 3
+      }
+    ]
+  },
+  "ankhemosac": {
+    "id": "ankhemosac",
+    "wiki_id": "1200032",
+    "name": "Ấn Khế Mỏ Sắc",
+    "original_name": "锋喙契印",
+    "rarity": 4,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "4 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "4星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Ban đầu, Ấn Ký xuất phát từ tổ chức sứ giả biên giới, cùng với sự phát triển của thương mại, dần dần được đưa vào hệ thống thương hội, trở thành biểu tượng của \"tốc độ và tín dụng\".",
+    "description_zh": "最初源于边境信使组织的契印随着贸易扩展，逐渐被纳入商会体系，成为「速度与信用」的象征。",
+    "acquisition_sources": [
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/ankhemosac.png",
+    "url": "https://promilia.wiki/items/1200032",
+    "purchase_price": 280,
+    "recipe": [
+      {
+        "name": "Mỏ Nhọn Sắc Bén",
+        "name_zh": "锋锐利喙",
+        "quantity": 5,
+        "wiki_id": "302020",
+        "id": "moysacnhon",
+        "image": "../../assets/materials/moysacnhon.png",
+        "rarity": 3
+      },
+      {
+        "name": "Thỏi Kính Thiết",
+        "name_zh": "镜铁锭",
+        "quantity": 1,
+        "wiki_id": "353002",
+        "id": "thoisatguong",
+        "image": "../../assets/materials/thoisatguong.png",
+        "rarity": 3
+      }
+    ]
+  },
+  "maolongsacso": {
+    "id": "maolongsacso",
+    "wiki_id": "1200033",
+    "name": "Mão Lông Sặc Sỡ",
+    "original_name": "斑斓羽冠",
+    "rarity": 2,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "2 sao",
+      "Thủ Công Mỹ Nghệ"
+    ],
+    "tags_zh": [
+      "common_item",
+      "2星",
+      "工艺品"
+    ],
+    "intro": "Đồ thủ công tự chế có thể bán với giá cao tại Quầy Giao Dịch trong Nhà.",
+    "intro_zh": "手工制作的工艺品，可以在家园的交易站处高价出售。",
+    "description": "Một số lữ khách sẽ đan những chiếc lông vũ thu thập được vào vòng vương miện, nghe nói như vậy có thể khiến gió phương xa nhớ tên mình.",
+    "description_zh": "有些旅人会将采集到的飞羽编入冠环，据说这样能让远方的风记住自己的名字。",
+    "acquisition_sources": [
+      "Nhà - Bàn Làm Việc",
+      "Nhà - Xưởng"
+    ],
+    "acquisition_sources_zh": [
+      "家园-工作台",
+      "家园-工作室"
+    ],
+    "image": "../../assets/materials/maolongsacso.png",
+    "url": "https://promilia.wiki/items/1200033",
+    "purchase_price": 38,
+    "recipe": [
+      {
+        "name": "Lông Vũ Rực Rỡ",
+        "name_zh": "斑斓飞羽",
+        "quantity": 5,
+        "wiki_id": "302013",
+        "id": "longvubansac",
+        "image": "../../assets/materials/longvubansac.png",
+        "rarity": 1
+      }
+    ]
   }
 }

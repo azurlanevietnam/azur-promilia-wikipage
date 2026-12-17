@@ -49,7 +49,7 @@ DETAIL_PAGES_DIR = Path("pages/materials")
 MATERIALS_HTML = Path("pages/materials.html")
 
 DEFAULT_MAIN_TAG = "道具"
-DEFAULT_SUBTAGS = ["料理材料", "材料", "药剂"]
+DEFAULT_SUBTAGS = ["材料", "工艺品"]
 DELAY_SEC = 0.25
 
 HEADERS = {
@@ -335,7 +335,11 @@ def check_output(path: Path) -> None:
 
 def batch_translate_records(records: list[dict]) -> None:
     """Dịch hàng loạt bằng MyMemoryTranslator và chuẩn hóa 5+1 cấp độ phẩm chất."""
-    from deep_translator import MyMemoryTranslator
+    try:
+        from deep_translator import MyMemoryTranslator
+    except ImportError:
+        print("[Translate] Không tìm thấy deep_translator, giữ nguyên văn bản gốc để dịch thủ công.")
+        return
 
     has_zh = re.compile(r"[\u4e00-\u9fff]")
     unique_texts = set()
@@ -458,12 +462,18 @@ def sync_cards_to_html(new_items: list[dict], cat_key: str) -> int:
         name = item.get("name") or item.get("original_name") or item_id
         orig = item.get("original_name") or ""
         cat = item.get("category") or ""
+        tags_zh = item.get("tags_zh") or []
+        item_cat_key = (
+            "craft" if "工艺品" in tags_zh
+            else "material" if "材料" in tags_zh
+            else cat_key
+        )
         search_name = html.escape(f"{name} {orig} {cat}".lower())
         img_src = html.escape(item.get("image", "").replace("../../assets/", "../assets/"))
         esc_name = html.escape(name)
         card = (
             f'      <a href="materials/{item_id}.html" class="bwiki-item-card r{rarity}" '
-            f'data-category="{cat_key}" data-rarity="{rarity}" data-name="{search_name}">\n'
+            f'data-category="{item_cat_key}" data-rarity="{rarity}" data-name="{search_name}">\n'
             f'        <div class="bwiki-item-visual">\n'
             f'          <img src="{img_src}" class="bwiki-item-img" alt="{esc_name}" loading="lazy">\n'
             f'        </div>\n'
@@ -526,6 +536,30 @@ def extract_recipe_and_satiety(
                 entry["rarity"] = mat_info["rarity"]
             recipe.append(entry)
 
+    if not recipe:
+        gs_recipe = ((detail.get("growthSources") or {}).get("item") or {}).get("recipe") or {}
+        for cost in gs_recipe.get("costs") or []:
+            if not isinstance(cost, dict):
+                continue
+            name_zh = str(cost.get("name", "")).strip()
+            req_wiki_id = str(cost.get("id", "")).strip()
+            qty = cost.get("quantity", 1)
+            mat_info = wiki_id_map.get(req_wiki_id, {})
+            entry = {
+                "name": mat_info.get("name") or translate_zh_to_vi(name_zh),
+                "name_zh": name_zh,
+                "quantity": qty,
+            }
+            if req_wiki_id:
+                entry["wiki_id"] = req_wiki_id
+            if mat_info.get("id"):
+                entry["id"] = mat_info["id"]
+            if mat_info.get("image"):
+                entry["image"] = mat_info["image"]
+            if mat_info.get("rarity") is not None:
+                entry["rarity"] = mat_info["rarity"]
+            recipe.append(entry)
+
     return recipe, kibo_satiety
 
 
@@ -554,7 +588,8 @@ def enrich_recipes_and_satiety() -> None:
 
     items_cat = download_catalog("items")
     for item in items_cat:
-        if "材料" in (item.get("tags") or []):
+        tags = item.get("tags") or []
+        if "材料" in tags or "工艺品" in tags:
             targets.append(("items", item))
 
     print(f"[Enrich] Tổng số bản ghi cần kiểm tra (料理 + 材料): {len(targets)}")
@@ -644,7 +679,7 @@ def main() -> None:
     parser.add_argument("--subtags", nargs="*", default=DEFAULT_SUBTAGS, help="Các tag phụ cần lọc cho items")
     parser.add_argument("--all", action="store_true", help="Lấy tất cả items (bỏ qua lọc tag phụ)")
     parser.add_argument("--limit", type=int, default=None, help="Giới hạn số lượng item để test nhanh")
-    parser.add_argument("--merge", action="store_true", help="Gộp kết quả vào data/materials/materials.json và đồng bộ HTML")
+    parser.add_argument("--merge", action=argparse.BooleanOptionalAction, default=True, help="Gộp kết quả vào data/materials/materials.json và đồng bộ HTML")
     parser.add_argument("--enrich-prices", action="store_true", help="Cào bổ sung 直接收购基准价 cho các bản ghi đã có theo wiki_id")
     parser.add_argument("--enrich-recipes", action="store_true", help="Cào bổ sung công thức và độ no Kibo cho tag 料理 (food) và 材料 (items)")
     parser.add_argument("--check", action="store_true", help="Chỉ kiểm tra file output hiện có")
@@ -671,6 +706,16 @@ def main() -> None:
     if args.limit:
         targets = targets[: args.limit]
 
+    existing: dict = {}
+    if args.merge and MATERIALS_JSON.exists():
+        existing = json.load(open(MATERIALS_JSON, encoding="utf-8"))
+
+    wiki_id_map = {
+        str(v["wiki_id"]): v
+        for v in existing.values()
+        if isinstance(v, dict) and v.get("wiki_id")
+    }
+
     raw_records: list[dict] = []
     for idx, cat_item in enumerate(targets, 1):
         detail_url = cat_item.get("detailUrl")
@@ -681,6 +726,15 @@ def main() -> None:
             except Exception as exc:
                 print(f"  [Warn] Lỗi tải detail {detail_url}: {exc}")
         rec = asdict(build_item_record(cat_item, detail))
+        if detail:
+            sell_entry = (detail.get("exchangeUsage") or {}).get("sellEntry")
+            if isinstance(sell_entry, dict) and sell_entry.get("price") is not None:
+                rec["purchase_price"] = sell_entry["price"]
+            recipe, kibo_satiety = extract_recipe_and_satiety(detail, wiki_id_map)
+            if recipe:
+                rec["recipe"] = recipe
+            if kibo_satiety is not None:
+                rec["kibo_satiety"] = kibo_satiety
         if args.source == "food":
             rec["source_type"] = "food"
         raw_records.append(rec)
@@ -691,11 +745,12 @@ def main() -> None:
 
     batch_translate_records(raw_records)
 
-    existing = {}
-    if args.merge and MATERIALS_JSON.exists():
-        existing = json.load(open(MATERIALS_JSON, encoding="utf-8"))
-
     used_slugs = set(existing.keys())
+    wiki_id_to_key = {
+        str(v.get("wiki_id")): k
+        for k, v in existing.items()
+        if isinstance(v, dict) and v.get("wiki_id")
+    }
     orig_to_key = {
         v.get("original_name"): k
         for k, v in existing.items()
@@ -703,17 +758,35 @@ def main() -> None:
     }
     hash_index = build_image_hash_index(ASSETS_DIR)
     synced_list: list[dict] = []
+    updated_count = 0
+    added_count = 0
 
     for rec in raw_records:
         orig = rec.get("original_name", "")
-        if orig and orig in orig_to_key:
-            old_key = orig_to_key[orig]
+        wiki_id = str(rec.get("wiki_id") or "")
+        old_key = wiki_id_to_key.get(wiki_id) or (orig_to_key.get(orig) if orig else None)
+        if old_key:
             old_rec = existing[old_key]
-            merged = {**rec, **old_rec}
-            for field_name in ("wiki_id", "tags", "tags_zh", "url", "source_type"):
-                if rec.get(field_name) and not old_rec.get(field_name):
-                    merged[field_name] = rec[field_name]
-            existing[old_key] = merged
+            merged = dict(old_rec)
+            for field_name, new_val in rec.items():
+                if new_val in (None, "", []):
+                    continue
+                old_val = old_rec.get(field_name)
+                if old_val in (None, "", []):
+                    merged[field_name] = new_val
+            img_val = str(merged.get("image") or "")
+            if not img_val or img_val.startswith("http"):
+                src_img = rec.get("image") or img_val
+                if src_img:
+                    try:
+                        merged["image"] = download_image_dedup(src_img, old_key, hash_index, ASSETS_DIR)
+                    except Exception as exc:
+                        print(f"  [Warn] Lỗi tải ảnh {old_key}: {exc}")
+            if merged != old_rec:
+                existing[old_key] = merged
+                updated_count += 1
+                if args.merge:
+                    write_detail_page(merged)
             synced_list.append(merged)
         else:
             base_slug = to_slug(rec.get("name") or orig or rec["id"]) or rec["id"]
@@ -729,10 +802,16 @@ def main() -> None:
             except Exception as exc:
                 print(f"  [Warn] Lỗi tải ảnh {slug}: {exc}")
             existing[slug] = rec
-            orig_to_key[orig] = slug
+            if wiki_id:
+                wiki_id_to_key[wiki_id] = slug
+            if orig:
+                orig_to_key[orig] = slug
             synced_list.append(rec)
+            added_count += 1
             if args.merge:
                 write_detail_page(rec)
+
+    print(f"[Merge] Thêm mới: {added_count}, bổ sung thông tin: {updated_count}.")
 
     if args.merge:
         save_json_pretty(MATERIALS_JSON, existing)

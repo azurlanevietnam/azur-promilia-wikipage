@@ -342,9 +342,9 @@
                   ? `<a href="${rel}pages/materials/${r.id}.html" class="bwiki-item-card r${rRarity}" title="${r.name}">${inner}</a>`
                   : `<div class="bwiki-item-card r${rRarity}" title="${r.name}">${inner}</div>`;
                 return `
-                  <div style="display: flex; flex-direction: column; align-items: center; gap: 6px;">
+                  <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
                     ${cardHtml}
-                    <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-primary, #1f2937); line-height: 1.2;">× ${r.quantity}</div>
+                    <div style="font-size: 1.05rem; font-weight: 700; color: var(--text-primary, #1f2937); line-height: 1.1; margin-top: -1px;">x${r.quantity}</div>
                   </div>
                 `;
               }).join('')}
