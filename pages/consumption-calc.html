@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tính Toán Tiêu Thụ - Azur Promilia Wiki</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../style/consumption-calc.css" />
+    <script src="../templates/layout.js" defer></script>
+    <script src="../script/consumption-calc.js" defer></script>
+  </head>
+  <body data-active-tab="consumption-calc" data-depth="1">
+    <div class="cosmic-stars"></div>
+
+    <header id="site-navbar" class="navbar"></header>
+
+    <main class="container calc-main">
+      <div class="calc-header">
+        <h1>Tính Toán Tiêu Thụ</h1>
+      </div>
+
+      <section class="calc-controls">
+        <div class="calc-field">
+          <label for="calc-wheat">Số lượng Lúa Mì Vàng</label>
+          <input type="number" id="calc-wheat" min="0" step="1" value="1000" />
+        </div>
+        <div class="calc-field">
+          <label for="calc-quality">Phẩm chất món ăn</label>
+          <select id="calc-quality">
+            <option value="phothong">Phổ Thông</option>
+            <option value="uutu">Ưu Tú</option>
+            <option value="tracviet">Trác Việt</option>
+            <option value="hoanmy">Hoàn Mỹ</option>
+            <option value="tranpham">Trân Phẩm</option>
+          </select>
+        </div>
+        <div class="calc-field">
+          <label for="calc-craft-target">Sản phẩm Thủ Công (Phương án B)</label>
+          <select id="calc-craft-target">
+            <option value="hopnhacnguaquay">Hộp Nhạc Ngựa Quay</option>
+            <option value="trangtricuasokinhmau">Trang Trí Cửa Sổ Kính Màu</option>
+          </select>
+        </div>
+      </section>
+
+      <section id="calc-results" aria-live="polite"></section>
+
+      <section class="calc-assumptions-section">
+        <h2>Cơ sở tính toán</h2>
+        <div class="calc-assumptions">
+          <div class="calc-assumption-item">
+            <h3>Bánh Bột Lọc Nhân Mặn</h3>
+            <p>Món duy nhất nuôi Kibo. Thời gian sản xuất 1s, tiêu thụ 0.2 độ no mỗi chiếc.</p>
+          </div>
+          <div class="calc-assumption-item">
+            <h3>Tiêu hao Kibo</h3>
+            <p>Làm việc 5s tiêu thụ 1 đơn vị độ no (0.2 độ no mỗi giây).</p>
+          </div>
+          <div class="calc-assumption-item">
+            <h3>Bánh Crepe Đùi Gà Vàng</h3>
+            <p>11s thành phẩm + 14s xay bột = 25s, tiêu thụ 5 độ no mỗi chiếc.</p>
+          </div>
+          <div class="calc-assumption-item">
+            <h3>Thủ Công Mỹ Nghệ</h3>
+            <p>Hộp Nhạc Ngựa Quay &amp; Trang Trí Cửa Sổ Kính Màu: 12s + 20s = 32s, tiêu thụ 6.4 độ no.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="footer"></footer>
+  </body>
+</html>

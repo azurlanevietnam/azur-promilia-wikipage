@@ -1,0 +1,158 @@
+/* Tính Toán Tiêu Thụ — tuân thủ Zero-Clutter, Border-Radius Discipline & Seamless BG */
+
+.calc-main {
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+.calc-header {
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.12);
+}
+
+.calc-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-primary, #0f172a);
+}
+
+.calc-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.12);
+}
+
+.calc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.calc-field label {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--text-secondary, #475569);
+}
+
+.calc-field input,
+.calc-field select {
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  color: var(--text-primary, #0f172a);
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 0;
+  outline: none;
+}
+
+.calc-field input:focus,
+.calc-field select:focus {
+  border-color: #1d4ed8;
+}
+
+.calc-verdict {
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  border-left: 4px solid #1d4ed8;
+  background: rgba(29, 78, 216, 0.06);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary, #0f172a);
+}
+
+.calc-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.calc-plan {
+  padding: 20px 0;
+  border-top: 2px solid rgba(15, 23, 42, 0.15);
+}
+
+.calc-plan.is-winner {
+  border-top-color: #1d4ed8;
+}
+
+.calc-plan h2 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--text-primary, #0f172a);
+  margin: 0 0 14px 0;
+}
+
+.calc-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.calc-stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  font-size: 0.95rem;
+}
+
+.calc-stat-label {
+  color: var(--text-secondary, #475569);
+}
+
+.calc-stat-value {
+  font-weight: 700;
+  color: var(--text-primary, #0f172a);
+  text-align: right;
+}
+
+.calc-revenue {
+  font-size: 1.25rem;
+  color: #1d4ed8;
+}
+
+.calc-assumptions-section {
+  padding-top: 20px;
+  border-top: 1px solid rgba(15, 23, 42, 0.12);
+}
+
+.calc-assumptions-section h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary, #0f172a);
+  margin: 0 0 14px 0;
+}
+
+.calc-assumptions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.calc-assumption-item {
+  padding: 12px 0;
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.calc-assumption-item h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary, #0f172a);
+  margin: 0 0 4px 0;
+}
+
+.calc-assumption-item p {
+  font-size: 0.875rem;
+  color: var(--text-secondary, #475569);
+  margin: 0;
+  line-height: 1.5;
+}

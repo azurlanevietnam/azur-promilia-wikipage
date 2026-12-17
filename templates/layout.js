@@ -46,6 +46,7 @@
     if (path.includes('character') || path.includes('nhan_vat') || path.includes('nhanvat')) return 'character';
     if (path.includes('kibo-guide') || path.includes('huong_dan_kibo') || path.includes('kibo_guide')) return 'kibo-guide';
     if (path.includes('food-ranking') || path.includes('xep_hang_mon_an')) return 'food-ranking';
+    if (path.includes('consumption-calc')) return 'consumption-calc';
     if (path.includes('kibo')) return 'kibo';
     if (path.includes('lingzi') || path.includes('linhtu') || path.includes('linh_tu')) return 'lingzi';
     if (path.includes('equip') || path.includes('vu_khi')) return 'equip';
@@ -63,9 +64,10 @@
     const matHref = isServer ? '/materials' : `${pagesRel}materials.html`;
     const kiboGuideHref = isServer ? '/kibo-guide' : `${pagesRel}kibo-guide.html`;
     const foodRankingHref = isServer ? '/food-ranking' : `${pagesRel}food-ranking.html`;
+    const consumptionCalcHref = isServer ? '/consumption-calc' : `${pagesRel}consumption-calc.html`;
 
     const isListActive = ['character', 'kibo', 'lingzi', 'equip', 'mat'].includes(activeTab);
-    const isGuideActive = ['kibo-guide', 'food-ranking'].includes(activeTab);
+    const isGuideActive = ['kibo-guide', 'food-ranking', 'consumption-calc'].includes(activeTab);
 
     return `
     <div class="container nav-container">
@@ -101,6 +103,7 @@
           <div class="nav-dropdown-menu">
             <a href="${kiboGuideHref}" class="dropdown-item ${activeTab === 'kibo-guide' ? 'active' : ''}">Hướng Dẫn Kibo</a>
             <a href="${foodRankingHref}" class="dropdown-item ${activeTab === 'food-ranking' ? 'active' : ''}">Xếp Hạng Món Ăn</a>
+            <a href="${consumptionCalcHref}" class="dropdown-item ${activeTab === 'consumption-calc' ? 'active' : ''}">Tính Toán Tiêu Thụ</a>
           </div>
         </div>
       </nav>

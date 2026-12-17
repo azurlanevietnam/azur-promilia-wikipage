@@ -10,7 +10,7 @@
     "tags": [
       "common_item",
       "1 sao",
-      "Nguyên Liệu"
+      "Linh Túy"
     ],
     "tags_zh": [
       "common_item",
@@ -43,7 +43,7 @@
     "tags": [
       "common_item",
       "2 sao",
-      "Nguyên Liệu"
+      "Linh Túy"
     ],
     "tags_zh": [
       "common_item",
@@ -80,7 +80,7 @@
     "tags": [
       "common_item",
       "3 sao",
-      "Nguyên Liệu"
+      "Linh Túy"
     ],
     "tags_zh": [
       "common_item",
@@ -115,7 +115,7 @@
     "tags": [
       "common_item",
       "4 sao",
-      "Nguyên Liệu"
+      "Linh Túy"
     ],
     "tags_zh": [
       "common_item",
@@ -150,7 +150,7 @@
     "tags": [
       "common_item",
       "5 sao",
-      "Nguyên Liệu"
+      "Linh Túy"
     ],
     "tags_zh": [
       "common_item",
@@ -5391,53 +5391,6 @@
       }
     ]
   },
-  "hematit": {
-    "id": "hematit",
-    "wiki_id": "303004",
-    "name": "Quặng Kính Thiết",
-    "original_name": "镜铁矿",
-    "rarity": 3,
-    "category": "Đạo Cụ",
-    "category_zh": "道具",
-    "tags": [
-      "common_item",
-      "3 sao",
-      "Nguyên Liệu"
-    ],
-    "tags_zh": [
-      "common_item",
-      "3星",
-      "材料"
-    ],
-    "intro": "Khoáng vật kim loại hiếm, có thể dùng để chế tác trong Nhà.",
-    "intro_zh": "稀有的金属矿物，能够用于家园加工。",
-    "description": "Kim loại có bề mặt ánh màu xám đậm, được đặt tên vì mặt cắt có thể phản chiếu mờ mờ bóng người, thích hợp để luyện và đúc.",
-    "description_zh": "表面呈现深灰色光泽的金属，因截面能模糊地倒映出人影而得名，适合用来提炼和铸造。",
-    "acquisition_sources": [
-      "Nhà - Mỏ Quặng Specularit",
-      "Thu Thập Khu Vực"
-    ],
-    "acquisition_sources_zh": [
-      "家园-镜铁矿场",
-      "区域采集"
-    ],
-    "image": "../../assets/materials/hematit.png",
-    "url": "https://promilia.wiki/items/303004",
-    "purchase_price": 4,
-    "sell_price": 4,
-    "sell_currency": "dongxulaplanh",
-    "recipe": [
-      {
-        "name": "Quặng Thiểm Tích",
-        "name_zh": "闪锡矿",
-        "quantity": 3,
-        "wiki_id": "303001",
-        "id": "cassiterit",
-        "image": "../../assets/materials/cassiterit.png",
-        "rarity": 2
-      }
-    ]
-  },
   "daluavang": {
     "id": "daluavang",
     "wiki_id": "303005",
@@ -5471,53 +5424,6 @@
     "purchase_price": 3,
     "sell_price": 3,
     "sell_currency": "dongxulaplanh"
-  },
-  "quangsatrong": {
-    "id": "quangsatrong",
-    "wiki_id": "303007",
-    "name": "Quặng Không Thiết",
-    "original_name": "空铁矿",
-    "rarity": 4,
-    "category": "Đạo Cụ",
-    "category_zh": "道具",
-    "tags": [
-      "common_item",
-      "4 sao",
-      "Nguyên Liệu"
-    ],
-    "tags_zh": [
-      "common_item",
-      "4星",
-      "材料"
-    ],
-    "intro": "Khoáng vật kim loại quý, có thể dùng để chế tác trong Nhà Cửa.",
-    "intro_zh": "珍贵的金属矿物，能够用于家园加工。",
-    "description": "Khoáng chất kim loại có ánh màu tím xanh, chất khoáng mịn và dai, vừa có độ dẻo tuyệt vời vừa có độ cứng ổn định.",
-    "description_zh": "紫蓝色光泽的金属矿物，矿质细腻而坚韧，兼具出色的可塑性与稳定硬度。",
-    "acquisition_sources": [
-      "Nhà - Mỏ Quặng Sắt Trống",
-      "Thu Thập Khu Vực"
-    ],
-    "acquisition_sources_zh": [
-      "家园-空铁矿场",
-      "区域采集"
-    ],
-    "image": "../../assets/materials/bactrang.png",
-    "url": "https://promilia.wiki/items/303007",
-    "purchase_price": 5,
-    "sell_price": 5,
-    "sell_currency": "dongxulaplanh",
-    "recipe": [
-      {
-        "name": "Quặng Kính Thiết",
-        "name_zh": "镜铁矿",
-        "quantity": 3,
-        "wiki_id": "303004",
-        "id": "hematit",
-        "image": "../../assets/materials/hematit.png",
-        "rarity": 3
-      }
-    ]
   },
   "nitrat": {
     "id": "nitrat",
@@ -6084,7 +5990,11 @@
         "image": "../../assets/materials/dabui.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "gachdacung": {
     "id": "gachdacung",
@@ -6129,7 +6039,11 @@
         "image": "../../assets/materials/kiennham.png",
         "rarity": 3
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 12
+    }
   },
   "thoidonggio": {
     "id": "thoidonggio",
@@ -6185,7 +6099,11 @@
         "image": "../../assets/materials/gothan.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "thoisatguong": {
     "id": "thoisatguong",
@@ -6239,7 +6157,11 @@
         "image": "../../assets/materials/gothan.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 12
+    }
   },
   "thoisatrong": {
     "id": "thoisatrong",
@@ -6293,7 +6215,11 @@
         "image": "../../assets/materials/gothan.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 24
+    }
   },
   "muoi": {
     "id": "muoi",
@@ -6473,7 +6399,11 @@
         "image": "../../assets/materials/dongsunfat.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 6
+    }
   },
   "duongtrang": {
     "id": "duongtrang",
@@ -6919,7 +6849,11 @@
         "image": "../../assets/materials/luamivangcaocap.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botmijinmaichatluongcao": {
     "id": "botmijinmaichatluongcao",
@@ -6964,7 +6898,11 @@
         "image": "../../assets/materials/luamivangcaocap.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botmiluamachvangthuonghang": {
     "id": "botmiluamachvangthuonghang",
@@ -7009,7 +6947,11 @@
         "image": "../../assets/materials/luamivangcaocap.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botmiperfectgold": {
     "id": "botmiperfectgold",
@@ -7054,7 +6996,11 @@
         "image": "../../assets/materials/luamivangcaocap.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botmijinmaicaocap": {
     "id": "botmijinmaicaocap",
@@ -7099,7 +7045,11 @@
         "image": "../../assets/materials/luamivangcaocap.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "khoainghienhinhtrangluoiliemthuong": {
     "id": "khoainghienhinhtrangluoiliemthuong",
@@ -7144,7 +7094,11 @@
         "image": "../../assets/materials/khoaitayhinhluoiliemhoanhao.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "khoaitaynghienhinhluoiliemcaocap": {
     "id": "khoaitaynghienhinhluoiliemcaocap",
@@ -7189,7 +7143,11 @@
         "image": "../../assets/materials/khoaitayhinhluoiliemhoanhao.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "khoaitaynghienhinhluoiliemtuyethao": {
     "id": "khoaitaynghienhinhluoiliemtuyethao",
@@ -7234,7 +7192,11 @@
         "image": "../../assets/materials/khoaitayhinhluoiliemhoanhao.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "khoaitaynghienhinhtrangluoiliemhoanhao": {
     "id": "khoaitaynghienhinhtrangluoiliemhoanhao",
@@ -7279,7 +7241,11 @@
         "image": "../../assets/materials/khoaitayhinhluoiliemhoanhao.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "khoaitaynghienhinhtrangluoiliemcaocap": {
     "id": "khoaitaynghienhinhtrangluoiliemcaocap",
@@ -7324,7 +7290,11 @@
         "image": "../../assets/materials/khoaitayhinhluoiliemhoanhao.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botothoangdaithuong": {
     "id": "botothoangdaithuong",
@@ -7369,7 +7339,11 @@
         "image": "../../assets/materials/tieusoituyetthe.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "bototdaichatluongcao": {
     "id": "bototdaichatluongcao",
@@ -7414,7 +7388,11 @@
         "image": "../../assets/materials/tieusoituyetthe.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "bototdaithuonghang": {
     "id": "bototdaithuonghang",
@@ -7459,7 +7437,11 @@
         "image": "../../assets/materials/tieusoituyetthe.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "bototsoihoanhao": {
     "id": "bototsoihoanhao",
@@ -7504,7 +7486,11 @@
         "image": "../../assets/materials/tieusoituyetthe.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botothoangdacaocap": {
     "id": "botothoangdacaocap",
@@ -7549,7 +7535,11 @@
         "image": "../../assets/materials/tieusoituyetthe.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "sotcachuathongthuong": {
     "id": "sotcachuathongthuong",
@@ -7819,7 +7809,11 @@
         "image": "../../assets/materials/bapdayaptuyetvoi.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botngochatluongcao": {
     "id": "botngochatluongcao",
@@ -7864,7 +7858,11 @@
         "image": "../../assets/materials/bapdayaptuyetvoi.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botngothuonghang": {
     "id": "botngothuonghang",
@@ -7909,7 +7907,11 @@
         "image": "../../assets/materials/bapdayaptuyetvoi.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botngohoanhao": {
     "id": "botngohoanhao",
@@ -7954,7 +7956,11 @@
         "image": "../../assets/materials/bapdayaptuyetvoi.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botngocaocap": {
     "id": "botngocaocap",
@@ -7999,7 +8005,11 @@
         "image": "../../assets/materials/bapdayaptuyetvoi.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botbanhpiahthongthuong": {
     "id": "botbanhpiahthongthuong",
@@ -8044,7 +8054,11 @@
         "image": "../../assets/materials/paipaihoanhao.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botlambanhtartchatluongcao": {
     "id": "botlambanhtartchatluongcao",
@@ -8089,7 +8103,11 @@
         "image": "../../assets/materials/paipaihoanhao.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botbanhpiaixuatsac": {
     "id": "botbanhpiaixuatsac",
@@ -8134,7 +8152,11 @@
         "image": "../../assets/materials/paipaihoanhao.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botperfectpie": {
     "id": "botperfectpie",
@@ -8179,7 +8201,11 @@
         "image": "../../assets/materials/paipaihoanhao.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "botpapicaocap": {
     "id": "botpapicaocap",
@@ -8224,7 +8250,11 @@
         "image": "../../assets/materials/paipaihoanhao.png",
         "rarity": 1
       }
-    ]
+    ],
+    "production_time": {
+      "min": 1,
+      "max": 3
+    }
   },
   "kyucbinhthuong": {
     "id": "kyucbinhthuong",
@@ -9324,7 +9354,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 34
+    "kibo_satiety": 34,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhmijinmaiuutu": {
     "id": "banhmijinmaiuutu",
@@ -9375,7 +9409,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 53
+    "kibo_satiety": 53,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhmijinmaitracviet": {
     "id": "banhmijinmaitracviet",
@@ -9426,7 +9464,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 68
+    "kibo_satiety": 68,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhmijinmaihoanmy": {
     "id": "banhmijinmaihoanmy",
@@ -9477,7 +9519,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 87
+    "kibo_satiety": 87,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhmijinmaitranpham": {
     "id": "banhmijinmaitranpham",
@@ -9528,7 +9574,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhngochienphothong": {
     "id": "banhngochienphothong",
@@ -9588,7 +9638,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 23
+    "kibo_satiety": 23,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhngochienuutu": {
     "id": "banhngochienuutu",
@@ -9648,7 +9702,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 30
+    "kibo_satiety": 30,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhngochientracviet": {
     "id": "banhngochientracviet",
@@ -9708,7 +9766,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 38
+    "kibo_satiety": 38,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhngochienhoanmy": {
     "id": "banhngochienhoanmy",
@@ -9768,7 +9830,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 49
+    "kibo_satiety": 49,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhngochientranpham": {
     "id": "banhngochientranpham",
@@ -9828,7 +9894,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 60
+    "kibo_satiety": 60,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "bongngobatngophothong": {
     "id": "bongngobatngophothong",
@@ -9879,7 +9949,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 15
+    "kibo_satiety": 15,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "bongngobatngouutu": {
     "id": "bongngobatngouutu",
@@ -9930,7 +10004,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 19
+    "kibo_satiety": 19,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "bongngobatngotracviet": {
     "id": "bongngobatngotracviet",
@@ -9981,7 +10059,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 23
+    "kibo_satiety": 23,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "bongngobatngohoanmy": {
     "id": "bongngobatngohoanmy",
@@ -10032,7 +10114,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 30
+    "kibo_satiety": 30,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "bongngobatngotranpham": {
     "id": "bongngobatngotranpham",
@@ -10083,7 +10169,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 38
+    "kibo_satiety": 38,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhcuonthitgiacamphothong": {
     "id": "banhcuonthitgiacamphothong",
@@ -10143,7 +10233,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 14
+    "kibo_satiety": 14,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhcuonthitgiacamuutu": {
     "id": "banhcuonthitgiacamuutu",
@@ -10203,7 +10297,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 16
+    "kibo_satiety": 16,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhcuonthitgiacamtracviet": {
     "id": "banhcuonthitgiacamtracviet",
@@ -10263,7 +10361,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 19
+    "kibo_satiety": 19,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhcuonthitgiacamhoanmy": {
     "id": "banhcuonthitgiacamhoanmy",
@@ -10323,7 +10425,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 24
+    "kibo_satiety": 24,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhcuonthitgiacamtranpham": {
     "id": "banhcuonthitgiacamtranpham",
@@ -10383,7 +10489,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 29
+    "kibo_satiety": 29,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "thitnuongthanmiengtophothong": {
     "id": "thitnuongthanmiengtophothong",
@@ -10443,7 +10553,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 17
+    "kibo_satiety": 17,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "thitnuongthanmiengtouutu": {
     "id": "thitnuongthanmiengtouutu",
@@ -10503,7 +10617,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 19
+    "kibo_satiety": 19,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "thitnuongthanmiengtotracviet": {
     "id": "thitnuongthanmiengtotracviet",
@@ -10563,7 +10681,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 22
+    "kibo_satiety": 22,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "thitnuongthanmiengtohoanmy": {
     "id": "thitnuongthanmiengtohoanmy",
@@ -10623,7 +10745,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 27
+    "kibo_satiety": 27,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "thitnuongthanmiengtotranpham": {
     "id": "thitnuongthanmiengtotranpham",
@@ -10683,7 +10809,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 32
+    "kibo_satiety": 32,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhtrungcuonphothong": {
     "id": "banhtrungcuonphothong",
@@ -10750,7 +10880,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 35
+    "kibo_satiety": 35,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhtrungcuonuutu": {
     "id": "banhtrungcuonuutu",
@@ -10817,7 +10951,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 54
+    "kibo_satiety": 54,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhtrungcuontracviet": {
     "id": "banhtrungcuontracviet",
@@ -10884,7 +11022,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 69
+    "kibo_satiety": 69,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhtrungcuonhoanmy": {
     "id": "banhtrungcuonhoanmy",
@@ -10951,7 +11093,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 88
+    "kibo_satiety": 88,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhtrungcuontranpham": {
     "id": "banhtrungcuontranpham",
@@ -11018,7 +11164,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoaitaynghienbosuaphothong": {
     "id": "khoaitaynghienbosuaphothong",
@@ -11078,7 +11228,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 92
+    "kibo_satiety": 92,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoaitaynghienbosuauutu": {
     "id": "khoaitaynghienbosuauutu",
@@ -11138,7 +11292,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoaitaynghienbosuatracviet": {
     "id": "khoaitaynghienbosuatracviet",
@@ -11198,7 +11356,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoaitaynghienbosuahoanmy": {
     "id": "khoaitaynghienbosuahoanmy",
@@ -11258,7 +11420,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoaitaynghienbosuatranpham": {
     "id": "khoaitaynghienbosuatranpham",
@@ -11318,7 +11484,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "nuocsotcachuadophothong": {
     "id": "nuocsotcachuadophothong",
@@ -11385,7 +11555,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "nuocsotcachuadouutu": {
     "id": "nuocsotcachuadouutu",
@@ -11452,7 +11626,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "nuocsotcachuadotracviet": {
     "id": "nuocsotcachuadotracviet",
@@ -11519,7 +11697,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "nuocsotcachuadohoanmy": {
     "id": "nuocsotcachuadohoanmy",
@@ -11586,7 +11768,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "nuocsotcachuadotranpham": {
     "id": "nuocsotcachuadotranpham",
@@ -11653,7 +11839,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "thitviensotcachuaphothong": {
     "id": "thitviensotcachuaphothong",
@@ -11729,7 +11919,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "thitviensotcachuauutu": {
     "id": "thitviensotcachuauutu",
@@ -11805,7 +11999,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "thitviensotcachuatracviet": {
     "id": "thitviensotcachuatracviet",
@@ -11881,7 +12079,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "thitviensotcachuahoanmy": {
     "id": "thitviensotcachuahoanmy",
@@ -11957,7 +12159,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "thitviensotcachuatranpham": {
     "id": "thitviensotcachuatranpham",
@@ -12033,7 +12239,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "monhamamapphothong": {
     "id": "monhamamapphothong",
@@ -12109,7 +12319,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 100
+    }
   },
   "monhamamapuutu": {
     "id": "monhamamapuutu",
@@ -12185,7 +12399,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 100
+    }
   },
   "monhamamaptracviet": {
     "id": "monhamamaptracviet",
@@ -12261,7 +12479,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 100
+    }
   },
   "monhamamaphoanmy": {
     "id": "monhamamaphoanmy",
@@ -12337,7 +12559,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 100
+    }
   },
   "monhamamaptranpham": {
     "id": "monhamamaptranpham",
@@ -12413,7 +12639,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 100
+    }
   },
   "suonhamsotdophothong": {
     "id": "suonhamsotdophothong",
@@ -12473,7 +12703,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 97
+    "kibo_satiety": 97,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "suonhamsotdouutu": {
     "id": "suonhamsotdouutu",
@@ -12533,7 +12767,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "suonhamsotdotracviet": {
     "id": "suonhamsotdotracviet",
@@ -12593,7 +12831,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "suonhamsotdohoanmy": {
     "id": "suonhamsotdohoanmy",
@@ -12653,7 +12895,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "suonhamsotdotranpham": {
     "id": "suonhamsotdotranpham",
@@ -12713,7 +12959,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "thithamtrangnonphothong": {
     "id": "thithamtrangnonphothong",
@@ -12773,7 +13023,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 97
+    "kibo_satiety": 97,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "thithamtrangnonuutu": {
     "id": "thithamtrangnonuutu",
@@ -12833,7 +13087,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "thithamtrangnontracviet": {
     "id": "thithamtrangnontracviet",
@@ -12893,7 +13151,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "thithamtrangnonhoanmy": {
     "id": "thithamtrangnonhoanmy",
@@ -12953,7 +13215,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "thithamtrangnontranpham": {
     "id": "thithamtrangnontranpham",
@@ -13013,7 +13279,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoailangrangsoiphothong": {
     "id": "khoailangrangsoiphothong",
@@ -13073,7 +13343,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 88
+    "kibo_satiety": 88,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoailangrangsoiuutu": {
     "id": "khoailangrangsoiuutu",
@@ -13133,7 +13407,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoailangrangsoitracviet": {
     "id": "khoailangrangsoitracviet",
@@ -13193,7 +13471,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoailangrangsoihoanmy": {
     "id": "khoailangrangsoihoanmy",
@@ -13253,7 +13535,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoailangrangsoitranpham": {
     "id": "khoailangrangsoitranpham",
@@ -13313,7 +13599,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "xiennuongvisharuruphothong": {
     "id": "xiennuongvisharuruphothong",
@@ -13382,7 +13672,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 75
+    "kibo_satiety": 75,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "xiennuongvisharuruuutu": {
     "id": "xiennuongvisharuruuutu",
@@ -13451,7 +13745,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 86
+    "kibo_satiety": 86,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "xiennuongvisharurutracviet": {
     "id": "xiennuongvisharurutracviet",
@@ -13520,7 +13818,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "xiennuongvisharuruhoanmy": {
     "id": "xiennuongvisharuruhoanmy",
@@ -13589,7 +13891,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "xiennuongvisharurutranpham": {
     "id": "xiennuongvisharurutranpham",
@@ -13658,7 +13964,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "duamuoivingotphothong": {
     "id": "duamuoivingotphothong",
@@ -13718,7 +14028,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 24
+    "kibo_satiety": 24,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "duamuoivingotuutu": {
     "id": "duamuoivingotuutu",
@@ -13778,7 +14092,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 27
+    "kibo_satiety": 27,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "duamuoivingottracviet": {
     "id": "duamuoivingottracviet",
@@ -13838,7 +14156,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 35
+    "kibo_satiety": 35,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "duamuoivingothoanmy": {
     "id": "duamuoivingothoanmy",
@@ -13898,7 +14220,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 46
+    "kibo_satiety": 46,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "duamuoivingottranpham": {
     "id": "duamuoivingottranpham",
@@ -13958,7 +14284,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 57
+    "kibo_satiety": 57,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "misotcachuadamdaphothong": {
     "id": "misotcachuadamdaphothong",
@@ -14031,7 +14361,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "misotcachuadamdauutu": {
     "id": "misotcachuadamdauutu",
@@ -14104,7 +14438,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "misotcachuadamdatracviet": {
     "id": "misotcachuadamdatracviet",
@@ -14177,7 +14515,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "misotcachuadamdahoanmy": {
     "id": "misotcachuadamdahoanmy",
@@ -14250,7 +14592,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "misotcachuadamdatranpham": {
     "id": "misotcachuadamdatranpham",
@@ -14323,7 +14669,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "supsuonhamcudenphothong": {
     "id": "supsuonhamcudenphothong",
@@ -14392,7 +14742,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 22
+    "kibo_satiety": 22,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "supsuonhamcudenuutu": {
     "id": "supsuonhamcudenuutu",
@@ -14461,7 +14815,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 25
+    "kibo_satiety": 25,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "supsuonhamcudentracviet": {
     "id": "supsuonhamcudentracviet",
@@ -14530,7 +14888,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 30
+    "kibo_satiety": 30,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "supsuonhamcudenhoanmy": {
     "id": "supsuonhamcudenhoanmy",
@@ -14599,7 +14961,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 37
+    "kibo_satiety": 37,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "supsuonhamcudentranpham": {
     "id": "supsuonhamcudentranpham",
@@ -14668,7 +15034,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 45
+    "kibo_satiety": 45,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhcrepeduigavangphothong": {
     "id": "banhcrepeduigavangphothong",
@@ -14744,7 +15114,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 100
+    }
   },
   "banhcrepeduigavanguutu": {
     "id": "banhcrepeduigavanguutu",
@@ -14820,7 +15194,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 100
+    }
   },
   "banhcrepeduigavangtracviet": {
     "id": "banhcrepeduigavangtracviet",
@@ -14896,7 +15274,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 100
+    }
   },
   "banhcrepeduigavanghoanmy": {
     "id": "banhcrepeduigavanghoanmy",
@@ -14972,7 +15354,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 100
+    }
   },
   "banhcrepeduigavangtranpham": {
     "id": "banhcrepeduigavangtranpham",
@@ -15048,7 +15434,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 100
+    }
   },
   "trungnuongdamviphothong": {
     "id": "trungnuongdamviphothong",
@@ -15123,7 +15513,11 @@
         "wiki_id": "314003"
       }
     ],
-    "kibo_satiety": 76
+    "kibo_satiety": 76,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "trungnuongdamviuutu": {
     "id": "trungnuongdamviuutu",
@@ -15198,7 +15592,11 @@
         "wiki_id": "314003"
       }
     ],
-    "kibo_satiety": 94
+    "kibo_satiety": 94,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "trungnuongdamvitracviet": {
     "id": "trungnuongdamvitracviet",
@@ -15273,7 +15671,11 @@
         "wiki_id": "314003"
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "trungnuongdamvihoanmy": {
     "id": "trungnuongdamvihoanmy",
@@ -15348,7 +15750,11 @@
         "wiki_id": "314003"
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "trungnuongdamvitranpham": {
     "id": "trungnuongdamvitranpham",
@@ -15423,7 +15829,11 @@
         "wiki_id": "314003"
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhbotlocnhanmanphannhophothong": {
     "id": "banhbotlocnhanmanphannhophothong",
@@ -15474,7 +15884,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 25
+    "kibo_satiety": 25,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhbotlocnhanmanphannhouutu": {
     "id": "banhbotlocnhanmanphannhouutu",
@@ -15525,7 +15939,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 38
+    "kibo_satiety": 38,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhbotlocnhanmanphannhotracviet": {
     "id": "banhbotlocnhanmanphannhotracviet",
@@ -15576,7 +15994,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 50
+    "kibo_satiety": 50,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhbotlocnhanmanphannhohoanmy": {
     "id": "banhbotlocnhanmanphannhohoanmy",
@@ -15627,7 +16049,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 63
+    "kibo_satiety": 63,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhbotlocnhanmanphannhotranpham": {
     "id": "banhbotlocnhanmanphannhotranpham",
@@ -15678,7 +16104,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 75
+    "kibo_satiety": 75,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "saladtuoimatphothong": {
     "id": "saladtuoimatphothong",
@@ -15738,7 +16168,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 31
+    "kibo_satiety": 31,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "saladtuoimatuutu": {
     "id": "saladtuoimatuutu",
@@ -15798,7 +16232,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 39
+    "kibo_satiety": 39,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "saladtuoimattracviet": {
     "id": "saladtuoimattracviet",
@@ -15858,7 +16296,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 46
+    "kibo_satiety": 46,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "saladtuoimathoanmy": {
     "id": "saladtuoimathoanmy",
@@ -15918,7 +16360,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 61
+    "kibo_satiety": 61,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "saladtuoimattranpham": {
     "id": "saladtuoimattranpham",
@@ -15978,7 +16424,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 76
+    "kibo_satiety": 76,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "giothoiquaruongluamiphothong": {
     "id": "giothoiquaruongluamiphothong",
@@ -16047,7 +16497,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 94
+    "kibo_satiety": 94,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "giothoiquaruongluamiuutu": {
     "id": "giothoiquaruongluamiuutu",
@@ -16116,7 +16570,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "giothoiquaruongluamitracviet": {
     "id": "giothoiquaruongluamitracviet",
@@ -16185,7 +16643,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "giothoiquaruongluamihoanmy": {
     "id": "giothoiquaruongluamihoanmy",
@@ -16254,7 +16716,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "giothoiquaruongluamitranpham": {
     "id": "giothoiquaruongluamitranpham",
@@ -16323,7 +16789,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "andiendoidaophothong": {
     "id": "andiendoidaophothong",
@@ -16399,7 +16869,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "andiendoidaouutu": {
     "id": "andiendoidaouutu",
@@ -16475,7 +16949,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "andiendoidaotracviet": {
     "id": "andiendoidaotracviet",
@@ -16551,7 +17029,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "andiendoidaohoanmy": {
     "id": "andiendoidaohoanmy",
@@ -16627,7 +17109,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "andiendoidaotranpham": {
     "id": "andiendoidaotranpham",
@@ -16703,7 +17189,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "banhjackbingophothong": {
     "id": "banhjackbingophothong",
@@ -16779,7 +17269,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 75
+    "kibo_satiety": 75,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "banhjackbingouutu": {
     "id": "banhjackbingouutu",
@@ -16855,7 +17349,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 95
+    "kibo_satiety": 95,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "banhjackbingotracviet": {
     "id": "banhjackbingotracviet",
@@ -16931,7 +17429,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "banhjackbingohoanmy": {
     "id": "banhjackbingohoanmy",
@@ -17007,7 +17509,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "banhjackbingotranpham": {
     "id": "banhjackbingotranpham",
@@ -17083,7 +17589,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "keodeomaybongbenhphothong": {
     "id": "keodeomaybongbenhphothong",
@@ -17143,7 +17653,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 41
+    "kibo_satiety": 41,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "keodeomaybongbenhuutu": {
     "id": "keodeomaybongbenhuutu",
@@ -17203,7 +17717,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 49
+    "kibo_satiety": 49,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "keodeomaybongbenhtracviet": {
     "id": "keodeomaybongbenhtracviet",
@@ -17263,7 +17781,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 61
+    "kibo_satiety": 61,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "keodeomaybongbenhhoanmy": {
     "id": "keodeomaybongbenhhoanmy",
@@ -17323,7 +17845,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 81
+    "kibo_satiety": 81,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "keodeomaybongbenhtranpham": {
     "id": "keodeomaybongbenhtranpham",
@@ -17383,7 +17909,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "phongcachdongquemuathuphothong": {
     "id": "phongcachdongquemuathuphothong",
@@ -17452,7 +17982,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 75
+    "kibo_satiety": 75,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "phongcachdongquemuathuuutu": {
     "id": "phongcachdongquemuathuuutu",
@@ -17521,7 +18055,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "phongcachdongquemuathutracviet": {
     "id": "phongcachdongquemuathutracviet",
@@ -17590,7 +18128,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "phongcachdongquemuathuhoanmy": {
     "id": "phongcachdongquemuathuhoanmy",
@@ -17659,7 +18201,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "phongcachdongquemuathutranpham": {
     "id": "phongcachdongquemuathutranpham",
@@ -17728,7 +18274,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhbaobingotronvophothong": {
     "id": "banhbaobingotronvophothong",
@@ -17806,7 +18356,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 92
+    "kibo_satiety": 92,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhbaobingotronvouutu": {
     "id": "banhbaobingotronvouutu",
@@ -17884,7 +18438,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhbaobingotronvotracviet": {
     "id": "banhbaobingotronvotracviet",
@@ -17962,7 +18520,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhbaobingotronvohoanmy": {
     "id": "banhbaobingotronvohoanmy",
@@ -18040,7 +18602,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhbaobingotronvotranpham": {
     "id": "banhbaobingotronvotranpham",
@@ -18118,7 +18684,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "keopapibicolorphothong": {
     "id": "keopapibicolorphothong",
@@ -18196,7 +18766,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 96
+    "kibo_satiety": 96,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "keopapibicoloruutu": {
     "id": "keopapibicoloruutu",
@@ -18274,7 +18848,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "keopapibicolortracviet": {
     "id": "keopapibicolortracviet",
@@ -18352,7 +18930,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "keopapibicolorhoanmy": {
     "id": "keopapibicolorhoanmy",
@@ -18430,7 +19012,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "keopapibicolortranpham": {
     "id": "keopapibicolortranpham",
@@ -18508,7 +19094,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "monanboduonglulukkasuadoi": {
     "id": "monanboduonglulukkasuadoi",
@@ -18560,7 +19150,11 @@
         "quantity": 3
       }
     ],
-    "kibo_satiety": 4
+    "kibo_satiety": 4,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "buaandinhduonglulukkaphothong": {
     "id": "buaandinhduonglulukkaphothong",
@@ -18625,7 +19219,11 @@
         "quantity": 3
       }
     ],
-    "kibo_satiety": 13
+    "kibo_satiety": 13,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "buaandinhduonglulukkauutu": {
     "id": "buaandinhduonglulukkauutu",
@@ -18690,7 +19288,11 @@
         "quantity": 3
       }
     ],
-    "kibo_satiety": 14
+    "kibo_satiety": 14,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "buaandinhduonglulukkatracviet": {
     "id": "buaandinhduonglulukkatracviet",
@@ -18755,7 +19357,11 @@
         "quantity": 3
       }
     ],
-    "kibo_satiety": 17
+    "kibo_satiety": 17,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "buaandinhduonglulukkahoanmy": {
     "id": "buaandinhduonglulukkahoanmy",
@@ -18820,7 +19426,11 @@
         "quantity": 3
       }
     ],
-    "kibo_satiety": 20
+    "kibo_satiety": 20,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "buaandinhduonglulukkatranpham": {
     "id": "buaandinhduonglulukkatranpham",
@@ -18885,7 +19495,11 @@
         "quantity": 3
       }
     ],
-    "kibo_satiety": 24
+    "kibo_satiety": 24,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "chathittrangcuanguoigianglamphothong": {
     "id": "chathittrangcuanguoigianglamphothong",
@@ -18954,7 +19568,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 23
+    "kibo_satiety": 23,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "chathittrangcuanguoigianglamuutu": {
     "id": "chathittrangcuanguoigianglamuutu",
@@ -19023,7 +19641,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 27
+    "kibo_satiety": 27,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "chathittrangcuanguoigianglamtracviet": {
     "id": "chathittrangcuanguoigianglamtracviet",
@@ -19092,7 +19714,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 34
+    "kibo_satiety": 34,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "chathittrangcuanguoigianglamhoanmy": {
     "id": "chathittrangcuanguoigianglamhoanmy",
@@ -19161,7 +19787,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 45
+    "kibo_satiety": 45,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "chathittrangcuanguoigianglamtranpham": {
     "id": "chathittrangcuanguoigianglamtranpham",
@@ -19230,7 +19860,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 57
+    "kibo_satiety": 57,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "matcachuabidophothong": {
     "id": "matcachuabidophothong",
@@ -19290,7 +19924,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 21
+    "kibo_satiety": 21,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "matcachuabidouutu": {
     "id": "matcachuabidouutu",
@@ -19350,7 +19988,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 25
+    "kibo_satiety": 25,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "matcachuabidotracviet": {
     "id": "matcachuabidotracviet",
@@ -19410,7 +20052,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 31
+    "kibo_satiety": 31,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "matcachuabidohoanmy": {
     "id": "matcachuabidohoanmy",
@@ -19470,7 +20116,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 41
+    "kibo_satiety": 41,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "matcachuabidotranpham": {
     "id": "matcachuabidotranpham",
@@ -19530,7 +20180,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 51
+    "kibo_satiety": 51,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "loithithamvangdo": {
     "id": "loithithamvangdo",
@@ -19592,7 +20246,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 10
+    "kibo_satiety": 10,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "thithamnuocsotphothong": {
     "id": "thithamnuocsotphothong",
@@ -19658,7 +20316,11 @@
         "wiki_id": "314003"
       }
     ],
-    "kibo_satiety": 77
+    "kibo_satiety": 77,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "thithamnuocsotuutu": {
     "id": "thithamnuocsotuutu",
@@ -19724,7 +20386,11 @@
         "wiki_id": "314003"
       }
     ],
-    "kibo_satiety": 89
+    "kibo_satiety": 89,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "thithamnuocsottracviet": {
     "id": "thithamnuocsottracviet",
@@ -19790,7 +20456,11 @@
         "wiki_id": "314003"
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "thithamnuocsothoanmy": {
     "id": "thithamnuocsothoanmy",
@@ -19856,7 +20526,11 @@
         "wiki_id": "314003"
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "thithamnuocsottranpham": {
     "id": "thithamnuocsottranpham",
@@ -19922,7 +20596,11 @@
         "wiki_id": "314003"
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhsoufflechimen": {
     "id": "banhsoufflechimen",
@@ -19988,7 +20666,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 9
+    "kibo_satiety": 9,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhquybophothong": {
     "id": "banhquybophothong",
@@ -20057,7 +20739,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 80
+    "kibo_satiety": 80,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhquybouutu": {
     "id": "banhquybouutu",
@@ -20126,7 +20812,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhquybotracviet": {
     "id": "banhquybotracviet",
@@ -20195,7 +20885,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhquybohoanmy": {
     "id": "banhquybohoanmy",
@@ -20264,7 +20958,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhquybotranpham": {
     "id": "banhquybotranpham",
@@ -20333,7 +21031,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoailangtimnghienphothong": {
     "id": "khoailangtimnghienphothong",
@@ -20400,7 +21102,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "khoailangtimnghienuutu": {
     "id": "khoailangtimnghienuutu",
@@ -20467,7 +21173,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "khoailangtimnghientracviet": {
     "id": "khoailangtimnghientracviet",
@@ -20534,7 +21244,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "khoailangtimnghienhoanmy": {
     "id": "khoailangtimnghienhoanmy",
@@ -20601,7 +21315,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "khoailangtimnghientranpham": {
     "id": "khoailangtimnghientranpham",
@@ -20668,7 +21386,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 40
+    }
   },
   "chaynhanhphothong": {
     "id": "chaynhanhphothong",
@@ -20737,7 +21459,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 75
+    "kibo_satiety": 75,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "chaynhanhuutu": {
     "id": "chaynhanhuutu",
@@ -20806,7 +21532,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 86
+    "kibo_satiety": 86,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "chaynhanhtracviet": {
     "id": "chaynhanhtracviet",
@@ -20875,7 +21605,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "chaynhanhhoanmy": {
     "id": "chaynhanhhoanmy",
@@ -20944,7 +21678,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "chaynhanhtranpham": {
     "id": "chaynhanhtranpham",
@@ -21013,7 +21751,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khoaitayhinhtrangluoiliemsotmatongphothong": {
     "id": "khoaitayhinhtrangluoiliemsotmatongphothong",
@@ -21073,7 +21815,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 21
+    "kibo_satiety": 21,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "khoaitayhinhtrangluoiliemsotmatonguutu": {
     "id": "khoaitayhinhtrangluoiliemsotmatonguutu",
@@ -21133,7 +21879,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 26
+    "kibo_satiety": 26,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "khoaitayhinhtrangluoiliemsotmatongtracviet": {
     "id": "khoaitayhinhtrangluoiliemsotmatongtracviet",
@@ -21193,7 +21943,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 31
+    "kibo_satiety": 31,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "khoaitayhinhtrangluoiliemsotmatonghoanmy": {
     "id": "khoaitayhinhtrangluoiliemsotmatonghoanmy",
@@ -21253,7 +22007,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 41
+    "kibo_satiety": 41,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "khoaitayhinhtrangluoiliemsotmatongtranpham": {
     "id": "khoaitayhinhtrangluoiliemsotmatongtranpham",
@@ -21313,7 +22071,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 51
+    "kibo_satiety": 51,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "nuochoabahoa": {
     "id": "nuochoabahoa",
@@ -21382,7 +22144,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 30
+    "kibo_satiety": 30,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "luamiquademphothong": {
     "id": "luamiquademphothong",
@@ -21451,7 +22217,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 40
+    "kibo_satiety": 40,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "luamiquademuutu": {
     "id": "luamiquademuutu",
@@ -21520,7 +22290,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 49
+    "kibo_satiety": 49,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "luamiquademtracviet": {
     "id": "luamiquademtracviet",
@@ -21589,7 +22363,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 62
+    "kibo_satiety": 62,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "luamiquademhoanmy": {
     "id": "luamiquademhoanmy",
@@ -21658,7 +22436,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 82
+    "kibo_satiety": 82,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "luamiquademtranpham": {
     "id": "luamiquademtranpham",
@@ -21727,7 +22509,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "traidocayxephothong": {
     "id": "traidocayxephothong",
@@ -21801,7 +22587,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 85
+    "kibo_satiety": 85,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "traidocayxeuutu": {
     "id": "traidocayxeuutu",
@@ -21875,7 +22665,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 99
+    "kibo_satiety": 99,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "traidocayxetracviet": {
     "id": "traidocayxetracviet",
@@ -21949,7 +22743,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "traidocayxehoanmy": {
     "id": "traidocayxehoanmy",
@@ -22023,7 +22821,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "traidocayxetranpham": {
     "id": "traidocayxetranpham",
@@ -22097,7 +22899,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khodayapphothong": {
     "id": "khodayapphothong",
@@ -22175,7 +22981,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 75
+    "kibo_satiety": 75,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khodayapuutu": {
     "id": "khodayapuutu",
@@ -22253,7 +23063,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 93
+    "kibo_satiety": 93,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khodayaptracviet": {
     "id": "khodayaptracviet",
@@ -22331,7 +23145,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khodayaphoanmy": {
     "id": "khodayaphoanmy",
@@ -22409,7 +23227,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "khodayaptranpham": {
     "id": "khodayaptranpham",
@@ -22487,7 +23309,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "thitnuongmuoi": {
     "id": "thitnuongmuoi",
@@ -22547,7 +23373,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 32
+    "kibo_satiety": 32,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhtroitinhbanphothong": {
     "id": "banhtroitinhbanphothong",
@@ -22607,7 +23437,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 6
+    "kibo_satiety": 6,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhtroitinhbanuutu": {
     "id": "banhtroitinhbanuutu",
@@ -22667,7 +23501,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 9
+    "kibo_satiety": 9,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhtroitinhbantracviet": {
     "id": "banhtroitinhbantracviet",
@@ -22727,7 +23565,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 11
+    "kibo_satiety": 11,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhtroitinhbanhoanmy": {
     "id": "banhtroitinhbanhoanmy",
@@ -22787,7 +23629,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 14
+    "kibo_satiety": 14,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhtroitinhbantranpham": {
     "id": "banhtroitinhbantranpham",
@@ -22847,7 +23693,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 16
+    "kibo_satiety": 16,
+    "production_time": {
+      "min": 1,
+      "max": 10
+    }
   },
   "banhngotmaymanphothong": {
     "id": "banhngotmaymanphothong",
@@ -22916,7 +23766,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 79
+    "kibo_satiety": 79,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhngotmaymanuutu": {
     "id": "banhngotmaymanuutu",
@@ -22985,7 +23839,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhngotmaymantracviet": {
     "id": "banhngotmaymantracviet",
@@ -23054,7 +23912,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhngotmaymanhoanmy": {
     "id": "banhngotmaymanhoanmy",
@@ -23123,7 +23985,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "banhngotmaymantranpham": {
     "id": "banhngotmaymantranpham",
@@ -23192,7 +24058,11 @@
         "rarity": 1
       }
     ],
-    "kibo_satiety": 100
+    "kibo_satiety": 100,
+    "production_time": {
+      "min": 1,
+      "max": 20
+    }
   },
   "trungchiencachuaphothong": {
     "id": "trungchiencachuaphothong",
