@@ -17,13 +17,16 @@
     <main class="container calc-main">
       <div class="calc-header">
         <h1>Tính Toán Tiêu Thụ</h1>
+        <button type="button" id="calc-settings-btn" class="calc-settings-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+          <span>Cài đặt thời gian</span>
+        </button>
       </div>
 
       <section class="calc-controls">
-        <div class="calc-field">
-          <label for="calc-wheat">Số lượng Lúa Mì Vàng</label>
-          <input type="number" id="calc-wheat" min="0" step="1" value="1000" />
-        </div>
         <div class="calc-field">
           <label for="calc-quality">Phẩm chất món ăn</label>
           <select id="calc-quality">
@@ -35,11 +38,49 @@
           </select>
         </div>
         <div class="calc-field">
-          <label for="calc-craft-target">Sản phẩm Thủ Công (Phương án B)</label>
+          <label for="calc-craft-target">Sản phẩm Thủ Công</label>
           <select id="calc-craft-target">
             <option value="hopnhacnguaquay">Hộp Nhạc Ngựa Quay</option>
             <option value="trangtricuasokinhmau">Trang Trí Cửa Sổ Kính Màu</option>
           </select>
+        </div>
+      </section>
+
+      <section class="calc-materials-section">
+        <h2>Nguyên liệu thô hiện có</h2>
+        <div class="calc-materials-grid">
+          <div class="calc-field">
+            <label for="calc-wheat">Lúa Mì Vàng</label>
+            <input type="number" id="calc-wheat" min="0" step="1" value="1000" />
+          </div>
+          <div class="calc-field">
+            <label for="calc-pipa">Quả Pipa</label>
+            <input type="number" id="calc-pipa" min="0" step="1" value="1000" />
+          </div>
+          <div class="calc-field">
+            <label for="calc-potato">Khoai Trăng Non</label>
+            <input type="number" id="calc-potato" min="0" step="1" value="1000" />
+          </div>
+          <div class="calc-field">
+            <label for="calc-meat">Thịt Thú Tươi</label>
+            <input type="number" id="calc-meat" min="0" step="1" value="1000" />
+          </div>
+          <div class="calc-field">
+            <label for="calc-ore">Quặng Không Thiết</label>
+            <input type="number" id="calc-ore" min="0" step="1" value="1000" />
+          </div>
+          <div class="calc-field">
+            <label for="calc-charcoal">Than Gỗ</label>
+            <input type="number" id="calc-charcoal" min="0" step="1" value="1000" />
+          </div>
+          <div class="calc-field">
+            <label for="calc-wood">Gỗ Cứng</label>
+            <input type="number" id="calc-wood" min="0" step="1" value="1000" />
+          </div>
+          <div class="calc-field">
+            <label for="calc-rock">Kiên Nham</label>
+            <input type="number" id="calc-rock" min="0" step="1" value="1000" />
+          </div>
         </div>
       </section>
 
@@ -67,6 +108,96 @@
         </div>
       </section>
     </main>
+
+    <div id="calc-settings-modal" class="calc-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="calc-settings-title">
+      <div class="calc-modal">
+        <div class="calc-modal-header">
+          <h2 id="calc-settings-title">Cài đặt thời gian sản xuất (giây)</h2>
+          <button type="button" id="calc-settings-close" class="calc-close-btn" aria-label="Đóng">×</button>
+        </div>
+        <div class="calc-modal-body">
+          <div class="calc-settings-group">
+            <h3>Món ăn</h3>
+            <div class="calc-settings-grid">
+              <div class="calc-field">
+                <label for="time-food">Bánh Bột Lọc Nhân Mặn</label>
+                <input type="number" id="time-food" min="0.1" step="0.1" value="1" />
+              </div>
+              <div class="calc-field">
+                <label for="time-crepe">Bánh Crepe Đùi Gà Vàng</label>
+                <input type="number" id="time-crepe" min="0.1" step="0.1" value="11" />
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-settings-group">
+            <h3>Thành phần món ăn (Xay bột)</h3>
+            <div class="calc-settings-grid">
+              <div class="calc-field">
+                <label for="time-flour-pipa">Bột Quả Pipa</label>
+                <input type="number" id="time-flour-pipa" min="0" step="0.1" value="1" />
+              </div>
+              <div class="calc-field">
+                <label for="time-flour-wheat">Bột Lúa Mì Vàng</label>
+                <input type="number" id="time-flour-wheat" min="0" step="0.1" value="1" />
+              </div>
+              <div class="calc-field">
+                <label for="time-flour-potato">Khoai Trăng Non Nghiền</label>
+                <input type="number" id="time-flour-potato" min="0" step="0.1" value="1" />
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-settings-group">
+            <h3>Đồ thủ công</h3>
+            <div class="calc-settings-grid">
+              <div class="calc-field">
+                <label for="time-craft-musicbox">Hộp Nhạc Ngựa Quay</label>
+                <input type="number" id="time-craft-musicbox" min="0.1" step="0.1" value="12" />
+              </div>
+              <div class="calc-field">
+                <label for="time-craft-window">Trang Trí Cửa Sổ Kính Màu</label>
+                <input type="number" id="time-craft-window" min="0.1" step="0.1" value="12" />
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-settings-group">
+            <h3>Thành phần đồ thủ công</h3>
+            <div class="calc-settings-grid">
+              <div class="calc-field">
+                <label for="time-comp-plank">Ván Gỗ Cứng</label>
+                <input type="number" id="time-comp-plank" min="0" step="0.1" value="1" />
+              </div>
+              <div class="calc-field">
+                <label for="time-comp-charcoal">Than Gỗ</label>
+                <input type="number" id="time-comp-charcoal" min="0" step="0.1" value="1" />
+              </div>
+              <div class="calc-field">
+                <label for="time-comp-ingot-b">Thỏi Không Thiết (Phương án B)</label>
+                <input type="number" id="time-comp-ingot-b" min="0" step="0.1" value="3" />
+              </div>
+              <div class="calc-field">
+                <label for="time-comp-ingot-c">Thỏi Không Thiết (Phương án C)</label>
+                <input type="number" id="time-comp-ingot-c" min="0" step="0.1" value="6" />
+              </div>
+              <div class="calc-field">
+                <label for="time-comp-brick-b">Gạch Kiên Nham (Phương án B)</label>
+                <input type="number" id="time-comp-brick-b" min="0" step="0.1" value="1" />
+              </div>
+              <div class="calc-field">
+                <label for="time-comp-brick-c">Gạch Kiên Nham (Phương án C)</label>
+                <input type="number" id="time-comp-brick-c" min="0" step="0.1" value="2" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="calc-modal-footer">
+          <button type="button" id="calc-settings-reset" class="calc-btn-secondary">Khôi phục mặc định</button>
+          <button type="button" id="calc-settings-done" class="calc-btn-primary">Áp dụng</button>
+        </div>
+      </div>
+    </div>
 
     <footer id="site-footer" class="footer"></footer>
   </body>

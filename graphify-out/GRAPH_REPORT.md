@@ -1,22 +1,22 @@
-# Graph Report - azur promilia wikipage  (2026-12-16)
+# Graph Report - azur promilia wikipage  (2026-12-18)
 
 ## Corpus Check
-- 866 files · ~4,743,297 words
+- 867 files · ~4,758,085 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 284 file(s) not represented in the graph (top: .css 171, .csv 107, (none) 3)
+- Unclassified: 285 file(s) not represented in the graph (top: .css 172, .csv 107, (none) 3)
 
 ## Summary
-- 7871 nodes · 16704 edges · 415 communities (256 shown, 159 thin omitted)
-- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 767 edges (avg confidence: 0.85)
+- 7893 nodes · 16751 edges · 433 communities (270 shown, 163 thin omitted)
+- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 770 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `17faed9c`
+- Built from commit: `917b85ff`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- .agent/skills/taste-skill/assets/objects/_scenes/lint-glsl.mjs
+- Diagram
 - live-browser.js
 - lib
 - lib
@@ -156,7 +156,7 @@
 - gray
 - primitive
 - color
-- .agent/skills/ui-ux-pro-max/scripts/tests/test_core.py
+- TestBm25CoreBehavior
 - gray
 - .agent/skills/design-system/scripts/slide_search_core.py
 - color
@@ -178,7 +178,7 @@
 - templates/layout.js
 - .agent/skills/brand/scripts/extract-colors.cjs
 - .agent/skills/brand/scripts/validate-asset.cjs
-- bakeDraw
+- consumption-calc.js
 - block
 - TestWebStackFreshness
 - .agents/skills/brand/scripts/validate-asset.cjs
@@ -212,7 +212,7 @@
 - .agent/skills/taste-skill/assets/effects/halftone-screen/effect.js
 - .agent/skills/taste-skill/assets/effects/orb-sphere/effect.js
 - .agent/skills/taste-skill/assets/effects/ruled-grounds/effect.js
-- init
+- .render
 - .agents/skills/brand/scripts/inject-brand-context.cjs
 - .agents/skills/design-system/scripts/embed-tokens.cjs
 - .agents/skills/taste-skill/assets/effects/halftone-screen/effect.js
@@ -231,7 +231,7 @@
 - .agents/skills/design-system/scripts/generate-tokens.cjs
 - button
 - duration
-- .agents/skills/taste-skill/assets/effects/gradient-mesh/effect.js
+- color
 - kibo-guide.js
 - s
 - TestShadcnInstaller
@@ -247,7 +247,7 @@
 - BM25
 - BM25
 - BM25
-- .agents/skills/taste-skill/assets/effects/painterly-landscape/effect.js
+- grainCSS
 - TestTailwindConfigGenerator
 - input
 - .agent/skills/taste-skill/assets/effects/film-light-leak/effect.js
@@ -261,7 +261,7 @@
 - .agents/skills/taste-skill/assets/effects/god-rays/effect.js
 - .agents/skills/taste-skill/assets/effects/prism-dispersion/effect.js
 - .agents/skills/taste-skill/assets/objects/_scenes/auto.js
-- .agents/skills/design/scripts/cip/search.py
+- .agent/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py
 - lingzi-template.js
 - TestGeneratedConfigIsValidJs
 - live-browser-ignores.js
@@ -269,7 +269,7 @@
 - .agent/skills/taste-skill/assets/objects/print-globe/object.js
 - BM25
 - .agents/skills/design-system/scripts/search-slides.py
-- .agents/skills/taste-skill/assets/effects/silk-folds/effect.js
+- .agents/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py
 - .agents/skills/taste-skill/assets/objects/print-globe/object.js
 - .agent/skills/taste-skill/assets/objects/_print-core/auto.js
 - dotOf
@@ -308,17 +308,35 @@
 - white
 - .agent/skills/taste-skill/assets/moments/photo-chapters/moment.js
 - .agent/skills/taste-skill/assets/ui/chat/fragment.js
-- .agent/skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py
-- TestBm25CoreBehavior
-- TestFixtureValidation
+- .agent/skills/taste-skill/assets/backgrounds/pick.mjs
+- .agents/skills/taste-skill/assets/backgrounds/pick.mjs
+- .build
 - xl
 - TestFixtureValidation
+- ne
+- qt
 - .agents/skills/taste-skill/assets/moments/photo-chapters/moment.js
 - .agents/skills/taste-skill/assets/ui/chat/fragment.js
 - .agent/skills/taste-skill/assets/moments/word-highlight/moment.js
 - .agents/skills/taste-skill/assets/moments/word-highlight/moment.js
 - { color, normalizePalette, readPalette, GLSL_LIB }
 - { color, normalizePalette, readPalette, GLSL_LIB }
+- load
+- refsOf
+- Ce
+- k
+- pElbow
+- TestThresholdGate
+- L
+- .agents/skills/taste-skill/assets/effects/contour-lines/effect.js
+- dotOf
+- applyFlags
+- browserChecks
+- staticChecks
+- opt
+- runSweep
+- shaderLint
+- .agent/skills/taste-skill/assets/ui/pipeline-board/fragment.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `lib()` - 148 edges
@@ -347,11 +365,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (415 total, 159 thin omitted)
-
-### Community 0 - ".agent/skills/taste-skill/assets/objects/_scenes/lint-glsl.mjs"
-Cohesion: 0.20
-Nodes (6): GLSL_PRINT, files, here, MUST_CATCH, MUST_PASS, OBJECTS
+## Communities (433 total, 163 thin omitted)
 
 ### Community 1 - "live-browser.js"
 Cohesion: 0.03
@@ -375,7 +389,7 @@ Nodes (92): init(), PARAMS, init(), PARAMS, DATA, FULL, init(), MONTHS (+84 more
 
 ### Community 6 - "re"
 Cohesion: 0.04
-Nodes (35): generate_html(), get_deliverable_info(), get_image_base64(), main(), apply_color(), apply_viewbox_size(), extract_svgs(), generate_batch() (+27 more)
+Nodes (38): generate_html(), get_deliverable_info(), get_image_base64(), main(), apply_color(), apply_viewbox_size(), extract_svgs(), generate_batch() (+30 more)
 
 ### Community 7 - "json"
 Cohesion: 0.04
@@ -390,16 +404,16 @@ Cohesion: 0.05
 Nodes (46): api, auto(), axesOf(), CAPS, clamp(), cleanName(), Diagram, ease() (+38 more)
 
 ### Community 10 - ".agent/skills/taste-skill/assets/diagrams/diagram.js"
-Cohesion: 0.05
-Nodes (47): api, auto(), axesOf(), CAPS, clamp(), cleanName(), Diagram, ease() (+39 more)
+Cohesion: 0.09
+Nodes (27): api, auto(), CAPS, cleanName(), fallbackList(), h(), iconCache, iconMeta (+19 more)
 
 ### Community 11 - ".agents/skills/taste-skill/scripts/gate.mjs"
-Cohesion: 0.04
-Nodes (70): applyFlags(), args, attrs(), base, browserChecks(), children, codeOnly(), copyChecks() (+62 more)
+Cohesion: 0.05
+Nodes (37): args, base, children, dot, FAMILY, files, fp, gateDir (+29 more)
 
 ### Community 12 - "modern-screenshot.umd.js"
-Cohesion: 0.06
-Nodes (64): ae(), be(), bt(), Ce(), Ct(), de(), dt(), _e() (+56 more)
+Cohesion: 0.20
+Nodes (17): ae(), be(), bt(), dt(), _e(), ft(), Gt(), ht() (+9 more)
 
 ### Community 13 - ".agent/skills/taste-skill/assets/scenes/lib.js"
 Cohesion: 0.08
@@ -415,7 +429,7 @@ Nodes (50): destroy(), cloudCanvas(), mount(), mount(), mount(), mount(), mount(
 
 ### Community 16 - ".agents/skills/taste-skill/scripts/consistency.mjs"
 Cohesion: 0.03
-Nodes (62): argv, asJson, AUDIENCE, BANNED, BUSY_EDGE, BUSY_RNG, CATEGORY, CHECKS (+54 more)
+Nodes (56): argv, asJson, AUDIENCE, BANNED, BUSY_EDGE, BUSY_RNG, CATEGORY, CHECKS (+48 more)
 
 ### Community 17 - ".agents/skills/taste-skill/scripts/photos.mjs"
 Cohesion: 0.06
@@ -423,7 +437,7 @@ Nodes (69): ALIAS, argv, byId, cmdPath(), craftFits(), craftOf(), CRAFTS, credit
 
 ### Community 18 - "unittest"
 Cohesion: 0.04
-Nodes (7): _rows(), TestNativeDesktopStackFreshness, TestMetricMath, _rows(), TestNativeDesktopStackFreshness, TestMetricMath, TestThresholdGate
+Nodes (7): _rows(), TestNativeDesktopStackFreshness, TestFixtureValidation, TestMetricMath, _rows(), TestNativeDesktopStackFreshness, TestMetricMath
 
 ### Community 19 - ".agent/skills/ui-ux-pro-max/scripts/core.py"
 Cohesion: 0.06
@@ -442,8 +456,8 @@ Cohesion: 0.07
 Nodes (61): at(), L(), mount(), params, tones(), uniforms(), CITIES, earthSampler() (+53 more)
 
 ### Community 23 - ".agents/skills/taste-skill/assets/effects/dotted-globe/effect.js"
-Cohesion: 0.07
-Nodes (61): at(), L(), mount(), params, tones(), uniforms(), CITIES, earthSampler() (+53 more)
+Cohesion: 0.08
+Nodes (54): CITIES, earthSampler(), easeInOut(), easeOut(), fib(), hueIn(), LAKES, LAND (+46 more)
 
 ### Community 24 - "setLiveState"
 Cohesion: 0.09
@@ -454,8 +468,8 @@ Cohesion: 0.07
 Nodes (51): mount(), params, tones(), uniforms(), mount(), params, tones(), uniforms() (+43 more)
 
 ### Community 26 - "shader"
-Cohesion: 0.07
-Nodes (51): mount(), params, tones(), uniforms(), mount(), params, tones(), uniforms() (+43 more)
+Cohesion: 0.13
+Nodes (27): lit(), mount(), params, tones(), uniforms(), compile(), fallbackCSS(), HAS_WEBGL() (+19 more)
 
 ### Community 27 - ".agents/skills/taste-skill/scripts/icons.mjs"
 Cohesion: 0.08
@@ -470,8 +484,8 @@ Cohesion: 0.07
 Nodes (56): agentHasWorkInFlight(), armPageChatForTyping(), attachSteerFocusDebug(), attachSteerFocusGuard(), buildSteerProcessingDots(), buildSteerQueueHint(), clearSteerAwaitTimer(), clearSteerFocusRecoverTimer() (+48 more)
 
 ### Community 30 - ".agent/skills/taste-skill/assets/objects/product-render/build.js"
-Cohesion: 0.07
-Nodes (53): glslProblems(), add(), AXES, axisAngle(), axisOf(), build(), BUILTIN, checkSpec() (+45 more)
+Cohesion: 0.08
+Nodes (51): glslProblems(), add(), AXES, axisAngle(), axisOf(), build(), BUILTIN, checkSpec() (+43 more)
 
 ### Community 31 - ".agent/skills/taste-skill/scripts/icons.mjs"
 Cohesion: 0.08
@@ -479,7 +493,7 @@ Nodes (54): ALIAS, argv, CACHE, checkCmd(), clean(), colours(), contentBox(), fe
 
 ### Community 32 - ".agents/skills/taste-skill/assets/objects/product-render/build.js"
 Cohesion: 0.07
-Nodes (52): glslProblems(), add(), AXES, axisAngle(), axisOf(), build(), BUILTIN, checkSpec() (+44 more)
+Nodes (52): add(), AXES, axisAngle(), axisOf(), build(), BUILTIN, checkSpec(), colorOf() (+44 more)
 
 ### Community 33 - ".agent/skills/taste-skill/scripts/start.mjs"
 Cohesion: 0.05
@@ -522,12 +536,12 @@ Cohesion: 0.07
 Nodes (16): ansi_ljust(), _detect_page_type(), format_ascii_box(), format_markdown(), format_master_md(), format_page_override_md(), generate_design_system(), _generate_intelligent_overrides() (+8 more)
 
 ### Community 44 - ".agents/skills/ui-ux-pro-max/scripts/design_system.py"
-Cohesion: 0.06
-Nodes (21): ansi_ljust(), _contrast_ratio(), _derive_dark_palette(), _detect_page_type(), format_ascii_box(), format_markdown(), format_master_md(), format_page_override_md() (+13 more)
+Cohesion: 0.08
+Nodes (15): ansi_ljust(), _detect_page_type(), format_ascii_box(), format_markdown(), format_master_md(), format_page_override_md(), generate_design_system(), _generate_intelligent_overrides() (+7 more)
 
 ### Community 45 - ".agents/skills/ui-ux-pro-max/scripts/validate_data.py"
-Cohesion: 0.07
-Nodes (44): detect_domain(), get_cip_brief(), _load_csv(), search(), search_all(), _search_csv(), _catalog_date(), _check_app_interface_contract() (+36 more)
+Cohesion: 0.09
+Nodes (38): _catalog_date(), _check_app_interface_contract(), _check_catalog_contract(), _check_catalog_summary(), _check_chart_contract(), _check_color_contract(), _check_core_data_contract(), _check_file() (+30 more)
 
 ### Community 46 - ".agent/skills/taste-skill/assets/objects/photo-kit/photo.js"
 Cohesion: 0.06
@@ -547,7 +561,7 @@ Nodes (38): addRing(), area(), args, bb, BOX, chains(), clipLine(), clipRing() (
 
 ### Community 50 - "ref_node_fs"
 Cohesion: 0.05
-Nodes (34): files, here, fragments, index, LAST, names, ORDER, prev (+26 more)
+Nodes (29): files, here, files, here, MUST_CATCH, MUST_PASS, OBJECTS, fragments (+21 more)
 
 ### Community 51 - ".agents/skills/taste-skill/assets/components/fx-map/bake.mjs"
 Cohesion: 0.07
@@ -590,16 +604,16 @@ Cohesion: 0.08
 Nodes (31): analyse(), args, B, child, count(), cpuSnap(), die(), exited (+23 more)
 
 ### Community 63 - "DesignSystemGenerator"
-Cohesion: 0.12
-Nodes (3): DesignSystemGenerator, _filter_anti_patterns_for_mode(), _resolve_dial()
+Cohesion: 0.08
+Nodes (8): _contrast_ratio(), _derive_dark_palette(), DesignSystemGenerator, _filter_anti_patterns_for_mode(), _palette_is_dark(), _relative_luminance(), _resolve_dial(), _select_palette_for_mode()
 
 ### Community 64 - "spacing"
 Cohesion: 0.06
 Nodes (34): $type, $value, $type, $value, $type, $value, $type, $value (+26 more)
 
 ### Community 65 - "read_rows"
-Cohesion: 0.10
-Nodes (4): read_rows(), TestGeneratedCatalogContract, TestLandingAndStackContract, TestReasoningContract
+Cohesion: 0.09
+Nodes (7): read_rows(), split_values(), style_identities(), TestGeneratedCatalogContract, TestLandingAndStackContract, TestReasoningContract, TestStyleIdentityContract
 
 ### Community 66 - "spacing"
 Cohesion: 0.06
@@ -610,12 +624,12 @@ Cohesion: 0.09
 Nodes (7): read_rows(), split_values(), style_identities(), TestGeneratedCatalogContract, TestLandingAndStackContract, TestReasoningContract, TestStyleIdentityContract
 
 ### Community 68 - ".agent/skills/taste-skill/assets/objects/split-reveal/object.js"
-Cohesion: 0.19
-Nodes (28): DEFAULT_SEQUENCE, mount(), cutOut(), DEFAULT_PHOTO, lin(), LUT, mount(), build() (+20 more)
+Cohesion: 0.18
+Nodes (29): DEFAULT_SEQUENCE, mount(), cutOut(), DEFAULT_PHOTO, lin(), LUT, mount(), build() (+21 more)
 
 ### Community 69 - ".agent/skills/taste-skill/assets/objects/_scenes/kit.js"
 Cohesion: 0.08
-Nodes (27): demo(), esc(), q, creditsLine(), photoCredit(), demo(), esc(), PALETTES (+19 more)
+Nodes (28): demo(), esc(), q, creditsLine(), photoCredit(), demo(), esc(), PALETTES (+20 more)
 
 ### Community 70 - ".agent/skills/taste-skill/assets/scenes/_demo/shoot.mjs"
 Cohesion: 0.12
@@ -623,15 +637,15 @@ Nodes (31): argv, buildIndex(), chrome(), cmdMake(), cmdProbe(), cmdShoot(), COS
 
 ### Community 71 - ".agent/skills/taste-skill/assets/ui/ui.js"
 Cohesion: 0.09
-Nodes (30): addPause(), AGAIN, bakeQueue, BASE, boxes, boxOf(), cache, css (+22 more)
+Nodes (35): addPause(), AGAIN, bakeDpr(), bakeDraw(), bakeOne(), bakeQueue, BASE, boxes (+27 more)
 
 ### Community 72 - ".agents/skills/taste-skill/assets/objects/split-reveal/object.js"
-Cohesion: 0.18
-Nodes (29): DEFAULT_SEQUENCE, mount(), cutOut(), DEFAULT_PHOTO, lin(), LUT, mount(), build() (+21 more)
+Cohesion: 0.17
+Nodes (30): DEFAULT_SEQUENCE, mount(), cutOut(), DEFAULT_PHOTO, lin(), LUT, mount(), build() (+22 more)
 
 ### Community 73 - ".agents/skills/taste-skill/assets/objects/_scenes/kit.js"
 Cohesion: 0.08
-Nodes (28): demo(), esc(), q, creditsLine(), photoCredit(), demo(), esc(), PALETTES (+20 more)
+Nodes (26): demo(), esc(), q, creditsLine(), photoCredit(), demo(), esc(), PALETTES (+18 more)
 
 ### Community 74 - ".agents/skills/taste-skill/assets/scenes/_demo/shoot.mjs"
 Cohesion: 0.12
@@ -654,8 +668,8 @@ Cohesion: 0.12
 Nodes (12): get_context(), is_allowed_exception(), is_allowed_rgba(), is_inside_block(), load_css_variables(), main(), print_result(), print_summary() (+4 more)
 
 ### Community 79 - "loop"
-Cohesion: 0.10
-Nodes (17): init(), init(), init(), init(), init(), init(), secs(), init() (+9 more)
+Cohesion: 0.08
+Nodes (18): init(), init(), init(), init(), init(), init(), init(), init() (+10 more)
 
 ### Community 80 - ".agent/skills/taste-skill/scripts/shoot.mjs"
 Cohesion: 0.09
@@ -718,8 +732,8 @@ Cohesion: 0.14
 Nodes (26): actionbar(), DAY_NAMES, DAYS, daySet(), faq(), forms(), glowOnHover(), GROUNDS (+18 more)
 
 ### Community 95 - ".agents/skills/ui-ux-pro-max/scripts/tests/test_core.py"
-Cohesion: 0.10
-Nodes (4): TestDiagnosticsContracts, TestPersistence, TestReasoningMatch, TestTokenizer
+Cohesion: 0.08
+Nodes (5): TestBm25CoreBehavior, TestDiagnosticsContracts, TestPersistence, TestReasoningMatch, TestTokenizer
 
 ### Community 96 - "rng"
 Cohesion: 0.16
@@ -771,7 +785,7 @@ Nodes (19): args, child, chrome, defaultProfile(), guard, here, { heroes }, kill
 
 ### Community 108 - "runWidth"
 Cohesion: 0.12
-Nodes (23): auditFindings(), bySev(), clean(), clusterLooks(), extrasFindings(), groupLike(), groupSame(), invertedLook() (+15 more)
+Nodes (21): auditFindings(), clusterLooks(), extrasFindings(), groupLike(), groupSame(), invertedLook(), isLocal(), lookName() (+13 more)
 
 ### Community 109 - ".agent/skills/taste-skill/assets/motion/motion.js"
 Cohesion: 0.19
@@ -858,8 +872,8 @@ Cohesion: 0.24
 Nodes (19): alpha(), banned(), blendsClean(), companion(), darkLight(), fallback(), guard(), hueGap() (+11 more)
 
 ### Community 130 - "photoGL"
-Cohesion: 0.20
-Nodes (18): mount(), params, makeTexture(), photoGL(), adapt(), bindTextures(), draw(), finish() (+10 more)
+Cohesion: 0.17
+Nodes (20): mount(), params, mount(), params, makeTexture(), photoGL(), adapt(), bindTextures() (+12 more)
 
 ### Community 131 - "clamp"
 Cohesion: 0.19
@@ -870,8 +884,8 @@ Cohesion: 0.22
 Nodes (14): cropTo(), deadIoPass(), glFallbackPass(), hiddenNow(), hiddenWalk(), lose(), narrowPass(), reducedPass() (+6 more)
 
 ### Community 133 - "block"
-Cohesion: 0.15
-Nodes (20): activeIn(), allow(), applyWaivers(), below(), block(), dotOf(), errorReason(), findProject() (+12 more)
+Cohesion: 0.21
+Nodes (14): allow(), applyWaivers(), block(), errorReason(), guard, killTree(), readJson(), readLedger() (+6 more)
 
 ### Community 134 - ".agents/skills/ui-ux-pro-max/scripts/tests/test_core_data_quality.py"
 Cohesion: 0.15
@@ -883,7 +897,7 @@ Nodes (13): fs, generateEquipmentsCatalog(), generateMaterialsCatalog(), getClea
 
 ### Community 136 - "csv"
 Cohesion: 0.03
-Nodes (29): detect_domain(), _load_csv(), search(), search_all(), _search_csv(), generate_css_for_background(), get_background_image(), get_curated_images() (+21 more)
+Nodes (31): detect_domain(), _load_csv(), search(), search_all(), _search_csv(), generate_css_for_background(), get_background_image(), get_curated_images() (+23 more)
 
 ### Community 137 - "gray"
 Cohesion: 0.11
@@ -896,10 +910,6 @@ Nodes (19): $type, $value, $type, $value, 500, 600, blue, green (+11 more)
 ### Community 139 - "color"
 Cohesion: 0.11
 Nodes (19): $type, $value, background, foreground, muted-foreground, primary, primary-hover, secondary (+11 more)
-
-### Community 140 - ".agent/skills/ui-ux-pro-max/scripts/tests/test_core.py"
-Cohesion: 0.10
-Nodes (4): TestBm25CoreBehavior, TestDiagnosticsContracts, TestPersistence, TestReasoningMatch
 
 ### Community 141 - "gray"
 Cohesion: 0.05
@@ -926,20 +936,20 @@ Cohesion: 0.33
 Nodes (15): el(), mountProduct(), clearInner(), done(), layout(), measureStill(), mountLive(), palette() (+7 more)
 
 ### Community 148 - "mountProduct"
-Cohesion: 0.30
-Nodes (16): el(), mountProduct(), clearInner(), done(), layout(), measureStill(), mountLive(), palette() (+8 more)
+Cohesion: 0.33
+Nodes (15): el(), mountProduct(), clearInner(), done(), layout(), measureStill(), mountLive(), palette() (+7 more)
 
 ### Community 149 - "kibo-template.js"
 Cohesion: 0.22
 Nodes (14): bindInteractions(), formatNumber(), getPagesRel(), getRelPrefix(), initGaugeScroll(), initKiboDetail(), renderElementChips(), renderEvolutionSection() (+6 more)
 
 ### Community 150 - "stage"
-Cohesion: 0.30
-Nodes (14): renderScale(), hasWebGL(), injectStyles(), reducedMotion(), stage(), draw(), fallBack(), fit() (+6 more)
+Cohesion: 0.33
+Nodes (13): renderScale(), hasWebGL(), reducedMotion(), stage(), draw(), fallBack(), fit(), flatFrame() (+5 more)
 
 ### Community 151 - ".agent/skills/taste-skill/assets/objects/product-render/auto.js"
-Cohesion: 0.21
-Nodes (14): apply(), ATTRS, cache, claimed, json(), mountAll(), optsOf(), placeOf() (+6 more)
+Cohesion: 0.19
+Nodes (15): apply(), ATTRS, cache, claimed, json(), mountAll(), optsOf(), placeOf() (+7 more)
 
 ### Community 152 - "withLoop"
 Cohesion: 0.20
@@ -950,8 +960,8 @@ Cohesion: 0.20
 Nodes (11): calculateCompliance(), colorDistance(), displayPalette(), extractHexColors(), findNearestBrandColor(), fs, generateImageMagickCommand(), hexToRgb() (+3 more)
 
 ### Community 155 - "stage"
-Cohesion: 0.33
-Nodes (13): renderScale(), hasWebGL(), reducedMotion(), stage(), draw(), fallBack(), fit(), flatFrame() (+5 more)
+Cohesion: 0.30
+Nodes (14): renderScale(), hasWebGL(), injectStyles(), reducedMotion(), stage(), draw(), fallBack(), fit() (+6 more)
 
 ### Community 156 - ".agents/skills/taste-skill/assets/objects/product-render/auto.js"
 Cohesion: 0.21
@@ -973,9 +983,9 @@ Nodes (11): calculateCompliance(), colorDistance(), displayPalette(), extractHex
 Cohesion: 0.25
 Nodes (13): checkManifest(), formatBytes(), formatOutput(), fs, main(), parseFilename(), path, RULES (+5 more)
 
-### Community 162 - "bakeDraw"
-Cohesion: 0.22
-Nodes (14): bakeDpr(), bakeDraw(), bakeOne(), grounds(), groundSpec(), liveOn(), mountAt(), nextBake() (+6 more)
+### Community 162 - "consumption-calc.js"
+Cohesion: 0.19
+Nodes (21): applyTimesToInputs(), bindSettingsEvents(), calculateAndRender(), calculateCraftPlan(), classifyCrepeIngredient(), closeSettingsModal(), collectIngredientCost(), formatNum() (+13 more)
 
 ### Community 163 - "block"
 Cohesion: 0.21
@@ -1085,9 +1095,9 @@ Nodes (10): clamp(), fallback(), lc(), lin(), mount(), noLavender(), params, pla
 Cohesion: 0.38
 Nodes (10): clean(), fallback(), geometry(), inBand(), lightAt(), mount(), params, step() (+2 more)
 
-### Community 197 - "init"
-Cohesion: 0.18
-Nodes (5): init(), init(), done(), init(), POINTER_SVG
+### Community 197 - ".render"
+Cohesion: 0.21
+Nodes (8): clamp(), ease(), spread(), unease(), advance(), init(), done(), reset()
 
 ### Community 198 - ".agents/skills/brand/scripts/inject-brand-context.cjs"
 Cohesion: 0.31
@@ -1157,9 +1167,9 @@ Nodes (19): $type, $value, bg, fg, font-size, hover-bg, padding-x, bg (+11 more)
 Cohesion: 0.18
 Nodes (11): fast, normal, slow, $type, $value, $type, $value, primitive (+3 more)
 
-### Community 216 - ".agents/skills/taste-skill/assets/effects/gradient-mesh/effect.js"
-Cohesion: 0.33
-Nodes (9): ADD, at(), DEAL, L(), mount(), params, sat(), tones() (+1 more)
+### Community 216 - "color"
+Cohesion: 0.11
+Nodes (28): mount(), params, tones(), uniforms(), violet(), clearOfViolet(), crossesViolet(), mount() (+20 more)
 
 ### Community 217 - "kibo-guide.js"
 Cohesion: 0.22
@@ -1174,8 +1184,8 @@ Cohesion: 0.33
 Nodes (9): bindInteractions(), getPagesRel(), getRelPrefix(), initCharacterDetail(), renderCharacterDetail(), renderElementChips(), renderSkillsSection(), renderStarBlessingsSection() (+1 more)
 
 ### Community 222 - "pytest"
-Cohesion: 0.05
-Nodes (13): test_sync_parses_bundled_starter_template(), main(), _run(), test_flags_hardcoded_hex_sharing_line_with_token(), test_token_only_line_reports_no_violation(), main(), ShadcnInstaller, main() (+5 more)
+Cohesion: 0.03
+Nodes (17): test_sync_parses_bundled_starter_template(), main(), _run(), test_flags_hardcoded_hex_sharing_line_with_token(), test_token_only_line_reports_no_violation(), main(), ShadcnInstaller, main() (+9 more)
 
 ### Community 223 - "bakeDraw"
 Cohesion: 0.22
@@ -1189,9 +1199,9 @@ Nodes (8): at(), grainLayer(), L(), mount(), params, sat(), tones(), uniforms()
 Cohesion: 0.22
 Nodes (9): attrs(), cssRefs(), jsRefs(), kindOf(), local(), metas(), refsOf(), stripRef() (+1 more)
 
-### Community 232 - ".agents/skills/taste-skill/assets/effects/painterly-landscape/effect.js"
-Cohesion: 0.42
-Nodes (8): at(), grainLayer(), L(), mount(), params, sat(), tones(), uniforms()
+### Community 232 - "grainCSS"
+Cohesion: 0.17
+Nodes (19): at(), L(), mount(), params, tones(), uniforms(), mount(), params (+11 more)
 
 ### Community 237 - "input"
 Cohesion: 0.29
@@ -1241,10 +1251,6 @@ Nodes (7): hd(), layout(), mount(), params, spectrumCentre(), tones(), uniforms(
 Cohesion: 0.36
 Nodes (7): claimed, IDS, json(), LOOPING, mountAll(), scenes, srcOf()
 
-### Community 249 - ".agents/skills/design/scripts/cip/search.py"
-Cohesion: 0.32
-Nodes (3): format_brief(), format_results(), main()
-
 ### Community 250 - "lingzi-template.js"
 Cohesion: 0.43
 Nodes (6): getLingziRarityInfo(), getPagesRel(), getRelPrefix(), initGaugeScroll(), initLingziDetail(), renderLingziDetail()
@@ -1260,10 +1266,6 @@ Nodes (6): cool(), mount(), params, sheenTurn(), tones(), uniforms()
 ### Community 256 - ".agents/skills/design-system/scripts/search-slides.py"
 Cohesion: 0.32
 Nodes (3): format_context(), format_result(), main()
-
-### Community 257 - ".agents/skills/taste-skill/assets/effects/silk-folds/effect.js"
-Cohesion: 0.52
-Nodes (6): cool(), mount(), params, sheenTurn(), tones(), uniforms()
 
 ### Community 259 - ".agent/skills/taste-skill/assets/objects/_print-core/auto.js"
 Cohesion: 0.47
@@ -1365,18 +1367,90 @@ Nodes (3): secondary-foreground, $type, $value
 Cohesion: 0.67
 Nodes (3): white, $type, $value
 
-### Community 299 - ".agent/skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py"
-Cohesion: 0.11
-Nodes (3): split_values(), style_identities(), TestStyleIdentityContract
+### Community 299 - ".agent/skills/taste-skill/assets/backgrounds/pick.mjs"
+Cohesion: 0.19
+Nodes (11): DARK, deal(), FLAT_TYPES, HERE, OWN_LOUD, random(), roleOf(), strHash() (+3 more)
+
+### Community 300 - ".agents/skills/taste-skill/assets/backgrounds/pick.mjs"
+Cohesion: 0.19
+Nodes (11): DARK, deal(), FLAT_TYPES, HERE, OWN_LOUD, random(), roleOf(), strHash() (+3 more)
+
+### Community 301 - ".build"
+Cohesion: 0.17
+Nodes (6): axesOf(), geo(), kindOf(), kindOther(), Program(), s()
 
 ### Community 302 - "xl"
 Cohesion: 0.67
 Nodes (4): xl, xl, $type, $value
 
+### Community 304 - "ne"
+Cohesion: 0.28
+Nodes (9): Ct(), Et(), It(), ne(), Se(), St(), Tt(), Ve() (+1 more)
+
+### Community 305 - "qt"
+Cohesion: 0.31
+Nodes (9): de(), Ie(), Lt(), Mt(), oe(), Ot(), qt(), Re() (+1 more)
+
+### Community 416 - "load"
+Cohesion: 0.28
+Nodes (9): fetchText(), link(), load(), loadAll(), plan(), script(), start(), startAll() (+1 more)
+
+### Community 417 - "refsOf"
+Cohesion: 0.22
+Nodes (9): attrs(), cssRefs(), jsRefs(), kindOf(), local(), metas(), refsOf(), stripRef() (+1 more)
+
+### Community 418 - "Ce"
+Cohesion: 0.33
+Nodes (6): Ce(), Ee(), pt(), u(), Rt(), vt()
+
+### Community 419 - "k"
+Cohesion: 0.48
+Nodes (7): er(), fe(), k(), Kt(), tr(), x(), Zt()
+
+### Community 421 - "pElbow"
+Cohesion: 0.62
+Nodes (7): joint(), outline(), P(), pCurve(), pElbow(), pLine(), r1()
+
+### Community 423 - "L"
+Cohesion: 0.33
+Nodes (5): J(), L(), me(), _t(), ue()
+
+### Community 424 - ".agents/skills/taste-skill/assets/effects/contour-lines/effect.js"
+Cohesion: 0.60
+Nodes (5): fallback(), mount(), params, tones(), uniforms()
+
+### Community 425 - "dotOf"
+Cohesion: 0.47
+Nodes (6): activeIn(), below(), dotOf(), findProject(), lastTouch(), unarmedPage()
+
+### Community 426 - "applyFlags"
+Cohesion: 0.40
+Nodes (6): applyFlags(), fileAt(), findPage(), isUrl(), kindArg(), slash()
+
+### Community 427 - "browserChecks"
+Cohesion: 0.40
+Nodes (6): browserChecks(), copyChecks(), errLine(), left(), parseJson(), rmProfile()
+
+### Community 428 - "staticChecks"
+Cohesion: 0.40
+Nodes (6): codeOnly(), hashOf(), kitIndex(), kitTwin(), norm(), staticChecks()
+
+### Community 429 - "opt"
+Cohesion: 0.33
+Nodes (6): freshProfile(), inProject(), opt(), profileBase(), roundsArg(), str()
+
+### Community 430 - "runSweep"
+Cohesion: 0.67
+Nodes (4): bySev(), clean(), lostFindings(), runSweep()
+
+### Community 431 - "shaderLint"
+Cohesion: 0.50
+Nodes (4): glslIn(), isGLSL(), lintGLSL(), shaderLint()
+
 ## Knowledge Gaps
 - **2 isolated node(s):** `{ color, normalizePalette, readPalette, GLSL_LIB }`, `{ color, normalizePalette, readPalette, GLSL_LIB }`
   These have ≤1 connection - possible missing edges. (Counts symbols only; 2577 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **159 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **163 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -1389,8 +1463,8 @@ _Questions this graph is uniquely positioned to answer:_
   _2 weakly-connected nodes found - possible missing edges._
 - **Should `live-browser.js` be split into smaller, more focused modules?**
   _Cohesion score 0.02856883729366951 - nodes in this community are weakly interconnected._
-- **Why does `lib()` connect `lib` to `.agent/skills/taste-skill/scripts/consistency.mjs`?**
-  _High betweenness centrality (0.025) - this node is a cross-community bridge._
+- **Why does `color` connect `shader` to `rng`, `.agent/skills/taste-skill/assets/effects/painterly-landscape/effect.js`, `.agent/skills/taste-skill/assets/effects/halftone-screen/effect.js`, `.agent/skills/taste-skill/assets/effects/fx.js`, `.agent/skills/taste-skill/assets/effects/orb-sphere/effect.js`, `.agent/skills/taste-skill/assets/effects/ruled-grounds/effect.js`, `mount`, `mount`, `.agent/skills/taste-skill/assets/effects/soft-light-bars/effect.js`, `.agent/skills/taste-skill/assets/effects/line-engraving/effect.js`, `.agent/skills/taste-skill/scripts/start.mjs`, `.agent/skills/taste-skill/assets/effects/film-light-leak/effect.js`, `.agent/skills/taste-skill/assets/effects/god-rays/effect.js`, `.agent/skills/taste-skill/assets/effects/prism-dispersion/effect.js`, `.agent/skills/taste-skill/assets/effects/gradient-mesh/effect.js`, `.agent/skills/taste-skill/assets/effects/dotted-globe/effect.js`, `.agent/skills/taste-skill/assets/effects/duotone-grade/effect.js`, `.agent/skills/taste-skill/assets/effects/silk-folds/effect.js`?**
+  _High betweenness centrality (0.018) - this node is a cross-community bridge._
 - **Are the 51 inferred relationships involving `lib()` (e.g. with `arrive()` and `audit()`) actually correct?**
   _`lib()` has 51 INFERRED edges - model-reasoned connections that need verification._
 - **Should `lib` be split into smaller, more focused modules?**
