@@ -5943,7 +5943,18 @@
     "url": "https://promilia.wiki/items/350006",
     "purchase_price": 1,
     "sell_price": 1,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "recipe": [
+      {
+        "name": "Gỗ Mềm",
+        "name_zh": "软木",
+        "quantity": 1,
+        "wiki_id": "300000",
+        "id": "nhuyenmoc",
+        "image": "../../assets/materials/nhuyenmoc.png",
+        "rarity": 1
+      }
+    ]
   },
   "gachdabui": {
     "id": "gachdabui",

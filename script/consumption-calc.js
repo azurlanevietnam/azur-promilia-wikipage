@@ -21,20 +21,12 @@
     compPlank: 1,
     compCharcoal: 1,
     compIngotB: 3,
-    compIngotC: 6,
     compBrickB: 1,
-    compBrickC: 2,
   };
 
   const CRAFT_REFUND_B = {
     thoisatrong: SMELTING_REFUND_RATE,
     gachdacung: SMELTING_REFUND_RATE,
-    gothan: 0.02,
-  };
-
-  const CRAFT_REFUND_C = {
-    thoisatrong: 0.02,
-    gachdacung: 0.02,
     gothan: 0.02,
   };
 
@@ -44,14 +36,14 @@
     potato: 'Khoai Trăng Non',
     meat: 'Thịt Thú Tươi',
     ore: 'Quặng Không Thiết',
-    charcoal: 'Than Gỗ',
+    softwood: 'Gỗ Mềm',
     wood: 'Gỗ Cứng',
     rock: 'Kiên Nham',
   };
 
   const CRAFT_RAW_KEY_BY_ID = {
     quangsatrong: 'ore',
-    gothan: 'charcoal',
+    nhuyenmoc: 'softwood',
     gochac: 'wood',
     kiennham: 'rock',
   };
@@ -68,7 +60,7 @@
       potato: document.getElementById('calc-potato'),
       meat: document.getElementById('calc-meat'),
       ore: document.getElementById('calc-ore'),
-      charcoal: document.getElementById('calc-charcoal'),
+      softwood: document.getElementById('calc-softwood'),
       wood: document.getElementById('calc-wood'),
       rock: document.getElementById('calc-rock'),
     },
@@ -88,9 +80,7 @@
       compPlank: document.getElementById('time-comp-plank'),
       compCharcoal: document.getElementById('time-comp-charcoal'),
       compIngotB: document.getElementById('time-comp-ingot-b'),
-      compIngotC: document.getElementById('time-comp-ingot-c'),
       compBrickB: document.getElementById('time-comp-brick-b'),
-      compBrickC: document.getElementById('time-comp-brick-c'),
     },
   };
 
@@ -265,7 +255,7 @@
 
     let subTimePerCraft = 0;
     for (const sub of subRecipe) {
-      const subQty = (Number(sub.quantity) || 0) * refundFactor;
+      const subQty = (Number(sub.quantity) || 0) * (quantity / yieldFactor) * refundFactor;
       subTimePerCraft += collectIngredientCost(
         sub.id,
         subQty,
@@ -285,6 +275,11 @@
     if (itemId === 'gachdacung') {
       rawNeeds.rock = (rawNeeds.rock || 0) + quantity * 3 * refundFactor;
       return quantity * unitTime;
+    }
+
+    if (itemId === 'gothan') {
+      rawNeeds.softwood = (rawNeeds.softwood || 0) + quantity * refundFactor;
+      return (quantity / yieldFactor) * unitTime;
     }
 
     return (quantity / yieldFactor) * (unitTime + subTimePerCraft);
@@ -416,12 +411,6 @@
       gachdacung: times.compBrickB,
       vangocung: times.compPlank,
     };
-    const unitTimeC = {
-      thoisatrong: times.compIngotC,
-      gothan: times.compCharcoal,
-      gachdacung: times.compBrickC,
-      vangocung: times.compPlank,
-    };
 
     const craftProfileB = getCraftCostProfile(
       craftId,
@@ -429,13 +418,6 @@
       craftBaseTime,
       unitTimeB,
       CRAFT_REFUND_B
-    );
-    const craftProfileC = getCraftCostProfile(
-      craftId,
-      craftItem,
-      craftBaseTime,
-      unitTimeC,
-      CRAFT_REFUND_C
     );
 
     const crepePrice = Number(crepeItem.purchase_price ?? 0);
@@ -483,12 +465,9 @@
     };
     const revenueA = bestCrepeCount * crepePrice;
 
-    // Phương án B & C
+    // Phương án B
     const planB = calculateCraftPlan(stock, netSatietyPerFoodCraft, craftProfileB);
     const revenueB = planB.craftCount * craftPrice;
-
-    const planC = calculateCraftPlan(stock, netSatietyPerFoodCraft, craftProfileC);
-    const revenueC = planC.craftCount * craftPrice;
 
     const plans = [
       { key: 'A', label: 'Phương án A (Bánh Crepe Đùi Gà Vàng)', revenue: revenueA },
@@ -497,13 +476,8 @@
         label: `Phương án B (${craftItem.name || 'Thủ Công Mỹ Nghệ'})`,
         revenue: revenueB,
       },
-      {
-        key: 'C',
-        label: `Phương án C (${craftItem.name || 'Thủ Công Mỹ Nghệ'})`,
-        revenue: revenueC,
-      },
     ];
-    const maxRevenue = Math.max(revenueA, revenueB, revenueC);
+    const maxRevenue = Math.max(revenueA, revenueB);
     const winners = plans.filter((p) => p.revenue === maxRevenue);
     const winner = winners.length === 1 ? winners[0].key : 'tie';
 
@@ -579,34 +553,6 @@
             </div>
           </div>
         </section>
-
-        <section class="calc-plan ${winner === 'C' ? 'is-winner' : ''}">
-          <h2>Phương án C: ${craftItem.name || 'Thủ Công Mỹ Nghệ'}</h2>
-          <div class="calc-stats">
-            <div class="calc-stat-row">
-              <span class="calc-stat-label">Số lượng Bánh Bột Lọc sản xuất</span>
-              <span class="calc-stat-value">${formatNum(planC.foodCount, 1)}</span>
-            </div>
-            <div class="calc-stat-row">
-              <span class="calc-stat-label">Tổng độ no ròng cung cấp</span>
-              <span class="calc-stat-value">${formatNum(planC.totalNetSatiety, 1)}</span>
-            </div>
-            <div class="calc-stat-row">
-              <span class="calc-stat-label">Số lượng thành phẩm thủ công</span>
-              <span class="calc-stat-value">${formatNum(planC.craftCount, 1)}</span>
-            </div>
-            <div class="calc-stat-section-title">Tiêu hao nguyên liệu thô</div>
-            ${renderMaterialRows(planC.usedMaterials, stock)}
-            <div class="calc-stat-row">
-              <span class="calc-stat-label">Đơn giá bán</span>
-              <span class="calc-stat-value">${craftPriceDisplay}</span>
-            </div>
-            <div class="calc-stat-row">
-              <span class="calc-stat-label">Tổng doanh thu</span>
-              <span class="calc-stat-value calc-revenue">${formatNum(revenueC)}</span>
-            </div>
-          </div>
-        </section>
       </div>
     `;
   }
@@ -677,7 +623,7 @@
   async function loadMaterialsMap() {
     if (window.location.protocol !== 'file:') {
       try {
-        const res = await fetch('../data/materials/materials.json');
+        const res = await fetch('../data/materials/materials.json', { cache: 'no-store' });
         if (res.ok) return await res.json();
       } catch (err) {
         console.warn('Fetch materials.json failed, falling back:', err);
