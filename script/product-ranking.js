@@ -68,11 +68,16 @@
     const nextVisited = new Set(visited);
     nextVisited.add(item.id);
 
-    if (!Array.isArray(item.recipe) || item.recipe.length === 0) {
-      const unitPrice =
-        item.sell_price !== undefined && item.sell_price !== null
-          ? item.sell_price
-          : item.purchase_price;
+    const unitPrice =
+      item.sell_price !== undefined && item.sell_price !== null
+        ? item.sell_price
+        : item.purchase_price;
+
+    if (
+      (item.is_base_material && unitPrice !== undefined && unitPrice !== null) ||
+      !Array.isArray(item.recipe) ||
+      item.recipe.length === 0
+    ) {
       if (unitPrice === undefined || unitPrice === null) return null;
       const existing = breakdown.get(item.id) || {
         id: item.id,

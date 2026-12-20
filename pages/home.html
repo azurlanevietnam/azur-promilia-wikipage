@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gia Viên - Azur Promilia Wiki</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../style/home-wiki.css" />
+    <script src="../templates/layout.js" defer></script>
+    <script src="../script/home-wiki.js" defer></script>
+  </head>
+  <body data-active-tab="home-wiki" data-depth="1">
+    <div class="cosmic-stars"></div>
+
+    <header id="site-navbar" class="navbar"></header>
+
+    <main class="container home-wiki-main">
+      <div class="home-wiki-header">
+        <h1>Gia Viên</h1>
+      </div>
+
+      <div class="home-wiki-controls">
+        <div class="home-wiki-top-row">
+          <div class="home-wiki-filters" id="home-wiki-cat-filters"></div>
+
+          <div class="home-wiki-search-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input type="text" id="home-wiki-search" aria-label="Tìm kiếm dữ liệu gia viên" />
+          </div>
+        </div>
+      </div>
+
+      <section class="home-wiki-grid" id="home-wiki-grid" aria-live="polite"></section>
+      <div class="home-wiki-pagination" id="home-wiki-pagination"></div>
+    </main>
+
+    <footer id="site-footer" class="footer"></footer>
+  </body>
+</html>

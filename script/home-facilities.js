@@ -20,7 +20,21 @@
     '奇波展示台': 'Bệ Trưng Bày Kibo'
   };
 
-  const MAIN_TYPES = new Set(['加工', '装饰', '图腾柱', '家园采集', '装备']);
+  const MAIN_TYPES = new Set([
+    '加工', 'Gia Công',
+    '装饰', 'Trang Trí',
+    '图腾柱', 'Cột Tổ Tiên',
+    '家园采集', 'Thu Thập Gia Viên',
+    '装备', 'Trang Bị'
+  ]);
+
+  const TYPE_ALIASES = {
+    '加工': ['加工', 'Gia Công'],
+    '装饰': ['装饰', 'Trang Trí'],
+    '图腾柱': ['图腾柱', 'Cột Tổ Tiên'],
+    '家园采集': ['家园采集', 'Thu Thập Gia Viên'],
+    '装备': ['装备', 'Trang Bị']
+  };
 
   let state = {
     type: 'all',
@@ -36,14 +50,43 @@
       .replace(/"/g, '&quot;');
   }
 
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const s = document.createElement('script');
+      s.src = src;
+      s.onload = resolve;
+      s.onerror = reject;
+      document.head.appendChild(s);
+    });
+  }
+
   async function loadFacilities() {
+    if (window.location.protocol !== 'file:') {
+      try {
+        const res = await fetch('../data/home/home.json');
+        if (res.ok) {
+          const data = await res.json();
+          return Object.values(data).filter(
+            item => item && (item.category === 'Công Trình Gia Viên' || item.category === '家园设施' || item.category_zh === '家园设施')
+          );
+        }
+      } catch (err) {
+        console.warn('Failed to load home.json, falling back:', err);
+      }
+    }
+    if (window.AZUR_HOME_DATA) {
+      return Object.values(window.AZUR_HOME_DATA).filter(
+        item => item && (item.category === 'Công Trình Gia Viên' || item.category === '家园设施' || item.category_zh === '家园设施')
+      );
+    }
     try {
-      const res = await fetch('../data/home/home.json');
-      if (!res.ok) return [];
-      const data = await res.json();
-      return Object.values(data).filter(item => item && item.category === '家园设施');
+      await loadScript('../data/home/home-bundle.js');
+      const data = window.AZUR_HOME_DATA || {};
+      return Object.values(data).filter(
+        item => item && (item.category === 'Công Trình Gia Viên' || item.category === '家园设施' || item.category_zh === '家园设施')
+      );
     } catch (err) {
-      console.warn('Failed to load home.json:', err);
+      console.warn('Failed to load home-bundle.js fallback:', err);
       return [];
     }
   }
@@ -57,8 +100,9 @@
       const rawType = (item.facility && item.facility.typeName) || item.subtitle || '';
       if (state.type === 'other') {
         if (MAIN_TYPES.has(rawType)) return false;
-      } else if (state.type !== 'all' && rawType !== state.type) {
-        return false;
+      } else if (state.type !== 'all') {
+        const aliases = TYPE_ALIASES[state.type] || [state.type];
+        if (!aliases.includes(rawType)) return false;
       }
       if (q) {
         const title = (item.title || '').toLowerCase();
@@ -78,17 +122,17 @@
       .map(item => {
         const rawType = (item.facility && item.facility.typeName) || item.subtitle || 'Khác';
         const typeVi = TYPE_VI[rawType] || rawType;
-        const img = item.image_url || '';
+        const img = item.image_url || (item.image && item.image.url) || '';
         const desc = item.summary || item.body || '';
         return `
-          <article class="home-fac-card">
+          <a href="home-detail.html?id=${encodeURIComponent(item.id)}" class="home-fac-card" style="text-decoration:none;color:inherit;">
             <img src="${escapeHtml(img)}" class="home-fac-img" alt="${escapeHtml(item.title)}" loading="lazy" />
             <div class="home-fac-info">
               <h2 class="home-fac-title">${escapeHtml(item.title)}</h2>
               <div class="home-fac-type">${escapeHtml(typeVi)}</div>
               <p class="home-fac-desc">${escapeHtml(desc)}</p>
             </div>
-          </article>
+          </a>
         `;
       })
       .join('');

@@ -273,7 +273,8 @@
     "ranch_category": "Nguyên Liệu Thường",
     "sell_price": 3,
     "purchase_price": 3,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "is_base_material": true
   },
   "mangmonglanquang": {
     "id": "mangmonglanquang",
@@ -405,7 +406,32 @@
       "主线委托3-7",
       "主线委托4-10"
     ],
-    "image": "../../assets/materials/vihatnguyentoquang.png"
+    "image": "../../assets/materials/vihatnguyentoquang.png",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố Quang/Ám (hoặc 10x Vi Hạt Nguyên Tố khác)",
+        "name_zh": "光/暗元素微粒（或10x其他元素微粒）",
+        "quantity": 3,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      }
+    ],
+    "recipe_alternatives": [
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố Quang hoặc Ám",
+          "quantity": 3
+        }
+      ],
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố khác",
+          "quantity": 10
+        }
+      ]
+    ]
   },
   "uni": {
     "id": "uni",
@@ -502,7 +528,32 @@
       "主线委托4-2",
       "主线委托4-4"
     ],
-    "image": "../../assets/materials/vihatnguyentoam.png"
+    "image": "../../assets/materials/vihatnguyentoam.png",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố Quang/Ám (hoặc 10x Vi Hạt Nguyên Tố khác)",
+        "name_zh": "光/暗元素微粒（或10x其他元素微粒）",
+        "quantity": 3,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      }
+    ],
+    "recipe_alternatives": [
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố Quang hoặc Ám",
+          "quantity": 3
+        }
+      ],
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố khác",
+          "quantity": 10
+        }
+      ]
+    ]
   },
   "linhkienhaomon": {
     "id": "linhkienhaomon",
@@ -753,7 +804,32 @@
       "主线委托4-5",
       "主线委托4-8"
     ],
-    "image": "../../assets/materials/vihatnguyenthoa.png"
+    "image": "../../assets/materials/vihatnguyenthoa.png",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố Quang/Ám (hoặc 3x Vi Hạt Nguyên Tố khác)",
+        "name_zh": "光/暗元素微粒（或3x其他元素微粒）",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      }
+    ],
+    "recipe_alternatives": [
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố Quang hoặc Ám",
+          "quantity": 1
+        }
+      ],
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố khác",
+          "quantity": 3
+        }
+      ]
+    ]
   },
   "thotrenhoidat": {
     "id": "thotrenhoidat",
@@ -967,7 +1043,32 @@
       "主线委托4-9",
       "主线委托4-10"
     ],
-    "image": "../../assets/materials/vihatnguyentodia.png"
+    "image": "../../assets/materials/vihatnguyentodia.png",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố Quang/Ám (hoặc 3x Vi Hạt Nguyên Tố khác)",
+        "name_zh": "光/暗元素微粒（或3x其他元素微粒）",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      }
+    ],
+    "recipe_alternatives": [
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố Quang hoặc Ám",
+          "quantity": 1
+        }
+      ],
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố khác",
+          "quantity": 3
+        }
+      ]
+    ]
   },
   "vihatnguyentothuy": {
     "id": "vihatnguyentothuy",
@@ -1004,7 +1105,32 @@
       "主线委托4-7",
       "主线委托4-9"
     ],
-    "image": "../../assets/materials/vihatnguyentothuy.png"
+    "image": "../../assets/materials/vihatnguyentothuy.png",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố Quang/Ám (hoặc 3x Vi Hạt Nguyên Tố khác)",
+        "name_zh": "光/暗元素微粒（或3x其他元素微粒）",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      }
+    ],
+    "recipe_alternatives": [
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố Quang hoặc Ám",
+          "quantity": 1
+        }
+      ],
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố khác",
+          "quantity": 3
+        }
+      ]
+    ]
   },
   "vihatnguyentoloi": {
     "id": "vihatnguyentoloi",
@@ -1037,7 +1163,32 @@
       "主线委托4-3",
       "主线委托4-10"
     ],
-    "image": "../../assets/materials/vihatnguyentoloi.png"
+    "image": "../../assets/materials/vihatnguyentoloi.png",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố Quang/Ám (hoặc 3x Vi Hạt Nguyên Tố khác)",
+        "name_zh": "光/暗元素微粒（或3x其他元素微粒）",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      }
+    ],
+    "recipe_alternatives": [
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố Quang hoặc Ám",
+          "quantity": 1
+        }
+      ],
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố khác",
+          "quantity": 3
+        }
+      ]
+    ]
   },
   "vihatnguyentophong": {
     "id": "vihatnguyentophong",
@@ -1074,7 +1225,32 @@
       "主线委托4-9",
       "主线委托4-10"
     ],
-    "image": "../../assets/materials/vihatnguyentophong.png"
+    "image": "../../assets/materials/vihatnguyentophong.png",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố Quang/Ám (hoặc 3x Vi Hạt Nguyên Tố khác)",
+        "name_zh": "光/暗元素微粒（或3x其他元素微粒）",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      }
+    ],
+    "recipe_alternatives": [
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố Quang hoặc Ám",
+          "quantity": 1
+        }
+      ],
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố khác",
+          "quantity": 3
+        }
+      ]
+    ]
   },
   "vihatnguyentobang": {
     "id": "vihatnguyentobang",
@@ -1101,7 +1277,32 @@
       "主线委托3-1",
       "主线委托4-4"
     ],
-    "image": "../../assets/materials/vihatnguyentobang.png"
+    "image": "../../assets/materials/vihatnguyentobang.png",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố Quang/Ám (hoặc 3x Vi Hạt Nguyên Tố khác)",
+        "name_zh": "光/暗元素微粒（或3x其他元素微粒）",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      }
+    ],
+    "recipe_alternatives": [
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố Quang hoặc Ám",
+          "quantity": 1
+        }
+      ],
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố khác",
+          "quantity": 3
+        }
+      ]
+    ]
   },
   "vihatnguyentomoc": {
     "id": "vihatnguyentomoc",
@@ -1136,7 +1337,32 @@
       "主线委托4-2",
       "主线委托4-8"
     ],
-    "image": "../../assets/materials/vihatnguyentomoc.png"
+    "image": "../../assets/materials/vihatnguyentomoc.png",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố Quang/Ám (hoặc 3x Vi Hạt Nguyên Tố khác)",
+        "name_zh": "光/暗元素微粒（或3x其他元素微粒）",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      }
+    ],
+    "recipe_alternatives": [
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố Quang hoặc Ám",
+          "quantity": 1
+        }
+      ],
+      [
+        {
+          "name": "Vi Hạt Nguyên Tố khác",
+          "quantity": 3
+        }
+      ]
+    ]
   },
   "dathodiemquang": {
     "id": "dathodiemquang",
@@ -5080,7 +5306,8 @@
     "url": "https://promilia.wiki/items/300000",
     "purchase_price": 1,
     "sell_price": 1,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "is_base_material": true
   },
   "gochac": {
     "id": "gochac",
@@ -5127,7 +5354,9 @@
         "image": "../../assets/materials/nhuyenmoc.png",
         "rarity": 1
       }
-    ]
+    ],
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố"
   },
   "dabui": {
     "id": "dabui",
@@ -5165,7 +5394,8 @@
     "url": "https://promilia.wiki/items/301000",
     "purchase_price": 1,
     "sell_price": 1,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "is_base_material": true
   },
   "kiennham": {
     "id": "kiennham",
@@ -5214,7 +5444,9 @@
         "image": "../../assets/materials/dabui.png",
         "rarity": 1
       }
-    ]
+    ],
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố"
   },
   "dathurach": {
     "id": "dathurach",
@@ -5250,7 +5482,8 @@
     "url": "https://promilia.wiki/items/302001",
     "purchase_price": 1,
     "sell_price": 1,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "is_base_material": true
   },
   "dathunguyenven": {
     "id": "dathunguyenven",
@@ -5306,7 +5539,9 @@
         "image": "../../assets/materials/dungdichtinhchat.png",
         "rarity": 1
       }
-    ]
+    ],
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố"
   },
   "dongsunfat": {
     "id": "dongsunfat",
@@ -5342,7 +5577,8 @@
     "url": "https://promilia.wiki/items/303000",
     "purchase_price": 2,
     "sell_price": 2,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "is_base_material": true
   },
   "cassiterit": {
     "id": "cassiterit",
@@ -5381,6 +5617,13 @@
     "sell_currency": "dongxulaplanh",
     "recipe": [
       {
+        "name": "Vi Hạt Nguyên Tố bất kỳ",
+        "name_zh": "任意元素微粒",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      },
+      {
         "name": "Quặng Phong Đồng",
         "name_zh": "风铜矿",
         "quantity": 3,
@@ -5389,7 +5632,9 @@
         "image": "../../assets/materials/dongsunfat.png",
         "rarity": 1
       }
-    ]
+    ],
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố"
   },
   "daluavang": {
     "id": "daluavang",
@@ -5593,6 +5838,13 @@
     "url": "https://promilia.wiki/items/312001",
     "recipe": [
       {
+        "name": "Vi Hạt Nguyên Tố bất kỳ",
+        "name_zh": "任意元素微粒",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      },
+      {
         "name": "Trần Thạch",
         "name_zh": "尘石",
         "quantity": 15,
@@ -5601,7 +5853,9 @@
         "image": "../../assets/materials/dabui.png",
         "rarity": 1
       }
-    ]
+    ],
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố"
   },
   "datho": {
     "id": "datho",
@@ -25741,7 +25995,27 @@
     "url": "https://promilia.wiki/items/303007",
     "purchase_price": 5,
     "sell_price": 5,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố bất kỳ",
+        "name_zh": "任意元素微粒",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      },
+      {
+        "name": "Quặng Kính Thiết",
+        "name_zh": "镜铁矿",
+        "quantity": 3,
+        "wiki_id": "303004",
+        "id": "hematit",
+        "image": "../../assets/materials/hematit.png",
+        "rarity": 3
+      }
+    ]
   },
   "hematit": {
     "id": "hematit",
@@ -25775,6 +26049,26 @@
     "url": "https://promilia.wiki/items/303004",
     "purchase_price": 4,
     "sell_price": 4,
-    "sell_currency": "dongxulaplanh"
+    "sell_currency": "dongxulaplanh",
+    "is_base_material": true,
+    "furnace_station": "Lò Đá Nguyên Tố",
+    "recipe": [
+      {
+        "name": "Vi Hạt Nguyên Tố bất kỳ",
+        "name_zh": "任意元素微粒",
+        "quantity": 1,
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 2
+      },
+      {
+        "name": "Quặng Thiểm Tích",
+        "name_zh": "闪锡矿",
+        "quantity": 3,
+        "wiki_id": "303001",
+        "id": "cassiterit",
+        "image": "../../assets/materials/cassiterit.png",
+        "rarity": 2
+      }
+    ]
   }
 }
