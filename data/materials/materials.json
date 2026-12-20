@@ -25708,5 +25708,73 @@
         "rarity": 1
       }
     ]
+  },
+  "quangsatrong": {
+    "id": "quangsatrong",
+    "wiki_id": "303007",
+    "name": "Quặng Không Thiết",
+    "original_name": "空铁矿",
+    "rarity": 4,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "4 sao",
+      "Nguyên Liệu"
+    ],
+    "tags_zh": [
+      "common_item",
+      "4星",
+      "材料"
+    ],
+    "intro": "Quặng Không Thiết dùng để luyện Thỏi Không Thiết.",
+    "intro_zh": "用于熔炼空铁锭的矿石。",
+    "description": "Khoáng thạch hiếm dùng trong luyện kim và chế tạo.",
+    "description_zh": "用于熔炼与制造的稀有矿石。",
+    "acquisition_sources": [
+      "Thu Thập Khu Vực"
+    ],
+    "acquisition_sources_zh": [
+      "区域采集"
+    ],
+    "image": "../../assets/materials/bactrang.png",
+    "url": "https://promilia.wiki/items/303007",
+    "purchase_price": 5,
+    "sell_price": 5,
+    "sell_currency": "dongxulaplanh"
+  },
+  "hematit": {
+    "id": "hematit",
+    "wiki_id": "303004",
+    "name": "Quặng Kính Thiết",
+    "original_name": "镜铁矿",
+    "rarity": 3,
+    "category": "Đạo Cụ",
+    "category_zh": "道具",
+    "tags": [
+      "common_item",
+      "3 sao",
+      "Nguyên Liệu"
+    ],
+    "tags_zh": [
+      "common_item",
+      "3星",
+      "材料"
+    ],
+    "intro": "Quặng Kính Thiết dùng để luyện Thỏi Kính Thiết.",
+    "intro_zh": "用于熔炼镜铁锭的矿石。",
+    "description": "Khoáng thạch có ánh kim dùng trong luyện kim cơ bản.",
+    "description_zh": "用于基础熔炼的金属矿石。",
+    "acquisition_sources": [
+      "Thu Thập Khu Vực"
+    ],
+    "acquisition_sources_zh": [
+      "区域采集"
+    ],
+    "image": "../../assets/materials/hematit.png",
+    "url": "https://promilia.wiki/items/303004",
+    "purchase_price": 4,
+    "sell_price": 4,
+    "sell_currency": "dongxulaplanh"
   }
 }

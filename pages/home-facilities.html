@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Công Trình Gia Viên - Azur Promilia Wiki</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../style/home-facilities.css" />
+    <script src="../templates/layout.js" defer></script>
+    <script src="../script/home-facilities.js" defer></script>
+  </head>
+  <body data-active-tab="home-facilities" data-depth="1">
+    <div class="cosmic-stars"></div>
+
+    <header id="site-navbar" class="navbar"></header>
+
+    <main class="container home-fac-main">
+      <div class="home-fac-header">
+        <h1>Công Trình Gia Viên</h1>
+      </div>
+
+      <div class="home-fac-controls">
+        <div class="home-fac-filters" id="home-fac-type-filters">
+          <button type="button" class="home-fac-btn active" data-type="all">Tất cả</button>
+          <button type="button" class="home-fac-btn" data-type="加工">Gia Công</button>
+          <button type="button" class="home-fac-btn" data-type="装饰">Trang Trí</button>
+          <button type="button" class="home-fac-btn" data-type="图腾柱">Cột Tổ Tiên</button>
+          <button type="button" class="home-fac-btn" data-type="家园采集">Thu Thập</button>
+          <button type="button" class="home-fac-btn" data-type="装备">Trang Bị</button>
+          <button type="button" class="home-fac-btn" data-type="other">Khác</button>
+        </div>
+
+        <div class="home-fac-search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input type="text" id="home-fac-search" aria-label="Tìm kiếm công trình gia viên" />
+        </div>
+      </div>
+
+      <section class="home-fac-grid" id="home-fac-grid" aria-live="polite"></section>
+    </main>
+
+    <footer id="site-footer" class="footer"></footer>
+  </body>
+</html>

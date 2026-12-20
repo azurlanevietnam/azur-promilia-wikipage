@@ -1,7 +1,7 @@
 /**
- * Xếp Hạng Món Ăn - Azur Promilia Wiki
- * Tab 1: Giá bán ra / Giá nguyên liệu gốc (cao -> thấp)
- * Tab 2: Độ no Kibo / Giá nguyên liệu gốc (cao -> thấp)
+ * Xếp Hạng Sản Phẩm - Azur Promilia Wiki
+ * Tab 1: Giá bán ra / Giá nguyên liệu gốc (cao -> thấp) - Món Ăn & Thủ Công Mỹ Nghệ
+ * Tab 2: Độ no Kibo / Giá nguyên liệu gốc (cao -> thấp) - Món Ăn
  */
 (function () {
   const RARITY_INFO = {
@@ -69,7 +69,11 @@
     nextVisited.add(item.id);
 
     if (!Array.isArray(item.recipe) || item.recipe.length === 0) {
-      if (item.sell_price === undefined || item.sell_price === null) return null;
+      const unitPrice =
+        item.sell_price !== undefined && item.sell_price !== null
+          ? item.sell_price
+          : item.purchase_price;
+      if (unitPrice === undefined || unitPrice === null) return null;
       const existing = breakdown.get(item.id) || {
         id: item.id,
         name: item.name,
@@ -78,7 +82,7 @@
       };
       existing.qty += multiplier;
       breakdown.set(item.id, existing);
-      return item.sell_price * multiplier;
+      return unitPrice * multiplier;
     }
 
     let total = 0;
@@ -92,17 +96,24 @@
     return total;
   }
 
-  function buildFoodRows(matsMap) {
+  function buildProductRows(matsMap) {
     const rows = [];
     for (const m of Object.values(matsMap)) {
-      const isFood = (Array.isArray(m.tags) && m.tags.includes('Món Ăn')) || m.source_type === 'food';
-      if (!isFood || !Array.isArray(m.recipe) || m.recipe.length === 0) continue;
+      const tags = Array.isArray(m.tags) ? m.tags : [];
+      const isFood = tags.includes('Món Ăn') || m.source_type === 'food';
+      const isHandmade = tags.includes('Thủ Công Mỹ Nghệ');
+      if ((!isFood && !isHandmade) || !Array.isArray(m.recipe) || m.recipe.length === 0) continue;
 
       const breakdown = new Map();
       const rawCost = resolveRawCost(m, matsMap, 1, new Set(), breakdown);
       if (!rawCost || rawCost <= 0) continue;
 
-      const sellPrice = typeof m.sell_price === 'number' ? m.sell_price : null;
+      const sellPrice =
+        typeof m.sell_price === 'number'
+          ? m.sell_price
+          : typeof m.purchase_price === 'number'
+            ? m.purchase_price
+            : null;
       const kiboSatiety = typeof m.kibo_satiety === 'number' ? m.kibo_satiety : null;
 
       rows.push({
@@ -145,7 +156,7 @@
       });
 
     if (filtered.length === 0) {
-      container.innerHTML = '<div class="food-rank-empty">Không tìm thấy món ăn phù hợp.</div>';
+      container.innerHTML = '<div class="food-rank-empty">Không tìm thấy sản phẩm phù hợp.</div>';
       return;
     }
 
@@ -203,7 +214,7 @@
         <thead>
           <tr>
             <th>Hạng</th>
-            <th>Món Ăn</th>
+            <th>Sản Phẩm</th>
             <th>Nguyên Liệu Gốc</th>
             <th class="num-col">Giá Nguyên Liệu Gốc</th>
             <th class="num-col">${metricHeader}</th>
@@ -252,7 +263,7 @@
   async function init() {
     bindEvents();
     const matsMap = await loadMaterialsMap();
-    state.rows = buildFoodRows(matsMap);
+    state.rows = buildProductRows(matsMap);
     renderTable();
   }
 

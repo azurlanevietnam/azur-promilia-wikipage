@@ -45,11 +45,12 @@
     const path = (window.location.pathname || '').toLowerCase();
     if (path.includes('character') || path.includes('nhan_vat') || path.includes('nhanvat')) return 'character';
     if (path.includes('kibo-guide') || path.includes('huong_dan_kibo') || path.includes('kibo_guide')) return 'kibo-guide';
-    if (path.includes('food-ranking') || path.includes('xep_hang_mon_an')) return 'food-ranking';
+    if (path.includes('product-ranking') || path.includes('food-ranking') || path.includes('xep_hang_mon_an')) return 'product-ranking';
     if (path.includes('consumption-calc')) return 'consumption-calc';
     if (path.includes('kibo')) return 'kibo';
     if (path.includes('lingzi') || path.includes('linhtu') || path.includes('linh_tu')) return 'lingzi';
     if (path.includes('equip') || path.includes('vu_khi')) return 'equip';
+    if (path.includes('home-facilities')) return 'home-facilities';
     if (path.includes('material') || path.includes('nguyen_lieu')) return 'mat';
     return 'home';
   }
@@ -62,12 +63,13 @@
     const lingziHref = isServer ? '/lingzi' : `${pagesRel}lingzi.html`;
     const equipHref = isServer ? '/equipments' : `${pagesRel}equipments.html`;
     const matHref = isServer ? '/materials' : `${pagesRel}materials.html`;
+    const homeFacHref = isServer ? '/home-facilities' : `${pagesRel}home-facilities.html`;
     const kiboGuideHref = isServer ? '/kibo-guide' : `${pagesRel}kibo-guide.html`;
-    const foodRankingHref = isServer ? '/food-ranking' : `${pagesRel}food-ranking.html`;
+    const productRankingHref = isServer ? '/product-ranking' : `${pagesRel}product-ranking.html`;
     const consumptionCalcHref = isServer ? '/consumption-calc' : `${pagesRel}consumption-calc.html`;
 
-    const isListActive = ['character', 'kibo', 'lingzi', 'equip', 'mat'].includes(activeTab);
-    const isGuideActive = ['kibo-guide', 'food-ranking', 'consumption-calc'].includes(activeTab);
+    const isListActive = ['character', 'kibo', 'lingzi', 'equip', 'mat', 'home-facilities'].includes(activeTab);
+    const isGuideActive = ['kibo-guide', 'product-ranking', 'consumption-calc'].includes(activeTab);
 
     return `
     <div class="container nav-container">
@@ -92,6 +94,7 @@
             <a href="${lingziHref}" class="dropdown-item ${activeTab === 'lingzi' ? 'active' : ''}">Linh Tử</a>
             <a href="${equipHref}" class="dropdown-item ${activeTab === 'equip' ? 'active' : ''}">Trang Bị</a>
             <a href="${matHref}" class="dropdown-item ${activeTab === 'mat' ? 'active' : ''}">Nguyên Liệu</a>
+            <a href="${homeFacHref}" class="dropdown-item ${activeTab === 'home-facilities' ? 'active' : ''}">Công Trình Gia Viên</a>
           </div>
         </div>
 
@@ -102,7 +105,7 @@
           </button>
           <div class="nav-dropdown-menu">
             <a href="${kiboGuideHref}" class="dropdown-item ${activeTab === 'kibo-guide' ? 'active' : ''}">Hướng Dẫn Kibo</a>
-            <a href="${foodRankingHref}" class="dropdown-item ${activeTab === 'food-ranking' ? 'active' : ''}">Xếp Hạng Món Ăn</a>
+            <a href="${productRankingHref}" class="dropdown-item ${activeTab === 'product-ranking' ? 'active' : ''}">Xếp Hạng Sản Phẩm</a>
             <a href="${consumptionCalcHref}" class="dropdown-item ${activeTab === 'consumption-calc' ? 'active' : ''}">Tính Toán Tiêu Thụ</a>
           </div>
         </div>
