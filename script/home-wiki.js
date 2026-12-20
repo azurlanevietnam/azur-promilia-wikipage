@@ -5,8 +5,52 @@
 (function () {
   const PAGE_SIZE = 48;
 
+  const TYPE_VI = {
+    '加工': 'Gia Công',
+    '装备': 'Trang Bị',
+    '料理': 'Nấu Ăn',
+    '装饰': 'Trang Trí',
+    '家园采集': 'Thu Thập Gia Viên',
+    '图腾柱': 'Cột Tổ Tiên',
+    '宿舍': 'Ký Túc Xá',
+    '饱腹值': 'Độ No',
+    '旱田': 'Ruộng Khô',
+    '耕作小屋': 'Nhà Canh Tác',
+    '良田': 'Ruộng Tốt',
+    '孵化': 'Ấp Trứng',
+    '交易站': 'Trạm Giao Dịch',
+    '元素仓库': 'Kho Nguyên Tố',
+    '奇波展示台': 'Bệ Trưng Bày Kibo'
+  };
+
+  const MAIN_TYPES = new Set([
+    '加工', 'Gia Công',
+    '装饰', 'Trang Trí',
+    '图腾柱', 'Cột Tổ Tiên',
+    '家园采集', 'Thu Thập Gia Viên',
+    '装备', 'Trang Bị'
+  ]);
+
+  const TYPE_ALIASES = {
+    'Gia Công': ['加工', 'Gia Công'],
+    'Trang Trí': ['装饰', 'Trang Trí'],
+    'Cột Tổ Tiên': ['图腾柱', 'Cột Tổ Tiên'],
+    'Thu Thập Gia Viên': ['家园采集', 'Thu Thập Gia Viên'],
+    'Trang Bị': ['装备', 'Trang Bị']
+  };
+
+  const FACILITY_FILTERS = [
+    { key: 'all', label: 'Tất cả' },
+    { key: 'Gia Công', label: 'Gia Công' },
+    { key: 'Trang Trí', label: 'Trang Trí' },
+    { key: 'Cột Tổ Tiên', label: 'Cột Tổ Tiên' },
+    { key: 'Thu Thập Gia Viên', label: 'Thu Thập' },
+    { key: 'Trang Bị', label: 'Trang Bị' },
+    { key: 'other', label: 'Khác' }
+  ];
+
   const state = {
-    category: 'all',
+    type: 'all',
     search: '',
     page: 1,
     items: [],
@@ -59,36 +103,25 @@
     return '';
   }
 
-  function getDetailHref(id) {
-    return `home-detail.html?id=${encodeURIComponent(id)}`;
+  function getDetailHref(item) {
+    if (!item) return '#';
+    const slug = item.slug || item.id;
+    return `home/${encodeURIComponent(slug)}.html`;
   }
 
   function renderCategoryFilters() {
     const root = document.getElementById('home-wiki-cat-filters');
     if (!root) return;
 
-    const cats = [];
-    const seen = new Set();
-    for (const item of state.items) {
-      const c = item && item.category;
-      if (c && !seen.has(c)) {
-        seen.add(c);
-        cats.push(c);
-      }
-    }
-
-    const buttons = [
-      `<button type="button" class="home-wiki-btn ${state.category === 'all' ? 'active' : ''}" data-cat="all">Tất cả</button>`,
-      ...cats.map(
-        c =>
-          `<button type="button" class="home-wiki-btn ${state.category === c ? 'active' : ''}" data-cat="${escapeHtml(c)}">${escapeHtml(c)}</button>`
-      )
-    ];
+    const buttons = FACILITY_FILTERS.map(
+      f =>
+        `<button type="button" class="home-wiki-btn ${state.type === f.key ? 'active' : ''}" data-type="${escapeHtml(f.key)}">${escapeHtml(f.label)}</button>`
+    );
 
     root.innerHTML = buttons.join('');
     root.querySelectorAll('.home-wiki-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        state.category = btn.dataset.cat || 'all';
+        state.type = btn.dataset.type || 'all';
         state.page = 1;
         root.querySelectorAll('.home-wiki-btn').forEach(b => b.classList.toggle('active', b === btn));
         renderGrid();
@@ -104,13 +137,20 @@
     const q = state.search.trim().toLowerCase();
     const filtered = state.items.filter(item => {
       if (!item) return false;
-      if (state.category !== 'all' && item.category !== state.category) return false;
+      const rawType = (item.facility && item.facility.typeName) || item.subtitle || '';
+      if (state.type === 'other') {
+        if (MAIN_TYPES.has(rawType)) return false;
+      } else if (state.type !== 'all') {
+        const aliases = TYPE_ALIASES[state.type] || [state.type];
+        if (!aliases.includes(rawType)) return false;
+      }
       if (q) {
         const title = (item.title || '').toLowerCase();
         const summary = (item.summary || '').toLowerCase();
         const subtitle = (item.subtitle || '').toLowerCase();
+        const typeVi = (TYPE_VI[rawType] || rawType).toLowerCase();
         const cat = (item.category || '').toLowerCase();
-        if (!title.includes(q) && !summary.includes(q) && !subtitle.includes(q) && !cat.includes(q)) {
+        if (!title.includes(q) && !summary.includes(q) && !subtitle.includes(q) && !typeVi.includes(q) && !cat.includes(q)) {
           return false;
         }
       }
@@ -118,7 +158,7 @@
     });
 
     if (filtered.length === 0) {
-      container.innerHTML = '<div class="home-wiki-empty">Không tìm thấy dữ liệu phù hợp.</div>';
+      container.innerHTML = '<div class="home-wiki-empty">Không tìm thấy công trình phù hợp.</div>';
       if (pagRoot) pagRoot.innerHTML = '';
       return;
     }
@@ -131,14 +171,15 @@
     container.innerHTML = pageItems
       .map(item => {
         const img = getImageUrl(item);
-        const sub = item.subtitle ? `${item.category} · ${item.subtitle}` : item.category || '';
+        const rawType = (item.facility && item.facility.typeName) || item.subtitle || 'Khác';
+        const typeVi = TYPE_VI[rawType] || rawType;
         const desc = item.summary || item.body || '';
         return `
-          <a href="${getDetailHref(item.id)}" class="home-wiki-card">
+          <a href="${getDetailHref(item)}" class="home-wiki-card">
             ${img ? `<img src="${escapeHtml(img)}" class="home-wiki-img" alt="${escapeHtml(item.title)}" loading="lazy" />` : '<div class="home-wiki-img"></div>'}
             <div class="home-wiki-info">
               <h2 class="home-wiki-title">${escapeHtml(item.title)}</h2>
-              <div class="home-wiki-cat">${escapeHtml(sub)}</div>
+              <div class="home-wiki-cat">${escapeHtml(typeVi)}</div>
               <p class="home-wiki-desc">${escapeHtml(desc)}</p>
             </div>
           </a>
@@ -327,8 +368,8 @@
     }
 
     const params = new URLSearchParams(window.location.search);
-    const catParam = params.get('cat') || document.body.dataset.homeCategory;
-    if (catParam) state.category = catParam;
+    const typeParam = params.get('type') || params.get('cat') || document.body.dataset.homeCategory;
+    if (typeParam) state.type = typeParam;
 
     renderCategoryFilters();
     const searchInput = document.getElementById('home-wiki-search');

@@ -50,8 +50,7 @@
     if (path.includes('kibo')) return 'kibo';
     if (path.includes('lingzi') || path.includes('linhtu') || path.includes('linh_tu')) return 'lingzi';
     if (path.includes('equip') || path.includes('vu_khi')) return 'equip';
-    if (path.includes('home-facilities')) return 'home-facilities';
-    if (path.includes('home-detail') || path.endsWith('/home.html') || path.endsWith('/home')) return 'home-wiki';
+    if (path.includes('home-detail') || path.includes('home-facilities') || path.includes('/home/') || path.endsWith('/home.html') || path.endsWith('/home')) return 'home-wiki';
     if (path.includes('material') || path.includes('nguyen_lieu')) return 'mat';
     return 'home';
   }
@@ -64,13 +63,12 @@
     const lingziHref = isServer ? '/lingzi' : `${pagesRel}lingzi.html`;
     const equipHref = isServer ? '/equipments' : `${pagesRel}equipments.html`;
     const matHref = isServer ? '/materials' : `${pagesRel}materials.html`;
-    const homeFacHref = isServer ? '/home-facilities' : `${pagesRel}home-facilities.html`;
     const homeWikiHref = isServer ? '/home' : `${pagesRel}home.html`;
     const kiboGuideHref = isServer ? '/kibo-guide' : `${pagesRel}kibo-guide.html`;
     const productRankingHref = isServer ? '/product-ranking' : `${pagesRel}product-ranking.html`;
     const consumptionCalcHref = isServer ? '/consumption-calc' : `${pagesRel}consumption-calc.html`;
 
-    const isListActive = ['character', 'kibo', 'lingzi', 'equip', 'mat', 'home-facilities', 'home-wiki'].includes(activeTab);
+    const isListActive = ['character', 'kibo', 'lingzi', 'equip', 'mat', 'home-wiki'].includes(activeTab);
     const isGuideActive = ['kibo-guide', 'product-ranking', 'consumption-calc'].includes(activeTab);
 
     return `
@@ -97,7 +95,6 @@
             <a href="${equipHref}" class="dropdown-item ${activeTab === 'equip' ? 'active' : ''}">Trang Bị</a>
             <a href="${matHref}" class="dropdown-item ${activeTab === 'mat' ? 'active' : ''}">Nguyên Liệu</a>
             <a href="${homeWikiHref}" class="dropdown-item ${activeTab === 'home-wiki' ? 'active' : ''}">Gia Viên</a>
-            <a href="${homeFacHref}" class="dropdown-item ${activeTab === 'home-facilities' ? 'active' : ''}">Công Trình Gia Viên</a>
           </div>
         </div>
 
