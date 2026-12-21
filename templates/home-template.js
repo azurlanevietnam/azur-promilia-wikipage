@@ -6,6 +6,69 @@
  * using the unified Fincantieri FREMM EVO layout from style.css.
  */
 (function () {
+
+  // ── Vật Phẩm Chế Tạo mapping (slug → filter rule) ──────────────────────────
+  const FACILITY_CRAFTS = {
+    'lodanguyento':   { type: 'furnace',  furnaceStation: 'Lò Đá Nguyên Tố' },
+    'coixay':         { type: 'source',   sourcePattern: 'Cối xay' },
+    'nhahang':        { type: 'tag',      tag: 'Món Ăn' },
+    'phongthu':       { type: 'tag',      tag: 'Đồ Thủ Công' },
+    'cuahangluyenkim':{ type: 'names',    names: ['Than Gỗ','Thỏi Phong Đồng','Gạch Trần Thạch','Thỏi Thanh Đồng','Thỏi Kính Thiết','Gạch Kiên Nham','Thỏi Không Thiết'] },
+    'cuahangdetmay':  { type: 'names',    names: ['Vải Gai Trăng','Vải Bông Mây'] },
+    'xuongthuocda':   { type: 'names',    names: ['Da Thuộc Thô','Da Thuộc Tinh Xảo'] }
+  };
+
+  function filterCraftItems(allMats, rule) {
+    const vals = Object.values(allMats);
+    if (rule.type === 'furnace') {
+      return vals.filter(m => m.furnace_station === rule.furnaceStation);
+    }
+    if (rule.type === 'source') {
+      const pat = rule.sourcePattern.toLowerCase();
+      return vals.filter(m => Array.isArray(m.acquisition_sources) &&
+        m.acquisition_sources.some(s => s.toLowerCase().includes(pat)));
+    }
+    if (rule.type === 'tag') {
+      return vals.filter(m => Array.isArray(m.tags) && m.tags.includes(rule.tag));
+    }
+    if (rule.type === 'names') {
+      const nameSet = new Set(rule.names.map(n => n.toLowerCase()));
+      return vals.filter(m => m.name && nameSet.has(m.name.toLowerCase()));
+    }
+    return [];
+  }
+
+  function rarityClass(r) {
+    const n = parseInt(r, 10) || 1;
+    if (n >= 5) return 'rarity-5';
+    if (n >= 4) return 'rarity-4';
+    if (n >= 3) return 'rarity-3';
+    if (n >= 2) return 'rarity-2';
+    return 'rarity-1';
+  }
+
+  function renderCraftSection(craftItems) {
+    if (!craftItems || craftItems.length === 0) {
+      return '<p style="color:var(--text-secondary);font-size:0.9rem;">Chưa có dữ liệu vật phẩm chế tạo.</p>';
+    }
+    const cards = craftItems.map(m => {
+      const imgSrc = (m.image_url || (m.image && m.image.url) || m.image || '');
+      const rc = rarityClass(m.rarity);
+      return `
+        <a class="craft-item-card ${rc}" href="../../pages/materials/${escapeHtml(m.id || '')}.html" title="${escapeHtml(m.name || '')}">
+          <div class="craft-item-icon">
+            ${imgSrc ? `<img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(m.name || '')}" loading="lazy">` : '<div class="craft-item-no-img"></div>'}
+          </div>
+          <div class="craft-item-name">${escapeHtml(m.name || '')}</div>
+        </a>`;
+    }).join('');
+    return `<div class="craft-items-grid">${cards}</div>`;
+  }
+
+  function capitalizeFirst(str) {
+    if (!str) return str;
+    return str.charAt(0).toUpperCase() + str.slice(1);
+  }
   const TYPE_VI = {
     '加工': 'Gia Công',
     '装备': 'Trang Bị',
@@ -87,25 +150,28 @@
   }
 
   function renderHomeMain(item, rel, pagesRel) {
+    const displayTitle = item.title || '';
     const rawType = (item.facility && item.facility.typeName) || item.subtitle || 'Khác';
     const typeVi = TYPE_VI[rawType] || rawType;
     const categoryName = item.category || 'Công Trình Gia Viên';
     const imgUrl = getImageUrl(item);
     const introText = item.summary || 'Công trình xây dựng và vận hành trong Gia Viên.';
     const loreText = item.body ? escapeHtml(item.body).replace(/\n/g, '<br>') : escapeHtml(introText);
-    const attrs = Array.isArray(item.attributes) ? item.attributes : [];
     const facetEntries = item.facets ? Object.entries(item.facets).filter(([, vals]) => Array.isArray(vals) && vals.length > 0) : [];
-    const hasAttrsSection = attrs.length > 0 || (item.totem && item.totem.buffSummary) || item.tradeExchange;
     const hasDetailsSection = facetEntries.length > 0 || (Array.isArray(item.relations) && item.relations.length > 0);
+
+    // Craft items — read directly from item.craftItems (stored in JSON)
+    const craftItems = Array.isArray(item.craftItems) ? item.craftItems : [];
+    const hasCraftSection = craftItems.length > 0;
 
     const gaugeItems = [
       { id: 'screen-home-overview', label: 'TỔNG QUAN CÔNG TRÌNH', tick: 7 }
     ];
-    if (hasAttrsSection) {
-      gaugeItems.push({ id: 'screen-home-attributes', label: 'THUỘC TÍNH & THÔNG SỐ', tick: 13 });
+    if (hasCraftSection) {
+      gaugeItems.push({ id: 'screen-home-craft', label: 'VẬT PHẨM CHẾ TẠO', tick: 10 });
     }
     if (hasDetailsSection) {
-      gaugeItems.push({ id: 'screen-home-details', label: 'THÔNG TIN BỔ SUNG', tick: hasAttrsSection ? 14 : 13 });
+      gaugeItems.push({ id: 'screen-home-details', label: 'THÔNG TIN BỔ SUNG', tick: 13 });
     }
 
     const activeTicks = new Set(gaugeItems.map(g => g.tick));
@@ -115,23 +181,6 @@
       : null;
 
     const levelTag = Array.isArray(item.tags) && item.tags.length > 0 ? item.tags[0] : '';
-
-    const attrsBoxesHtml = attrs
-      .map(a => `
-        <div class="screen-meta-box">
-          <div class="meta-k">${escapeHtml(a.label)}</div>
-          <div class="meta-v">${escapeHtml(a.value)}</div>
-        </div>
-      `)
-      .join('');
-
-    const totemHtml = item.totem && item.totem.buffSummary
-      ? `
-        <div class="screen-meta-box" style="grid-column: 1 / -1;">
-          <div class="meta-k">Hiệu ứng Cột Tổ Tiên</div>
-          <div class="meta-v">${escapeHtml(item.totem.buffSummary)}</div>
-        </div>`
-      : '';
 
     const facetsBoxesHtml = facetEntries
       .map(([k, vals]) => `
@@ -157,7 +206,7 @@
         <div class="fremm-breadcrumb-stack">
           <a href="${pagesRel}homepage.html" class="fremm-bc-item fremm-bc-l1">TRANG CHỦ</a>
           <a href="${pagesRel}home.html" class="fremm-bc-item fremm-bc-l2">GIA VIÊN</a>
-          <div class="fremm-bc-item fremm-bc-l3">${escapeHtml(item.title)}</div>
+          <div class="fremm-bc-item fremm-bc-l3">${escapeHtml(displayTitle)}</div>
         </div>
 
         <div class="fremm-gauge-container" id="fremm-gauge-container">
@@ -186,11 +235,11 @@
 
           <div class="screen-overview-layout">
             <div class="screen-visual-frame">
-              ${imgUrl ? `<img class="screen-visual-icon" src="${escapeHtml(imgUrl)}" alt="${escapeHtml(item.title)}">` : ''}
+              ${imgUrl ? `<img class="screen-visual-icon" src="${escapeHtml(imgUrl)}" alt="${escapeHtml(displayTitle)}">` : ''}
             </div>
 
             <div class="screen-overview-info">
-              <h1>${escapeHtml(item.title)}</h1>
+              <h1>${escapeHtml(displayTitle)}</h1>
 
               <div class="screen-meta-grid">
                 <div class="screen-meta-box">
@@ -224,19 +273,16 @@
           </div>
         </section>
 
-        ${hasAttrsSection ? `
-        <section id="screen-home-attributes" class="detail-screen" data-step="2">
+        ${hasCraftSection ? `
+        <section id="screen-home-craft" class="detail-screen" data-step="2">
           <div class="screen-header">
-            <h2>Thuộc Tính & Thông Số</h2>
+            <h2>Vật Phẩm Chế Tạo</h2>
           </div>
-          <div class="screen-meta-grid">
-            ${attrsBoxesHtml}
-            ${totemHtml}
-          </div>
+          ${renderCraftSection(craftItems)}
         </section>` : ''}
 
         ${hasDetailsSection ? `
-        <section id="screen-home-details" class="detail-screen" data-step="${hasAttrsSection ? 3 : 2}">
+        <section id="screen-home-details" class="detail-screen" data-step="${hasCraftSection ? 3 : 2}">
           <div class="screen-header">
             <h2>Thông Tin Bổ Sung</h2>
           </div>

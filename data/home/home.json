@@ -1,7 +1,7 @@
 {
   "facility-10000": {
     "id": "facility-10000",
-    "title": "bàn làm việc",
+    "title": "Bàn Làm Việc",
     "subtitle": "Gia Công",
     "summary": "Một chiếc bàn chế tạo mộc mạc, chắc chắn có khả năng chế tạo các tòa nhà, đồ trang trí, dụng cụ và yên ngựa có thể được đặt ở một khu vực thích hợp trong nhà.",
     "body": "Một chiếc bàn chế tạo mộc mạc, chắc chắn có khả năng chế tạo các tòa nhà, đồ trang trí, dụng cụ và yên ngựa có thể được đặt ở một khu vực thích hợp trong nhà.",
@@ -75,7 +75,7 @@
   },
   "facility-10011": {
     "id": "facility-10011",
-    "title": "Bàn ăn Kibo",
+    "title": "Bàn Ăn Kibo",
     "subtitle": "Độ No",
     "summary": "Các tòa nhà có thể tiêu thụ thực phẩm và khôi phục giá trị no của Kibo có thể được đặt ở những khu vực thích hợp trong nhà. Một chiếc bàn được bày biện đặc biệt cho Kibo, nơi Kibo đói có thể dùng bữa. Ăn những món ăn ngon và giải trí cho Kibo.",
     "body": "Các tòa nhà có thể tiêu thụ thực phẩm và khôi phục giá trị no của Kibo có thể được đặt ở những khu vực thích hợp trong nhà.\nMột chiếc bàn được bày biện đặc biệt cho Kibo, nơi Kibo đói có thể dùng bữa. Ăn những món ăn ngon và giải trí cho Kibo.",
@@ -149,7 +149,7 @@
   },
   "facility-20041": {
     "id": "facility-20041",
-    "title": "lò nung",
+    "title": "Lò Nung",
     "subtitle": "Gia Công",
     "summary": "Một lò nung có khả năng sản xuất thỏi quặng, than củi và lõi lửa có thể được đặt ở khu vực thích hợp trong nhà.",
     "body": "Một lò nung có khả năng sản xuất thỏi quặng, than củi và lõi lửa có thể được đặt ở khu vực thích hợp trong nhà.",
@@ -223,7 +223,7 @@
   },
   "facility-20051": {
     "id": "facility-20051",
-    "title": "nền tảng vũ khí",
+    "title": "Nền Tảng Vũ Khí",
     "subtitle": "Trang Bị",
     "summary": "Một bàn thiết bị đơn giản là đủ để tạo ra những thiết bị đơn giản và thiết thực, có thể đặt ở một khu vực thích hợp trong nhà.",
     "body": "Một bàn thiết bị đơn giản là đủ để tạo ra những thiết bị đơn giản và thiết thực, có thể đặt ở một khu vực thích hợp trong nhà.",
@@ -292,7 +292,7 @@
   },
   "facility-20071": {
     "id": "facility-20071",
-    "title": "bàn tắm nắng",
+    "title": "Bàn Tắm Nắng",
     "subtitle": "Gia Công",
     "summary": "Một chiếc bàn thuộc da có khả năng làm đồ da có thể được đặt ở một khu vực thích hợp trong nhà.",
     "body": "Một chiếc bàn thuộc da có khả năng làm đồ da có thể được đặt ở một khu vực thích hợp trong nhà.",
@@ -366,7 +366,7 @@
   },
   "facility-20081": {
     "id": "facility-20081",
-    "title": "bánh xe quay",
+    "title": "Bánh Xe Quay",
     "subtitle": "Gia Công",
     "summary": "Một bánh xe quay, có khả năng dệt vải, có thể được đặt ở một khu vực thích hợp trong nhà.",
     "body": "Một bánh xe quay, có khả năng dệt vải, có thể được đặt ở một khu vực thích hợp trong nhà.",
@@ -510,11 +510,109 @@
     "category_vi": "Công Trình Gia Viên",
     "image_url": "https://promilia.wiki/media/cbt3-replacements/tex_icon_homebuilding_elementstonefurnace_pixel.png",
     "url": "https://promilia.wiki/home/facility-20091",
-    "slug": "lodanguyento"
+    "slug": "lodanguyento",
+    "craftItems": [
+      {
+        "id": "vihatnguyentoquang",
+        "name": "Vi Hạt Nguyên Tố Quang",
+        "image": "../../assets/materials/vihatnguyentoquang.png",
+        "rarity": 3
+      },
+      {
+        "id": "vihatnguyentoam",
+        "name": "Vi Hạt Nguyên Tố Ám",
+        "image": "../../assets/materials/vihatnguyentoam.png",
+        "rarity": 3
+      },
+      {
+        "id": "vihatnguyenthoa",
+        "name": "Vi Hạt Nguyên Tố Hỏa",
+        "image": "../../assets/materials/vihatnguyenthoa.png",
+        "rarity": 3
+      },
+      {
+        "id": "vihatnguyentodia",
+        "name": "Vi Hạt Nguyên Tố Địa",
+        "image": "../../assets/materials/vihatnguyentodia.png",
+        "rarity": 3
+      },
+      {
+        "id": "vihatnguyentothuy",
+        "name": "Vi Hạt Nguyên Tố Thủy",
+        "image": "../../assets/materials/vihatnguyentothuy.png",
+        "rarity": 3
+      },
+      {
+        "id": "vihatnguyentoloi",
+        "name": "Vi Hạt Nguyên Tố Lôi",
+        "image": "../../assets/materials/vihatnguyentoloi.png",
+        "rarity": 3
+      },
+      {
+        "id": "vihatnguyentophong",
+        "name": "Vi Hạt Nguyên Tố Phong",
+        "image": "../../assets/materials/vihatnguyentophong.png",
+        "rarity": 3
+      },
+      {
+        "id": "vihatnguyentobang",
+        "name": "Vi Hạt Nguyên Tố Băng",
+        "image": "../../assets/materials/vihatnguyentobang.png",
+        "rarity": 3
+      },
+      {
+        "id": "vihatnguyentomoc",
+        "name": "Vi Hạt Nguyên Tố Mộc",
+        "image": "../../assets/materials/vihatnguyentomoc.png",
+        "rarity": 3
+      },
+      {
+        "id": "gochac",
+        "name": "Gỗ Cứng",
+        "image": "../../assets/materials/gochac.png",
+        "rarity": 3
+      },
+      {
+        "id": "kiennham",
+        "name": "Kiên Nham",
+        "image": "../../assets/materials/kiennham.png",
+        "rarity": 3
+      },
+      {
+        "id": "dathunguyenven",
+        "name": "Da Thú Nguyên Vẹn",
+        "image": "../../assets/materials/dathunguyenven.png",
+        "rarity": 3
+      },
+      {
+        "id": "cassiterit",
+        "name": "Quặng Thiểm Tích",
+        "image": "../../assets/materials/cassiterit.png",
+        "rarity": 2
+      },
+      {
+        "id": "anhsangsaoroimanhvun",
+        "name": "Ánh Sáng Sao Rơi Mảnh Vụn",
+        "image": "../../assets/materials/anhsangsaoroimanhvun.png",
+        "rarity": 1
+      },
+      {
+        "id": "quangsatrong",
+        "name": "Quặng Không Thiết",
+        "image": "../../assets/materials/bactrang.png",
+        "rarity": 4
+      },
+      {
+        "id": "hematit",
+        "name": "Quặng Kính Thiết",
+        "image": "../../assets/materials/hematit.png",
+        "rarity": 3
+      }
+    ]
   },
   "facility-20101": {
     "id": "facility-20101",
-    "title": "Bàn giáp",
+    "title": "Bàn Giáp",
     "subtitle": "Trang Bị",
     "summary": "Một giá treo áo giáp đơn giản là đủ để tạo ra những thiết bị đơn giản và thiết thực, có thể đặt ở một khu vực thích hợp trong nhà.",
     "body": "Một giá treo áo giáp đơn giản là đủ để tạo ra những thiết bị đơn giản và thiết thực, có thể đặt ở một khu vực thích hợp trong nhà.",
@@ -583,7 +681,7 @@
   },
   "facility-20141": {
     "id": "facility-20141",
-    "title": "cối xay",
+    "title": "Cối Xay",
     "subtitle": "Gia Công",
     "summary": "Máy xay có thể được đặt ở khu vực thích hợp trong nhà. Có khả năng chế biến mọi loại thực phẩm. Kibo, người điều khiển cối xay đá quay, thường nhắm mắt lại và sử dụng trí tưởng tượng của mình để mang lại ý nghĩa mới cho hành động của mình. Cũng có một số Kibo sẽ thả lỏng tâm trí và chấp nhận thực tế lao động trong những lần luân chuyển lặp đi lặp lại.",
     "body": "Máy xay có thể được đặt ở khu vực thích hợp trong nhà. Có khả năng chế biến mọi loại thực phẩm.\nKibo, người điều khiển cối xay đá quay, thường nhắm mắt lại và sử dụng trí tưởng tượng của mình để mang lại ý nghĩa mới cho hành động của mình.\nCũng có một số Kibo sẽ thả lỏng tâm trí và chấp nhận thực tế lao động trong những lần luân chuyển lặp đi lặp lại.",
@@ -653,7 +751,189 @@
     "category_vi": "Công Trình Gia Viên",
     "image_url": "https://promilia.wiki/media/cbt3-replacements/tex_icon_homebuilding_mill_pixel.png",
     "url": "https://promilia.wiki/home/facility-20141",
-    "slug": "coixay"
+    "slug": "coixay",
+    "craftItems": [
+      {
+        "id": "botmiluamachvangthongthuong",
+        "name": "Bột Lúa Mì Vàng Phổ Thông",
+        "image": "../../assets/materials/botmiperfectgold.png",
+        "rarity": 1
+      },
+      {
+        "id": "botmijinmaichatluongcao",
+        "name": "Bột Lúa Mì Vàng Ưu Tú",
+        "image": "../../assets/materials/botmiperfectgold.png",
+        "rarity": 1
+      },
+      {
+        "id": "botmiluamachvangthuonghang",
+        "name": "Bột Lúa Mì Vàng Trác Việt",
+        "image": "../../assets/materials/botmiperfectgold.png",
+        "rarity": 1
+      },
+      {
+        "id": "botmiperfectgold",
+        "name": "Bột Lúa Mì Vàng Hoàn Mỹ",
+        "image": "../../assets/materials/botmiperfectgold.png",
+        "rarity": 1
+      },
+      {
+        "id": "botmijinmaicaocap",
+        "name": "Bột Lúa Mì Vàng Trân Phẩm",
+        "image": "../../assets/materials/botmiperfectgold.png",
+        "rarity": 1
+      },
+      {
+        "id": "khoainghienhinhtrangluoiliemthuong",
+        "name": "Khoai Trăng Non Nghiền Phổ Thông",
+        "image": "../../assets/materials/khoaitaynghienhinhluoiliemtuyethao.png",
+        "rarity": 1
+      },
+      {
+        "id": "khoaitaynghienhinhluoiliemcaocap",
+        "name": "Khoai Trăng Non Nghiền Ưu Tú",
+        "image": "../../assets/materials/khoaitaynghienhinhluoiliemtuyethao.png",
+        "rarity": 1
+      },
+      {
+        "id": "khoaitaynghienhinhluoiliemtuyethao",
+        "name": "Khoai Trăng Non Nghiền Trác Việt",
+        "image": "../../assets/materials/khoaitaynghienhinhluoiliemtuyethao.png",
+        "rarity": 1
+      },
+      {
+        "id": "khoaitaynghienhinhtrangluoiliemhoanhao",
+        "name": "Khoai Trăng Non Nghiền Hoàn Mỹ",
+        "image": "../../assets/materials/khoaitaynghienhinhluoiliemtuyethao.png",
+        "rarity": 1
+      },
+      {
+        "id": "khoaitaynghienhinhtrangluoiliemcaocap",
+        "name": "Khoai Trăng Non Nghiền Trân Phẩm",
+        "image": "../../assets/materials/khoaitaynghienhinhluoiliemtuyethao.png",
+        "rarity": 1
+      },
+      {
+        "id": "botothoangdaithuong",
+        "name": "Bột Ớt Sói Phổ Thông",
+        "image": "../../assets/materials/bototsoihoanhao.png",
+        "rarity": 1
+      },
+      {
+        "id": "bototdaichatluongcao",
+        "name": "Bột Ớt Sói Ưu Tú",
+        "image": "../../assets/materials/bototsoihoanhao.png",
+        "rarity": 1
+      },
+      {
+        "id": "bototdaithuonghang",
+        "name": "Bột Ớt Sói Trác Việt",
+        "image": "../../assets/materials/bototsoihoanhao.png",
+        "rarity": 1
+      },
+      {
+        "id": "bototsoihoanhao",
+        "name": "Bột Ớt Sói Hoàn Mỹ",
+        "image": "../../assets/materials/bototsoihoanhao.png",
+        "rarity": 1
+      },
+      {
+        "id": "botothoangdacaocap",
+        "name": "Bột Ớt Sói Trân Phẩm",
+        "image": "../../assets/materials/bototsoihoanhao.png",
+        "rarity": 1
+      },
+      {
+        "id": "sotcachuathongthuong",
+        "name": "Sốt Cà Chua Đỏ Phổ Thông",
+        "image": "../../assets/materials/sotcachua.png",
+        "rarity": 1
+      },
+      {
+        "id": "sotcachuachatluongcao",
+        "name": "Sốt Cà Chua Đỏ Ưu Tú",
+        "image": "../../assets/materials/sotcachua.png",
+        "rarity": 1
+      },
+      {
+        "id": "sotcachuatuyethao",
+        "name": "Sốt Cà Chua Đỏ Trác Việt",
+        "image": "../../assets/materials/sotcachua.png",
+        "rarity": 1
+      },
+      {
+        "id": "sotcachuahoanhao",
+        "name": "Sốt Cà Chua Đỏ Hoàn Mỹ",
+        "image": "../../assets/materials/sotcachua.png",
+        "rarity": 1
+      },
+      {
+        "id": "sotcachua",
+        "name": "Sốt Cà Chua Đỏ Trân Phẩm",
+        "image": "../../assets/materials/sotcachua.png",
+        "rarity": 1
+      },
+      {
+        "id": "botngothongthuong",
+        "name": "Bột Ngô Phổ Thông",
+        "image": "../../assets/materials/botngohoanhao.png",
+        "rarity": 1
+      },
+      {
+        "id": "botngochatluongcao",
+        "name": "Bột Ngô Ưu Tú",
+        "image": "../../assets/materials/botngohoanhao.png",
+        "rarity": 1
+      },
+      {
+        "id": "botngothuonghang",
+        "name": "Bột Ngô Trác Việt",
+        "image": "../../assets/materials/botngohoanhao.png",
+        "rarity": 1
+      },
+      {
+        "id": "botngohoanhao",
+        "name": "Bột Ngô Hoàn Mỹ",
+        "image": "../../assets/materials/botngohoanhao.png",
+        "rarity": 1
+      },
+      {
+        "id": "botngocaocap",
+        "name": "Bột Ngô Trân Phẩm",
+        "image": "../../assets/materials/botngohoanhao.png",
+        "rarity": 1
+      },
+      {
+        "id": "botbanhpiahthongthuong",
+        "name": "Bột Quả Pipa Phổ Thông",
+        "image": "../../assets/materials/botperfectpie.png",
+        "rarity": 1
+      },
+      {
+        "id": "botlambanhtartchatluongcao",
+        "name": "Bột Quả Pipa Ưu Tú",
+        "image": "../../assets/materials/botperfectpie.png",
+        "rarity": 1
+      },
+      {
+        "id": "botbanhpiaixuatsac",
+        "name": "Bột Quả Pipa Trác Việt",
+        "image": "../../assets/materials/botperfectpie.png",
+        "rarity": 1
+      },
+      {
+        "id": "botperfectpie",
+        "name": "Bột Quả Pipa Hoàn Mỹ",
+        "image": "../../assets/materials/botperfectpie.png",
+        "rarity": 1
+      },
+      {
+        "id": "botpapicaocap",
+        "name": "Bột Quả Pipa Trân Phẩm",
+        "image": "../../assets/materials/botperfectpie.png",
+        "rarity": 1
+      }
+    ]
   },
   "facility-20161": {
     "id": "facility-20161",
@@ -805,7 +1085,7 @@
   },
   "facility-20201": {
     "id": "facility-20201",
-    "title": "cửa hàng luyện kim",
+    "title": "Cửa Hàng Luyện Kim",
     "subtitle": "Gia Công",
     "summary": "Lò cao có thể sản xuất các thỏi khoáng chất, than củi và lõi lửa cao cấp hơn và có thể được đặt ở một khu vực thích hợp trong nhà.",
     "body": "Lò cao có thể sản xuất các thỏi khoáng chất, than củi và lõi lửa cao cấp hơn và có thể được đặt ở một khu vực thích hợp trong nhà.",
@@ -875,11 +1155,55 @@
     "category_vi": "Công Trình Gia Viên",
     "image_url": "https://promilia.wiki/media/cbt3-replacements/tex_icon_homebuilding_furnacel2_pixel.png",
     "url": "https://promilia.wiki/home/facility-20201",
-    "slug": "cuahangluyenkim"
+    "slug": "cuahangluyenkim",
+    "craftItems": [
+      {
+        "id": "gothan",
+        "name": "Than Gỗ",
+        "image": "../../assets/materials/gothan.png",
+        "rarity": 1
+      },
+      {
+        "id": "gachdabui",
+        "name": "Gạch Trần Thạch",
+        "image": "../../assets/materials/gachdabui.png",
+        "rarity": 1
+      },
+      {
+        "id": "gachdacung",
+        "name": "Gạch Kiên Nham",
+        "image": "../../assets/materials/gachdacung.png",
+        "rarity": 3
+      },
+      {
+        "id": "thoidonggio",
+        "name": "Thỏi Phong Đồng",
+        "image": "../../assets/materials/thoidonggio.png",
+        "rarity": 1
+      },
+      {
+        "id": "thoisatguong",
+        "name": "Thỏi Kính Thiết",
+        "image": "../../assets/materials/thoisatguong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thoisatrong",
+        "name": "Thỏi Không Thiết",
+        "image": "../../assets/materials/thoisatrong.png",
+        "rarity": 4
+      },
+      {
+        "id": "thoidongthanh",
+        "name": "Thỏi Thanh Đồng",
+        "image": "../../assets/materials/thoidongthanh.png",
+        "rarity": 2
+      }
+    ]
   },
   "facility-20211": {
     "id": "facility-20211",
-    "title": "xưởng thuộc da",
+    "title": "Xưởng Thuộc Da",
     "subtitle": "Gia Công",
     "summary": "Một xưởng thuộc da có khả năng sản xuất da tốt có thể được đặt ở một khu vực thích hợp trong nhà.",
     "body": "Một xưởng thuộc da có khả năng sản xuất da tốt có thể được đặt ở một khu vực thích hợp trong nhà.",
@@ -949,11 +1273,25 @@
     "category_vi": "Công Trình Gia Viên",
     "image_url": "https://promilia.wiki/media/cbt3-replacements/tex_icon_homebuilding_tannerymachinel2_pixel.png",
     "url": "https://promilia.wiki/home/facility-20211",
-    "slug": "xuongthuocda"
+    "slug": "xuongthuocda",
+    "craftItems": [
+      {
+        "id": "datho",
+        "name": "Da Thuộc Thô",
+        "image": "../../assets/materials/datho.png",
+        "rarity": 1
+      },
+      {
+        "id": "dathuoctinhxao",
+        "name": "Da Thuộc Tinh Xảo",
+        "image": "../../assets/materials/dathuoctinhxao.png",
+        "rarity": 3
+      }
+    ]
   },
   "facility-20221": {
     "id": "facility-20221",
-    "title": "cửa hàng dệt may",
+    "title": "Cửa Hàng Dệt May",
     "subtitle": "Gia Công",
     "summary": "Một khung dệt có khả năng tạo ra các loại vải dệt mịn có thể được đặt ở một khu vực thích hợp trong nhà.",
     "body": "Một khung dệt có khả năng tạo ra các loại vải dệt mịn có thể được đặt ở một khu vực thích hợp trong nhà.",
@@ -1023,11 +1361,25 @@
     "category_vi": "Công Trình Gia Viên",
     "image_url": "https://promilia.wiki/media/cbt3-replacements/tex_icon_homebuilding_spinningwheell2_pixel.png",
     "url": "https://promilia.wiki/home/facility-20221",
-    "slug": "cuahangdetmay"
+    "slug": "cuahangdetmay",
+    "craftItems": [
+      {
+        "id": "vaibongmay",
+        "name": "Vải Bông Mây",
+        "image": "../../assets/materials/vaibongmay.png",
+        "rarity": 3
+      },
+      {
+        "id": "vaigaidau",
+        "name": "Vải Gai Trăng",
+        "image": "../../assets/materials/vaigaidau.png",
+        "rarity": 1
+      }
+    ]
   },
   "facility-20231": {
     "id": "facility-20231",
-    "title": "phòng thu",
+    "title": "Xưởng Thủ Công",
     "subtitle": "Gia Công",
     "summary": "Bàn làm việc chế tạo, có khả năng chế tạo các tòa nhà, đồ trang trí, công cụ và yên ngựa cao cấp hơn, có thể được đặt ở một khu vực thích hợp trong nhà.",
     "body": "Bàn làm việc chế tạo, có khả năng chế tạo các tòa nhà, đồ trang trí, công cụ và yên ngựa cao cấp hơn, có thể được đặt ở một khu vực thích hợp trong nhà.",
@@ -1097,11 +1449,12 @@
     "category_vi": "Công Trình Gia Viên",
     "image_url": "https://promilia.wiki/media/cbt3-replacements/tex_icon_homebuilding_workbenchl2_pixel.png",
     "url": "https://promilia.wiki/home/facility-20231",
-    "slug": "phongthu"
+    "slug": "phongthu",
+    "craftItems": []
   },
   "facility-20241": {
     "id": "facility-20241",
-    "title": "tiệm rèn",
+    "title": "Tiệm Rèn",
     "subtitle": "Trang Bị",
     "summary": "Một chiếc máy tiện rèn, được trang bị nhiều loại công cụ mài và rèn tinh xảo, có khả năng tạo ra những loại vũ khí tiên tiến hơn, có thể được đặt ở khu vực thích hợp trong nhà.",
     "body": "Một chiếc máy tiện rèn, được trang bị nhiều loại công cụ mài và rèn tinh xảo, có khả năng tạo ra những loại vũ khí tiên tiến hơn, có thể được đặt ở khu vực thích hợp trong nhà.",
@@ -1175,7 +1528,7 @@
   },
   "facility-20251": {
     "id": "facility-20251",
-    "title": "Cửa hàng áo giáp",
+    "title": "Cửa Hàng Áo Giáp",
     "subtitle": "Trang Bị",
     "summary": "Một cửa hàng áo giáp mở rộng và bổ sung thêm một nhà kho dựa trên bàn áo giáp, có thể sản xuất áo giáp cấp cao hơn và có thể đặt ở khu vực thích hợp trong nhà.",
     "body": "Một cửa hàng áo giáp mở rộng và bổ sung thêm một nhà kho dựa trên bàn áo giáp, có thể sản xuất áo giáp cấp cao hơn và có thể đặt ở khu vực thích hợp trong nhà.",
@@ -1244,7 +1597,7 @@
   },
   "facility-20271": {
     "id": "facility-20271",
-    "title": "Nhà hàng",
+    "title": "Nhà Hàng",
     "subtitle": "Nấu Ăn",
     "summary": "Một tiệm nấu ăn có thể chế biến những món ăn cao cấp và có thể đặt ở một khu vực thích hợp trong nhà bạn.",
     "body": "Một tiệm nấu ăn có thể chế biến những món ăn cao cấp và có thể đặt ở một khu vực thích hợp trong nhà bạn.",
@@ -1314,7 +1667,1269 @@
     "category_vi": "Công Trình Gia Viên",
     "image_url": "https://promilia.wiki/media/cbt3-replacements/tex_icon_homebuilding_cookingpotl2_pixel.png",
     "url": "https://promilia.wiki/home/facility-20271",
-    "slug": "nhahang"
+    "slug": "nhahang",
+    "craftItems": [
+      {
+        "id": "banhmijinmaiphothong",
+        "name": "Bánh Mì Jinmai Phổ Thông",
+        "image": "../../assets/materials/banhmijinmaiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhmijinmaiuutu",
+        "name": "Bánh Mì Jinmai Ưu Tú",
+        "image": "../../assets/materials/banhmijinmaiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhmijinmaitracviet",
+        "name": "Bánh Mì Jinmai Trác Việt",
+        "image": "../../assets/materials/banhmijinmaiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhmijinmaihoanmy",
+        "name": "Bánh Mì Jinmai Hoàn Mỹ",
+        "image": "../../assets/materials/banhmijinmaiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhmijinmaitranpham",
+        "name": "Bánh Mì Jinmai Trân Phẩm",
+        "image": "../../assets/materials/banhmijinmaiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhngochienphothong",
+        "name": "Bánh Ngô Chiên Phổ Thông",
+        "image": "../../assets/materials/banhngochienphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhngochienuutu",
+        "name": "Bánh Ngô Chiên Ưu Tú",
+        "image": "../../assets/materials/banhngochienphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhngochientracviet",
+        "name": "Bánh Ngô Chiên Trác Việt",
+        "image": "../../assets/materials/banhngochienphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhngochienhoanmy",
+        "name": "Bánh Ngô Chiên Hoàn Mỹ",
+        "image": "../../assets/materials/banhngochienphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhngochientranpham",
+        "name": "Bánh Ngô Chiên Trân Phẩm",
+        "image": "../../assets/materials/banhngochienphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "bongngobatngophothong",
+        "name": "Bỏng Ngô Bất Ngờ Phổ Thông",
+        "image": "../../assets/materials/bongngobatngophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "bongngobatngouutu",
+        "name": "Bỏng Ngô Bất Ngờ Ưu Tú",
+        "image": "../../assets/materials/bongngobatngophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "bongngobatngotracviet",
+        "name": "Bỏng Ngô Bất Ngờ Trác Việt",
+        "image": "../../assets/materials/bongngobatngophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "bongngobatngohoanmy",
+        "name": "Bỏng Ngô Bất Ngờ Hoàn Mỹ",
+        "image": "../../assets/materials/bongngobatngophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "bongngobatngotranpham",
+        "name": "Bỏng Ngô Bất Ngờ Trân Phẩm",
+        "image": "../../assets/materials/bongngobatngophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhcuonthitgiacamphothong",
+        "name": "Bánh Cuốn Thịt Gia Cầm Phổ Thông",
+        "image": "../../assets/materials/banhcuonthitgiacamphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhcuonthitgiacamuutu",
+        "name": "Bánh Cuốn Thịt Gia Cầm Ưu Tú",
+        "image": "../../assets/materials/banhcuonthitgiacamphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhcuonthitgiacamtracviet",
+        "name": "Bánh Cuốn Thịt Gia Cầm Trác Việt",
+        "image": "../../assets/materials/banhcuonthitgiacamphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhcuonthitgiacamhoanmy",
+        "name": "Bánh Cuốn Thịt Gia Cầm Hoàn Mỹ",
+        "image": "../../assets/materials/banhcuonthitgiacamphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhcuonthitgiacamtranpham",
+        "name": "Bánh Cuốn Thịt Gia Cầm Trân Phẩm",
+        "image": "../../assets/materials/banhcuonthitgiacamphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "thitnuongthanmiengtophothong",
+        "name": "Thịt Nướng Than Miếng To Phổ Thông",
+        "image": "../../assets/materials/thitnuongthanmiengtophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "thitnuongthanmiengtouutu",
+        "name": "Thịt Nướng Than Miếng To Ưu Tú",
+        "image": "../../assets/materials/thitnuongthanmiengtophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "thitnuongthanmiengtotracviet",
+        "name": "Thịt Nướng Than Miếng To Trác Việt",
+        "image": "../../assets/materials/thitnuongthanmiengtophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "thitnuongthanmiengtohoanmy",
+        "name": "Thịt Nướng Than Miếng To Hoàn Mỹ",
+        "image": "../../assets/materials/thitnuongthanmiengtophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "thitnuongthanmiengtotranpham",
+        "name": "Thịt Nướng Than Miếng To Trân Phẩm",
+        "image": "../../assets/materials/thitnuongthanmiengtophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhtrungcuonphothong",
+        "name": "Bánh Trứng Cuộn Phổ Thông",
+        "image": "../../assets/materials/banhtrungcuonphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhtrungcuonuutu",
+        "name": "Bánh Trứng Cuộn Ưu Tú",
+        "image": "../../assets/materials/banhtrungcuonphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhtrungcuontracviet",
+        "name": "Bánh Trứng Cuộn Trác Việt",
+        "image": "../../assets/materials/banhtrungcuonphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhtrungcuonhoanmy",
+        "name": "Bánh Trứng Cuộn Hoàn Mỹ",
+        "image": "../../assets/materials/banhtrungcuonphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhtrungcuontranpham",
+        "name": "Bánh Trứng Cuộn Trân Phẩm",
+        "image": "../../assets/materials/banhtrungcuonphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoaitaynghienbosuaphothong",
+        "name": "Khoai Tây Nghiền Bơ Sữa Phổ Thông",
+        "image": "../../assets/materials/khoaitaynghienbosuaphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoaitaynghienbosuauutu",
+        "name": "Khoai Tây Nghiền Bơ Sữa Ưu Tú",
+        "image": "../../assets/materials/khoaitaynghienbosuaphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoaitaynghienbosuatracviet",
+        "name": "Khoai Tây Nghiền Bơ Sữa Trác Việt",
+        "image": "../../assets/materials/khoaitaynghienbosuaphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoaitaynghienbosuahoanmy",
+        "name": "Khoai Tây Nghiền Bơ Sữa Hoàn Mỹ",
+        "image": "../../assets/materials/khoaitaynghienbosuaphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoaitaynghienbosuatranpham",
+        "name": "Khoai Tây Nghiền Bơ Sữa Trân Phẩm",
+        "image": "../../assets/materials/khoaitaynghienbosuaphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "nuocsotcachuadophothong",
+        "name": "Nước Sốt Cà Chua Đỏ Phổ Thông",
+        "image": "../../assets/materials/nuocsotcachuadophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "nuocsotcachuadouutu",
+        "name": "Nước Sốt Cà Chua Đỏ Ưu Tú",
+        "image": "../../assets/materials/nuocsotcachuadophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "nuocsotcachuadotracviet",
+        "name": "Nước Sốt Cà Chua Đỏ Trác Việt",
+        "image": "../../assets/materials/nuocsotcachuadophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "nuocsotcachuadohoanmy",
+        "name": "Nước Sốt Cà Chua Đỏ Hoàn Mỹ",
+        "image": "../../assets/materials/nuocsotcachuadophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "nuocsotcachuadotranpham",
+        "name": "Nước Sốt Cà Chua Đỏ Trân Phẩm",
+        "image": "../../assets/materials/nuocsotcachuadophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "thitviensotcachuaphothong",
+        "name": "Thịt Viên Sốt Cà Chua Phổ Thông",
+        "image": "../../assets/materials/thitviensotcachuaphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "thitviensotcachuauutu",
+        "name": "Thịt Viên Sốt Cà Chua Ưu Tú",
+        "image": "../../assets/materials/thitviensotcachuaphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "thitviensotcachuatracviet",
+        "name": "Thịt Viên Sốt Cà Chua Trác Việt",
+        "image": "../../assets/materials/thitviensotcachuaphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "thitviensotcachuahoanmy",
+        "name": "Thịt Viên Sốt Cà Chua Hoàn Mỹ",
+        "image": "../../assets/materials/thitviensotcachuaphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "thitviensotcachuatranpham",
+        "name": "Thịt Viên Sốt Cà Chua Trân Phẩm",
+        "image": "../../assets/materials/thitviensotcachuaphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "monhamamapphothong",
+        "name": "Món Hầm Ấm Áp Phổ Thông",
+        "image": "../../assets/materials/monhamamapphothong.png",
+        "rarity": 5
+      },
+      {
+        "id": "monhamamapuutu",
+        "name": "Món Hầm Ấm Áp Ưu Tú",
+        "image": "../../assets/materials/monhamamapphothong.png",
+        "rarity": 5
+      },
+      {
+        "id": "monhamamaptracviet",
+        "name": "Món Hầm Ấm Áp Trác Việt",
+        "image": "../../assets/materials/monhamamapphothong.png",
+        "rarity": 5
+      },
+      {
+        "id": "monhamamaphoanmy",
+        "name": "Món Hầm Ấm Áp Hoàn Mỹ",
+        "image": "../../assets/materials/monhamamapphothong.png",
+        "rarity": 5
+      },
+      {
+        "id": "monhamamaptranpham",
+        "name": "Món Hầm Ấm Áp Trân Phẩm",
+        "image": "../../assets/materials/monhamamapphothong.png",
+        "rarity": 5
+      },
+      {
+        "id": "suonhamsotdophothong",
+        "name": "Sườn Hầm Sốt Đỏ Phổ Thông",
+        "image": "../../assets/materials/suonhamsotdophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "suonhamsotdouutu",
+        "name": "Sườn Hầm Sốt Đỏ Ưu Tú",
+        "image": "../../assets/materials/suonhamsotdophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "suonhamsotdotracviet",
+        "name": "Sườn Hầm Sốt Đỏ Trác Việt",
+        "image": "../../assets/materials/suonhamsotdophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "suonhamsotdohoanmy",
+        "name": "Sườn Hầm Sốt Đỏ Hoàn Mỹ",
+        "image": "../../assets/materials/suonhamsotdophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "suonhamsotdotranpham",
+        "name": "Sườn Hầm Sốt Đỏ Trân Phẩm",
+        "image": "../../assets/materials/suonhamsotdophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thithamtrangnonphothong",
+        "name": "Thịt Hầm Trăng Non Phổ Thông",
+        "image": "../../assets/materials/thithamtrangnonphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thithamtrangnonuutu",
+        "name": "Thịt Hầm Trăng Non Ưu Tú",
+        "image": "../../assets/materials/thithamtrangnonphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thithamtrangnontracviet",
+        "name": "Thịt Hầm Trăng Non Trác Việt",
+        "image": "../../assets/materials/thithamtrangnonphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thithamtrangnonhoanmy",
+        "name": "Thịt Hầm Trăng Non Hoàn Mỹ",
+        "image": "../../assets/materials/thithamtrangnonphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thithamtrangnontranpham",
+        "name": "Thịt Hầm Trăng Non Trân Phẩm",
+        "image": "../../assets/materials/thithamtrangnonphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoailangrangsoiphothong",
+        "name": "Khoai Lang Răng Sói Phổ Thông",
+        "image": "../../assets/materials/khoailangrangsoiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoailangrangsoiuutu",
+        "name": "Khoai Lang Răng Sói Ưu Tú",
+        "image": "../../assets/materials/khoailangrangsoiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoailangrangsoitracviet",
+        "name": "Khoai Lang Răng Sói Trác Việt",
+        "image": "../../assets/materials/khoailangrangsoiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoailangrangsoihoanmy",
+        "name": "Khoai Lang Răng Sói Hoàn Mỹ",
+        "image": "../../assets/materials/khoailangrangsoiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoailangrangsoitranpham",
+        "name": "Khoai Lang Răng Sói Trân Phẩm",
+        "image": "../../assets/materials/khoailangrangsoiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "xiennuongvisharuruphothong",
+        "name": "Xiên Nướng Vị Sharuru Phổ Thông",
+        "image": "../../assets/materials/xiennuongvisharuruphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "xiennuongvisharuruuutu",
+        "name": "Xiên Nướng Vị Sharuru Ưu Tú",
+        "image": "../../assets/materials/xiennuongvisharuruphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "xiennuongvisharurutracviet",
+        "name": "Xiên Nướng Vị Sharuru Trác Việt",
+        "image": "../../assets/materials/xiennuongvisharuruphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "xiennuongvisharuruhoanmy",
+        "name": "Xiên Nướng Vị Sharuru Hoàn Mỹ",
+        "image": "../../assets/materials/xiennuongvisharuruphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "xiennuongvisharurutranpham",
+        "name": "Xiên Nướng Vị Sharuru Trân Phẩm",
+        "image": "../../assets/materials/xiennuongvisharuruphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "duamuoivingotphothong",
+        "name": "Dưa Muối Vị Ngọt Phổ Thông",
+        "image": "../../assets/materials/duamuoivingotphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "duamuoivingotuutu",
+        "name": "Dưa Muối Vị Ngọt Ưu Tú",
+        "image": "../../assets/materials/duamuoivingotphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "duamuoivingottracviet",
+        "name": "Dưa Muối Vị Ngọt Trác Việt",
+        "image": "../../assets/materials/duamuoivingotphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "duamuoivingothoanmy",
+        "name": "Dưa Muối Vị Ngọt Hoàn Mỹ",
+        "image": "../../assets/materials/duamuoivingotphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "duamuoivingottranpham",
+        "name": "Dưa Muối Vị Ngọt Trân Phẩm",
+        "image": "../../assets/materials/duamuoivingotphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "misotcachuadamdaphothong",
+        "name": "Mì Sốt Cà Chua Đậm Đà Phổ Thông",
+        "image": "../../assets/materials/misotcachuadamdaphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "misotcachuadamdauutu",
+        "name": "Mì Sốt Cà Chua Đậm Đà Ưu Tú",
+        "image": "../../assets/materials/misotcachuadamdaphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "misotcachuadamdatracviet",
+        "name": "Mì Sốt Cà Chua Đậm Đà Trác Việt",
+        "image": "../../assets/materials/misotcachuadamdaphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "misotcachuadamdahoanmy",
+        "name": "Mì Sốt Cà Chua Đậm Đà Hoàn Mỹ",
+        "image": "../../assets/materials/misotcachuadamdaphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "misotcachuadamdatranpham",
+        "name": "Mì Sốt Cà Chua Đậm Đà Trân Phẩm",
+        "image": "../../assets/materials/misotcachuadamdaphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "supsuonhamcudenphothong",
+        "name": "Súp Sườn Hầm Củ Dền Phổ Thông",
+        "image": "../../assets/materials/supsuonhamcudenphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "supsuonhamcudenuutu",
+        "name": "Súp Sườn Hầm Củ Dền Ưu Tú",
+        "image": "../../assets/materials/supsuonhamcudenphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "supsuonhamcudentracviet",
+        "name": "Súp Sườn Hầm Củ Dền Trác Việt",
+        "image": "../../assets/materials/supsuonhamcudenphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "supsuonhamcudenhoanmy",
+        "name": "Súp Sườn Hầm Củ Dền Hoàn Mỹ",
+        "image": "../../assets/materials/supsuonhamcudenphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "supsuonhamcudentranpham",
+        "name": "Súp Sườn Hầm Củ Dền Trân Phẩm",
+        "image": "../../assets/materials/supsuonhamcudenphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhcrepeduigavangphothong",
+        "name": "Bánh Crepe Đùi Gà Vàng Phổ Thông",
+        "image": "../../assets/materials/banhcrepeduigavangphothong.png",
+        "rarity": 5
+      },
+      {
+        "id": "banhcrepeduigavanguutu",
+        "name": "Bánh Crepe Đùi Gà Vàng Ưu Tú",
+        "image": "../../assets/materials/banhcrepeduigavangphothong.png",
+        "rarity": 5
+      },
+      {
+        "id": "banhcrepeduigavangtracviet",
+        "name": "Bánh Crepe Đùi Gà Vàng Trác Việt",
+        "image": "../../assets/materials/banhcrepeduigavangphothong.png",
+        "rarity": 5
+      },
+      {
+        "id": "banhcrepeduigavanghoanmy",
+        "name": "Bánh Crepe Đùi Gà Vàng Hoàn Mỹ",
+        "image": "../../assets/materials/banhcrepeduigavangphothong.png",
+        "rarity": 5
+      },
+      {
+        "id": "banhcrepeduigavangtranpham",
+        "name": "Bánh Crepe Đùi Gà Vàng Trân Phẩm",
+        "image": "../../assets/materials/banhcrepeduigavangphothong.png",
+        "rarity": 5
+      },
+      {
+        "id": "trungnuongdamviphothong",
+        "name": "Trứng Nướng Đậm Vị Phổ Thông",
+        "image": "../../assets/materials/trungnuongdamviphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "trungnuongdamviuutu",
+        "name": "Trứng Nướng Đậm Vị Ưu Tú",
+        "image": "../../assets/materials/trungnuongdamviphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "trungnuongdamvitracviet",
+        "name": "Trứng Nướng Đậm Vị Trác Việt",
+        "image": "../../assets/materials/trungnuongdamviphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "trungnuongdamvihoanmy",
+        "name": "Trứng Nướng Đậm Vị Hoàn Mỹ",
+        "image": "../../assets/materials/trungnuongdamviphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "trungnuongdamvitranpham",
+        "name": "Trứng Nướng Đậm Vị Trân Phẩm",
+        "image": "../../assets/materials/trungnuongdamviphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhbotlocnhanmanphannhophothong",
+        "name": "Bánh Bột Lọc Nhân Mặn (Phần Nhỏ) Phổ Thông",
+        "image": "../../assets/materials/banhbotlocnhanmanphannhophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhbotlocnhanmanphannhouutu",
+        "name": "Bánh Bột Lọc Nhân Mặn (Phần Nhỏ) Ưu Tú",
+        "image": "../../assets/materials/banhbotlocnhanmanphannhophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhbotlocnhanmanphannhotracviet",
+        "name": "Bánh Bột Lọc Nhân Mặn (Phần Nhỏ) Trác Việt",
+        "image": "../../assets/materials/banhbotlocnhanmanphannhophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhbotlocnhanmanphannhohoanmy",
+        "name": "Bánh Bột Lọc Nhân Mặn (Phần Nhỏ) Hoàn Mỹ",
+        "image": "../../assets/materials/banhbotlocnhanmanphannhophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhbotlocnhanmanphannhotranpham",
+        "name": "Bánh Bột Lọc Nhân Mặn (Phần Nhỏ) Trân Phẩm",
+        "image": "../../assets/materials/banhbotlocnhanmanphannhophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "saladtuoimatphothong",
+        "name": "Salad Tươi Mát Phổ Thông",
+        "image": "../../assets/materials/saladtuoimatphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "saladtuoimatuutu",
+        "name": "Salad Tươi Mát Ưu Tú",
+        "image": "../../assets/materials/saladtuoimatphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "saladtuoimattracviet",
+        "name": "Salad Tươi Mát Trác Việt",
+        "image": "../../assets/materials/saladtuoimatphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "saladtuoimathoanmy",
+        "name": "Salad Tươi Mát Hoàn Mỹ",
+        "image": "../../assets/materials/saladtuoimatphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "saladtuoimattranpham",
+        "name": "Salad Tươi Mát Trân Phẩm",
+        "image": "../../assets/materials/saladtuoimatphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "giothoiquaruongluamiphothong",
+        "name": "Gió Thổi Qua Ruộng Lúa Mì Phổ Thông",
+        "image": "../../assets/materials/giothoiquaruongluamiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "giothoiquaruongluamiuutu",
+        "name": "Gió Thổi Qua Ruộng Lúa Mì Ưu Tú",
+        "image": "../../assets/materials/giothoiquaruongluamiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "giothoiquaruongluamitracviet",
+        "name": "Gió Thổi Qua Ruộng Lúa Mì Trác Việt",
+        "image": "../../assets/materials/giothoiquaruongluamiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "giothoiquaruongluamihoanmy",
+        "name": "Gió Thổi Qua Ruộng Lúa Mì Hoàn Mỹ",
+        "image": "../../assets/materials/giothoiquaruongluamiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "giothoiquaruongluamitranpham",
+        "name": "Gió Thổi Qua Ruộng Lúa Mì Trân Phẩm",
+        "image": "../../assets/materials/giothoiquaruongluamiphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "andiendoidaophothong",
+        "name": "Ân Điển Dồi Dào Phổ Thông",
+        "image": "../../assets/materials/andiendoidaophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "andiendoidaouutu",
+        "name": "Ân Điển Dồi Dào Ưu Tú",
+        "image": "../../assets/materials/andiendoidaophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "andiendoidaotracviet",
+        "name": "Ân Điển Dồi Dào Trác Việt",
+        "image": "../../assets/materials/andiendoidaophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "andiendoidaohoanmy",
+        "name": "Ân Điển Dồi Dào Hoàn Mỹ",
+        "image": "../../assets/materials/andiendoidaophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "andiendoidaotranpham",
+        "name": "Ân Điển Dồi Dào Trân Phẩm",
+        "image": "../../assets/materials/andiendoidaophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "banhjackbingophothong",
+        "name": "Bánh Jack Bí Ngô Phổ Thông",
+        "image": "../../assets/materials/banhjackbingophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "banhjackbingouutu",
+        "name": "Bánh Jack Bí Ngô Ưu Tú",
+        "image": "../../assets/materials/banhjackbingophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "banhjackbingotracviet",
+        "name": "Bánh Jack Bí Ngô Trác Việt",
+        "image": "../../assets/materials/banhjackbingophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "banhjackbingohoanmy",
+        "name": "Bánh Jack Bí Ngô Hoàn Mỹ",
+        "image": "../../assets/materials/banhjackbingophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "banhjackbingotranpham",
+        "name": "Bánh Jack Bí Ngô Trân Phẩm",
+        "image": "../../assets/materials/banhjackbingophothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "keodeomaybongbenhphothong",
+        "name": "Kẹo Dẻo Mây Bồng Bềnh Phổ Thông",
+        "image": "../../assets/materials/keodeomaybongbenhphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "keodeomaybongbenhuutu",
+        "name": "Kẹo Dẻo Mây Bồng Bềnh Ưu Tú",
+        "image": "../../assets/materials/keodeomaybongbenhphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "keodeomaybongbenhtracviet",
+        "name": "Kẹo Dẻo Mây Bồng Bềnh Trác Việt",
+        "image": "../../assets/materials/keodeomaybongbenhphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "keodeomaybongbenhhoanmy",
+        "name": "Kẹo Dẻo Mây Bồng Bềnh Hoàn Mỹ",
+        "image": "../../assets/materials/keodeomaybongbenhphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "keodeomaybongbenhtranpham",
+        "name": "Kẹo Dẻo Mây Bồng Bềnh Trân Phẩm",
+        "image": "../../assets/materials/keodeomaybongbenhphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "phongcachdongquemuathuphothong",
+        "name": "Phong Cách Đồng Quê Mùa Thu Phổ Thông",
+        "image": "../../assets/materials/phongcachdongquemuathuphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "phongcachdongquemuathuuutu",
+        "name": "Phong Cách Đồng Quê Mùa Thu Ưu Tú",
+        "image": "../../assets/materials/phongcachdongquemuathuphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "phongcachdongquemuathutracviet",
+        "name": "Phong Cách Đồng Quê Mùa Thu Trác Việt",
+        "image": "../../assets/materials/phongcachdongquemuathuphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "phongcachdongquemuathuhoanmy",
+        "name": "Phong Cách Đồng Quê Mùa Thu Hoàn Mỹ",
+        "image": "../../assets/materials/phongcachdongquemuathuphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "phongcachdongquemuathutranpham",
+        "name": "Phong Cách Đồng Quê Mùa Thu Trân Phẩm",
+        "image": "../../assets/materials/phongcachdongquemuathuphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhbaobingotronvophothong",
+        "name": "Bánh Bao Bí Ngô Tròn Vo Phổ Thông",
+        "image": "../../assets/materials/banhbaobingotronvophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhbaobingotronvouutu",
+        "name": "Bánh Bao Bí Ngô Tròn Vo Ưu Tú",
+        "image": "../../assets/materials/banhbaobingotronvophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhbaobingotronvotracviet",
+        "name": "Bánh Bao Bí Ngô Tròn Vo Trác Việt",
+        "image": "../../assets/materials/banhbaobingotronvophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhbaobingotronvohoanmy",
+        "name": "Bánh Bao Bí Ngô Tròn Vo Hoàn Mỹ",
+        "image": "../../assets/materials/banhbaobingotronvophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhbaobingotronvotranpham",
+        "name": "Bánh Bao Bí Ngô Tròn Vo Trân Phẩm",
+        "image": "../../assets/materials/banhbaobingotronvophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "keopapibicolorphothong",
+        "name": "Kẹo Papi Bicolor Phổ Thông",
+        "image": "../../assets/materials/keopapibicolorphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "keopapibicoloruutu",
+        "name": "Kẹo Papi Bicolor Ưu Tú",
+        "image": "../../assets/materials/keopapibicolorphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "keopapibicolortracviet",
+        "name": "Kẹo Papi Bicolor Trác Việt",
+        "image": "../../assets/materials/keopapibicolorphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "keopapibicolorhoanmy",
+        "name": "Kẹo Papi Bicolor Hoàn Mỹ",
+        "image": "../../assets/materials/keopapibicolorphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "keopapibicolortranpham",
+        "name": "Kẹo Papi Bicolor Trân Phẩm",
+        "image": "../../assets/materials/keopapibicolorphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "monanboduonglulukkasuadoi",
+        "name": "Món Ăn Bổ Dưỡng Lulukka (sửa Đổi)",
+        "image": "../../assets/materials/monanboduonglulukkasuadoi.png",
+        "rarity": 2
+      },
+      {
+        "id": "buaandinhduonglulukkaphothong",
+        "name": "Bữa Ăn Dinh Dưỡng Lulukka Phổ Thông",
+        "image": "../../assets/materials/buaandinhduonglulukkaphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "buaandinhduonglulukkauutu",
+        "name": "Bữa Ăn Dinh Dưỡng Lulukka Ưu Tú",
+        "image": "../../assets/materials/buaandinhduonglulukkaphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "buaandinhduonglulukkatracviet",
+        "name": "Bữa Ăn Dinh Dưỡng Lulukka Trác Việt",
+        "image": "../../assets/materials/buaandinhduonglulukkaphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "buaandinhduonglulukkahoanmy",
+        "name": "Bữa Ăn Dinh Dưỡng Lulukka Hoàn Mỹ",
+        "image": "../../assets/materials/buaandinhduonglulukkaphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "buaandinhduonglulukkatranpham",
+        "name": "Bữa Ăn Dinh Dưỡng Lulukka Trân Phẩm",
+        "image": "../../assets/materials/buaandinhduonglulukkaphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "chathittrangcuanguoigianglamphothong",
+        "name": "Chả Thịt Trắng Của Người Giáng Lâm Phổ Thông",
+        "image": "../../assets/materials/chathittrangcuanguoigianglamphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "chathittrangcuanguoigianglamuutu",
+        "name": "Chả Thịt Trắng Của Người Giáng Lâm Ưu Tú",
+        "image": "../../assets/materials/chathittrangcuanguoigianglamphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "chathittrangcuanguoigianglamtracviet",
+        "name": "Chả Thịt Trắng Của Người Giáng Lâm Trác Việt",
+        "image": "../../assets/materials/chathittrangcuanguoigianglamphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "chathittrangcuanguoigianglamhoanmy",
+        "name": "Chả Thịt Trắng Của Người Giáng Lâm Hoàn Mỹ",
+        "image": "../../assets/materials/chathittrangcuanguoigianglamphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "chathittrangcuanguoigianglamtranpham",
+        "name": "Chả Thịt Trắng Của Người Giáng Lâm Trân Phẩm",
+        "image": "../../assets/materials/chathittrangcuanguoigianglamphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "matcachuabidophothong",
+        "name": "Mật Cà Chua Bi Đỏ Phổ Thông",
+        "image": "../../assets/materials/matcachuabidophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "matcachuabidouutu",
+        "name": "Mật Cà Chua Bi Đỏ Ưu Tú",
+        "image": "../../assets/materials/matcachuabidophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "matcachuabidotracviet",
+        "name": "Mật Cà Chua Bi Đỏ Trác Việt",
+        "image": "../../assets/materials/matcachuabidophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "matcachuabidohoanmy",
+        "name": "Mật Cà Chua Bi Đỏ Hoàn Mỹ",
+        "image": "../../assets/materials/matcachuabidophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "matcachuabidotranpham",
+        "name": "Mật Cà Chua Bi Đỏ Trân Phẩm",
+        "image": "../../assets/materials/matcachuabidophothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "loithithamvangdo",
+        "name": "Lời Thì Thầm Vàng Đỏ",
+        "image": "../../assets/materials/loithithamvangdo.png",
+        "rarity": 2
+      },
+      {
+        "id": "thithamnuocsotphothong",
+        "name": "Thịt Hầm Nước Sốt Phổ Thông",
+        "image": "../../assets/materials/thithamnuocsotphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thithamnuocsotuutu",
+        "name": "Thịt Hầm Nước Sốt Ưu Tú",
+        "image": "../../assets/materials/thithamnuocsotphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thithamnuocsottracviet",
+        "name": "Thịt Hầm Nước Sốt Trác Việt",
+        "image": "../../assets/materials/thithamnuocsotphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thithamnuocsothoanmy",
+        "name": "Thịt Hầm Nước Sốt Hoàn Mỹ",
+        "image": "../../assets/materials/thithamnuocsotphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thithamnuocsottranpham",
+        "name": "Thịt Hầm Nước Sốt Trân Phẩm",
+        "image": "../../assets/materials/thithamnuocsotphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhsoufflechimen",
+        "name": "Bánh Soufflé Chim Én",
+        "image": "../../assets/materials/banhsoufflechimen.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhquybophothong",
+        "name": "Bánh Quy Bơ Phổ Thông",
+        "image": "../../assets/materials/banhquybophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhquybouutu",
+        "name": "Bánh Quy Bơ Ưu Tú",
+        "image": "../../assets/materials/banhquybophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhquybotracviet",
+        "name": "Bánh Quy Bơ Trác Việt",
+        "image": "../../assets/materials/banhquybophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhquybohoanmy",
+        "name": "Bánh Quy Bơ Hoàn Mỹ",
+        "image": "../../assets/materials/banhquybophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhquybotranpham",
+        "name": "Bánh Quy Bơ Trân Phẩm",
+        "image": "../../assets/materials/banhquybophothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoailangtimnghienphothong",
+        "name": "Khoai Lang Tím Nghiền Phổ Thông",
+        "image": "../../assets/materials/khoailangtimnghienphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "khoailangtimnghienuutu",
+        "name": "Khoai Lang Tím Nghiền Ưu Tú",
+        "image": "../../assets/materials/khoailangtimnghienphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "khoailangtimnghientracviet",
+        "name": "Khoai Lang Tím Nghiền Trác Việt",
+        "image": "../../assets/materials/khoailangtimnghienphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "khoailangtimnghienhoanmy",
+        "name": "Khoai Lang Tím Nghiền Hoàn Mỹ",
+        "image": "../../assets/materials/khoailangtimnghienphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "khoailangtimnghientranpham",
+        "name": "Khoai Lang Tím Nghiền Trân Phẩm",
+        "image": "../../assets/materials/khoailangtimnghienphothong.png",
+        "rarity": 4
+      },
+      {
+        "id": "chaynhanhphothong",
+        "name": "Chạy Nhanh Phổ Thông",
+        "image": "../../assets/materials/chaynhanhphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "chaynhanhuutu",
+        "name": "Chạy Nhanh Ưu Tú",
+        "image": "../../assets/materials/chaynhanhphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "chaynhanhtracviet",
+        "name": "Chạy Nhanh Trác Việt",
+        "image": "../../assets/materials/chaynhanhphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "chaynhanhhoanmy",
+        "name": "Chạy Nhanh Hoàn Mỹ",
+        "image": "../../assets/materials/chaynhanhphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "chaynhanhtranpham",
+        "name": "Chạy Nhanh Trân Phẩm",
+        "image": "../../assets/materials/chaynhanhphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khoaitayhinhtrangluoiliemsotmatongphothong",
+        "name": "Khoai Tây Hình Trăng Lưỡi Liềm Sốt Mật Ong Phổ Thông",
+        "image": "../../assets/materials/khoaitayhinhtrangluoiliemsotmatongphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "khoaitayhinhtrangluoiliemsotmatonguutu",
+        "name": "Khoai Tây Hình Trăng Lưỡi Liềm Sốt Mật Ong Ưu Tú",
+        "image": "../../assets/materials/khoaitayhinhtrangluoiliemsotmatongphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "khoaitayhinhtrangluoiliemsotmatongtracviet",
+        "name": "Khoai Tây Hình Trăng Lưỡi Liềm Sốt Mật Ong Trác Việt",
+        "image": "../../assets/materials/khoaitayhinhtrangluoiliemsotmatongphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "khoaitayhinhtrangluoiliemsotmatonghoanmy",
+        "name": "Khoai Tây Hình Trăng Lưỡi Liềm Sốt Mật Ong Hoàn Mỹ",
+        "image": "../../assets/materials/khoaitayhinhtrangluoiliemsotmatongphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "khoaitayhinhtrangluoiliemsotmatongtranpham",
+        "name": "Khoai Tây Hình Trăng Lưỡi Liềm Sốt Mật Ong Trân Phẩm",
+        "image": "../../assets/materials/khoaitayhinhtrangluoiliemsotmatongphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "nuochoabahoa",
+        "name": "Nước Hoa Ba Hoa",
+        "image": "../../assets/materials/nuochoabahoa.png",
+        "rarity": 3
+      },
+      {
+        "id": "luamiquademphothong",
+        "name": "Lúa Mì Qua Đêm Phổ Thông",
+        "image": "../../assets/materials/luamiquademphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "luamiquademuutu",
+        "name": "Lúa Mì Qua Đêm Ưu Tú",
+        "image": "../../assets/materials/luamiquademphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "luamiquademtracviet",
+        "name": "Lúa Mì Qua Đêm Trác Việt",
+        "image": "../../assets/materials/luamiquademphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "luamiquademhoanmy",
+        "name": "Lúa Mì Qua Đêm Hoàn Mỹ",
+        "image": "../../assets/materials/luamiquademphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "luamiquademtranpham",
+        "name": "Lúa Mì Qua Đêm Trân Phẩm",
+        "image": "../../assets/materials/luamiquademphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "traidocayxephothong",
+        "name": "Trái Đỏ Cay Xè Phổ Thông",
+        "image": "../../assets/materials/traidocayxephothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "traidocayxeuutu",
+        "name": "Trái Đỏ Cay Xè Ưu Tú",
+        "image": "../../assets/materials/traidocayxephothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "traidocayxetracviet",
+        "name": "Trái Đỏ Cay Xè Trác Việt",
+        "image": "../../assets/materials/traidocayxephothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "traidocayxehoanmy",
+        "name": "Trái Đỏ Cay Xè Hoàn Mỹ",
+        "image": "../../assets/materials/traidocayxephothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "traidocayxetranpham",
+        "name": "Trái Đỏ Cay Xè Trân Phẩm",
+        "image": "../../assets/materials/traidocayxephothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khodayapphothong",
+        "name": "Kho Đầy Ắp Phổ Thông",
+        "image": "../../assets/materials/khodayapphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khodayapuutu",
+        "name": "Kho Đầy Ắp Ưu Tú",
+        "image": "../../assets/materials/khodayapphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khodayaptracviet",
+        "name": "Kho Đầy Ắp Trác Việt",
+        "image": "../../assets/materials/khodayapphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khodayaphoanmy",
+        "name": "Kho Đầy Ắp Hoàn Mỹ",
+        "image": "../../assets/materials/khodayapphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "khodayaptranpham",
+        "name": "Kho Đầy Ắp Trân Phẩm",
+        "image": "../../assets/materials/khodayapphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "thitnuongmuoi",
+        "name": "Thịt Nướng Muối",
+        "image": "../../assets/materials/thitnuongmuoi.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhtroitinhbanphothong",
+        "name": "Bánh Trôi Tình Bạn Phổ Thông",
+        "image": "../../assets/materials/banhtroitinhbanphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhtroitinhbanuutu",
+        "name": "Bánh Trôi Tình Bạn Ưu Tú",
+        "image": "../../assets/materials/banhtroitinhbanphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhtroitinhbantracviet",
+        "name": "Bánh Trôi Tình Bạn Trác Việt",
+        "image": "../../assets/materials/banhtroitinhbanphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhtroitinhbanhoanmy",
+        "name": "Bánh Trôi Tình Bạn Hoàn Mỹ",
+        "image": "../../assets/materials/banhtroitinhbanphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhtroitinhbantranpham",
+        "name": "Bánh Trôi Tình Bạn Trân Phẩm",
+        "image": "../../assets/materials/banhtroitinhbanphothong.png",
+        "rarity": 2
+      },
+      {
+        "id": "banhngotmaymanphothong",
+        "name": "Bánh Ngọt May Mắn Phổ Thông",
+        "image": "../../assets/materials/banhngotmaymanphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhngotmaymanuutu",
+        "name": "Bánh Ngọt May Mắn Ưu Tú",
+        "image": "../../assets/materials/banhngotmaymanphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhngotmaymantracviet",
+        "name": "Bánh Ngọt May Mắn Trác Việt",
+        "image": "../../assets/materials/banhngotmaymanphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhngotmaymanhoanmy",
+        "name": "Bánh Ngọt May Mắn Hoàn Mỹ",
+        "image": "../../assets/materials/banhngotmaymanphothong.png",
+        "rarity": 3
+      },
+      {
+        "id": "banhngotmaymantranpham",
+        "name": "Bánh Ngọt May Mắn Trân Phẩm",
+        "image": "../../assets/materials/banhngotmaymanphothong.png",
+        "rarity": 3
+      }
+    ]
   },
   "facility-20331": {
     "id": "facility-20331",
@@ -1392,7 +3007,7 @@
   },
   "facility-30051": {
     "id": "facility-30051",
-    "title": "thuyền gỗ đá nước trái cây",
+    "title": "Thuyền Gỗ Đá Nước Trái Cây",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Những chiếc ca nô làm bằng gỗ sapstone của loài Orc rất nhẹ và nhỏ gọn. Vì gỗ sapstone không thấm nước nên nó sẽ không bị rò rỉ ngay cả khi không được xử lý đặc biệt.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nNhững chiếc ca nô làm bằng gỗ sapstone của loài Orc rất nhẹ và nhỏ gọn. Vì gỗ sapstone không thấm nước nên nó sẽ không bị rò rỉ ngay cả khi không được xử lý đặc biệt.",
@@ -1466,7 +3081,7 @@
   },
   "facility-30061": {
     "id": "facility-30061",
-    "title": "cột lửa trại",
+    "title": "Cột Lửa Trại",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Vật tổ đầu bò trên đỉnh cột lửa trại này không chỉ là biểu tượng của sự chăm chỉ và đoàn kết mà còn tượng trưng cho lễ tưởng niệm chiến binh orc “GaLei” của làng Xia Lulu một trăm năm trước. Vào thời điểm đó, làng Xia Lulu mới được thành lập ở Thung lũng Xinya và mọi thứ đang chờ được cải tạo. Garei dũng cảm và khéo léo thường xuyên ra ngoài săn bắn và đổi con mồi lấy những vật phẩm khác. Dân làng học hỏi cách làm của Garei và dần dần hình thành mô hình trao đổi hàng hóa. Mỗi cư dân có thể trao đổi kỹ năng của mình để...",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nVật tổ đầu bò trên đỉnh cột lửa trại này không chỉ là biểu tượng của sự chăm chỉ và đoàn kết mà còn tượng trưng cho lễ tưởng niệm chiến binh orc “GaLei” của làng Xia Lulu một trăm năm trước.\nVào thời điểm đó, làng Xia Lulu mới được thành lập ở Thung lũng Xinya và mọi thứ đang chờ được cải thiện. Garei dũng cảm và khéo léo thường xuyên ra ngoài săn bắn và đổi con mồi lấy những vật phẩm khác. Dân làng đã học được cách tiếp cận của Garei và dần dần hình thành mô hình trao đổi hàng hóa, trong đó mỗi cư dân có thể trao đổi kỹ năng của mình để lấy thực phẩm. Làng Xia Lulu không chỉ giải quyết được vấn đề cơm ăn áo mặc mà còn ngày càng trở nên thịnh vượng. Cột lửa cao này cũng được xây dựng ở quảng trường nơi dân làng tiến hành giao lưu.",
@@ -1540,7 +3155,7 @@
   },
   "facility-30071": {
     "id": "facility-30071",
-    "title": "lò than",
+    "title": "Lò Than",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Lò than thô làm bằng gỗ đặt ở một độ cao nhất định so với mặt đất, có thể ngăn ngừa hiệu quả trẻ em Orc bị ngọn lửa đốt cháy.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nLò than thô làm bằng gỗ đặt ở một độ cao nhất định so với mặt đất, có thể ngăn ngừa hiệu quả trẻ em Orc bị ngọn lửa đốt cháy.",
@@ -1614,7 +3229,7 @@
   },
   "facility-30081": {
     "id": "facility-30081",
-    "title": "xe đẩy bằng gỗ",
+    "title": "Xe Đẩy Bằng Gỗ",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Những chiếc xe dùng để vận chuyển hàng hóa đôi khi được Kibo đẩy.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nNhững chiếc xe dùng để vận chuyển hàng hóa đôi khi được Kibo đẩy.",
@@ -1688,7 +3303,7 @@
   },
   "facility-30091": {
     "id": "facility-30091",
-    "title": "Trống hiến tế",
+    "title": "Trống Hiến Tế",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Ở làng Xia Lulu, trống thiêng được đánh lên mỗi khi thầy cúng thực hiện nghi lễ hiến tế. Tiếng trống đánh dấu sự bắt đầu chính thức của nghi lễ cúng thần. Tuy nhiên, chính sức mạnh tâm linh của thầy cúng chứ không phải tiếng trống mới thực sự triệu hồi được các linh hồn động vật.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nỞ làng Xia Lulu, trống thiêng được đánh lên mỗi khi thầy cúng thực hiện nghi lễ hiến tế. Tiếng trống đánh dấu sự bắt đầu chính thức của nghi lễ cúng thần. Tuy nhiên, chính sức mạnh tâm linh của thầy cúng chứ không phải tiếng trống mới thực sự triệu hồi được các linh hồn động vật.",
@@ -1762,7 +3377,7 @@
   },
   "facility-30101": {
     "id": "facility-30101",
-    "title": "Quầy bán thịt và cá đặc sản Xia Lulu",
+    "title": "Quầy Bán Thịt Và Cá Đặc Sản Xia Lulu",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Mặc dù thớt và bàn gỗ kiểu làng Xia Lulu hơi thô sơ nhưng chúng cũng đủ để xử lý cá.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nMặc dù thớt và bàn gỗ kiểu làng Xia Lulu hơi thô sơ nhưng chúng cũng đủ để xử lý cá.",
@@ -1831,7 +3446,7 @@
   },
   "facility-30111": {
     "id": "facility-30111",
-    "title": "Cây trồng trong chậu \"Lilac\"",
+    "title": "Cây Trồng Trong Chậu \"Lilac\"",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Người ta nói rằng tử đinh hương ban đầu là một loài hoa dại chưa được biết đến trong thung lũng. Một pháp sư từ làng Xia Lulu đã cấy nó vào làng và chăm sóc nó một cách cẩn thận. Pháp sư phát hiện ra rằng hoa tử đinh hương nhanh chóng tàn lụi khi tiếp xúc với chất độc, dùng như một lời cảnh báo. Tuy nhiên, loài Orc bây giờ trồng hoa tử đinh hương chỉ vì chúng trông dễ thương.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nNgười ta nói rằng tử đinh hương ban đầu là một loài hoa dại chưa được biết đến trong thung lũng. Một pháp sư từ làng Xia Lulu đã cấy nó vào làng và chăm sóc nó một cách cẩn thận. Pháp sư phát hiện ra rằng hoa tử đinh hương nhanh chóng tàn lụi khi tiếp xúc với chất độc, dùng như một lời cảnh báo. Tuy nhiên, loài Orc bây giờ trồng hoa tử đinh hương chỉ vì chúng trông dễ thương.",
@@ -1905,7 +3520,7 @@
   },
   "facility-30121": {
     "id": "facility-30121",
-    "title": "\"Dự trữ ngũ cốc\"",
+    "title": "\"Dự Trữ Ngũ Cốc\"",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Những túi vải đựng đầy ngũ cốc được để dành cho mùa săn bắt trái mùa và được dân làng trìu mến gọi là “hạt dự trữ”.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nNhững túi vải chứa đầy ngũ cốc được để dành cho mùa săn bắt trái mùa và được dân làng trìu mến gọi là “hạt dự trữ”.",
@@ -1979,7 +3594,7 @@
   },
   "facility-30131": {
     "id": "facility-30131",
-    "title": "ngựa thành Troy",
+    "title": "Ngựa Thành Troy",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Ngựa gỗ có hoa văn chạm khắc. Trẻ em ở làng Xia Lulu thường trèo lên lưng những con ngựa gỗ nhỏ và giả vờ cưỡi Kibo băng qua vùng đồng bằng rộng lớn.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nNgựa gỗ có hoa văn chạm khắc. Trẻ em ở làng Xia Lulu thường trèo lên lưng những con ngựa gỗ nhỏ và giả vờ cưỡi Kibo băng qua vùng đồng bằng rộng lớn.",
@@ -2053,7 +3668,7 @@
   },
   "facility-30141": {
     "id": "facility-30141",
-    "title": "Cột đèn “thẳng”",
+    "title": "Cột Đèn “thẳng”",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Một cột đèn chung ở làng Xia Lulu bảo vệ đường về nhà của lũ Orc vào ban đêm. Cái này được làm bằng gỗ thẳng.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nMột cột đèn chung ở làng Xia Lulu bảo vệ đường về nhà của lũ Orc vào ban đêm. Cái này được làm bằng gỗ thẳng.",
@@ -2127,7 +3742,7 @@
   },
   "facility-30151": {
     "id": "facility-30151",
-    "title": "\"Cuộc họp trên cọc gỗ\"",
+    "title": "\"Cuộc Họp Trên Cọc Gỗ\"",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Bốn cọc gỗ có chiều cao khác nhau được nhóm lại ở một nơi. Ban đầu chúng được đặt ngẫu nhiên. Về sau trẻ con trong làng trìu mến gọi đó là “bốn cọc gỗ tụ lại họp nhau như người lớn” nên mới có tên như vậy. Ngoài ra, “hội cọc gỗ” dường như là nơi tụ tập thường xuyên của trẻ con trong làng.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nBốn cọc gỗ có chiều cao khác nhau được nhóm lại cùng một chỗ. Ban đầu chúng được đặt ngẫu nhiên. Sau này trẻ con trong làng trìu mến gọi đó là “bốn cọc gỗ tụ lại họp nhau như người lớn” nên mới có tên như vậy. Ngoài ra, “gặp cọc gỗ” dường như là nơi tụ tập thường xuyên của trẻ con trong làng.",
@@ -2201,7 +3816,7 @@
   },
   "facility-30161": {
     "id": "facility-30161",
-    "title": "vật tổ cú",
+    "title": "Vật Tổ Cú",
     "subtitle": "Trang Trí",
     "summary": "Đồ trang trí nhà với phong cách tươi mới và tự nhiên có thể được đặt ở những khu vực thích hợp trong nhà. Trong niềm tin của loài Orc ở làng Xia Lulu, con cú tượng trưng cho trí tuệ và tầm nhìn xa. Họ tin rằng bằng cách đặt vật tổ cú trong làng, họ có thể nhận được sự giác ngộ từ linh hồn cú và dẫn dắt bộ tộc đi đúng con đường.",
     "body": "Đồ trang trí nhà với phong cách tươi mới và tự nhiên có thể được đặt ở những khu vực thích hợp trong nhà.\nTrong niềm tin của loài Orc ở làng Xia Lulu, con cú tượng trưng cho trí tuệ và tầm nhìn xa. Họ tin rằng bằng cách đặt vật tổ cú trong làng, họ có thể nhận được sự giác ngộ từ linh hồn cú và dẫn dắt bộ tộc đi đúng con đường.",
@@ -2275,7 +3890,7 @@
   },
   "facility-30171": {
     "id": "facility-30171",
-    "title": "Ca ngợi thần sói",
+    "title": "Ca Ngợi Thần Sói",
     "subtitle": "Trang Trí",
     "summary": "Đồ trang trí nhà với phong cách tươi mới và tự nhiên có thể được đặt ở những khu vực thích hợp trong nhà. Vật tổ bằng gỗ được khắc hình thần sói tượng trưng cho tín ngưỡng thần sói ở làng Xia Lulu. Người ta kể rằng tổ tiên của cư dân làng Xia Lulu đã được Thần Sói bảo vệ trong làn sóng thú dữ cách đây một trăm năm, và được Thần Sói dẫn dắt bén rễ ở Thung lũng Xinya. Khi biết được nguồn gốc này, bạn có thể hiểu tại sao việc thờ thần sói lại là tín ngưỡng chủ đạo ở làng Xia Lulu.",
     "body": "Đồ trang trí nhà với phong cách tươi mới và tự nhiên có thể được đặt ở những khu vực thích hợp trong nhà.\nVật tổ bằng gỗ được khắc hình thần sói tượng trưng cho tín ngưỡng thần sói ở làng Xia Lulu. Theo truyền thuyết, tổ tiên của cư dân làng Xia Lulu đã được Thần Sói bảo vệ trong làn sóng thú dữ cách đây một trăm năm, và được Thần Sói dẫn dắt bén rễ ở Thung lũng Xinya. Khi biết được nguồn gốc này, bạn có thể hiểu tại sao việc thờ thần sói lại là tín ngưỡng chủ đạo ở làng Xia Lulu.",
@@ -2349,7 +3964,7 @@
   },
   "facility-30181": {
     "id": "facility-30181",
-    "title": "Chậu cây \"Hoa mật ong\"",
+    "title": "Chậu Cây \"Hoa Mật Ong\"",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Những bông hoa màu hồng mật ong luôn nở vào mùa xuân, báo trước sự phát triển của cỏ và đường bay của con mồi nên chúng được loài Orc coi là biểu tượng của sự thịnh vượng và tái sinh.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nNhững bông hoa màu hồng mật ong luôn nở vào mùa xuân, báo trước sự phát triển của cỏ và đường bay của con mồi nên chúng được loài Orc coi là biểu tượng của sự thịnh vượng và tái sinh.",
@@ -2423,7 +4038,7 @@
   },
   "facility-30191": {
     "id": "facility-30191",
-    "title": "Chậu cây \"Ye Shan Tuan\"",
+    "title": "Chậu Cây \"Ye Shan Tuan\"",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Trong mắt những tộc thú nhân có ý thức gia đình mạnh mẽ, nhóm núi hoang dã rộng mở tượng trưng cho sự đoàn tụ gia đình và đoàn kết dân tộc, có ý nghĩa rất cao đẹp.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nTrong mắt những tộc thú nhân có ý thức gia đình mạnh mẽ, nhóm núi hoang dã rộng mở tượng trưng cho sự đoàn tụ gia đình và đoàn kết dân tộc, có ý nghĩa rất cao đẹp.",
@@ -2497,7 +4112,7 @@
   },
   "facility-30201": {
     "id": "facility-30201",
-    "title": "Cột đèn “nghiêng”",
+    "title": "Cột Đèn “nghiêng”",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Một cột đèn chung ở làng Xia Lulu bảo vệ đường về nhà của lũ Orc vào ban đêm. Cái này được làm bằng gỗ hơi dốc.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nMột cột đèn chung ở làng Xia Lulu bảo vệ đường về nhà của lũ Orc vào ban đêm. Cái này được làm bằng gỗ hơi dốc.",
@@ -2571,7 +4186,7 @@
   },
   "facility-30211": {
     "id": "facility-30211",
-    "title": "Cột đèn “cong”",
+    "title": "Cột Đèn “cong”",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Một cột đèn chung ở làng Xia Lulu bảo vệ đường về nhà của lũ Orc vào ban đêm. Cái này được làm bằng gỗ cong.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nMột cột đèn chung ở làng Xia Lulu bảo vệ đường về nhà của lũ Orc vào ban đêm. Cái này được làm bằng gỗ cong.",
@@ -2645,7 +4260,7 @@
   },
   "facility-30221": {
     "id": "facility-30221",
-    "title": "gốc nấm",
+    "title": "Gốc Nấm",
     "subtitle": "Trang Trí",
     "summary": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà. Rêu và nhiều loại nấm dễ thương mọc dần trên các cọc gỗ, đây là khung cảnh độc đáo ở làng Xia Lulu.",
     "body": "Các tòa nhà trang trí theo phong cách Làng Xia Lulu có thể được đặt ở những khu vực thích hợp trong nhà.\nRêu và nhiều loại nấm dễ thương mọc dần trên các cọc gỗ, đây là khung cảnh độc đáo ở làng Xia Lulu.",
@@ -2719,7 +4334,7 @@
   },
   "facility-30231": {
     "id": "facility-30231",
-    "title": "đống hầm",
+    "title": "Đống Hầm",
     "subtitle": "Ấp Trứng",
     "summary": "Các công trình có khả năng ấp Trứng Kipo có thể được đặt ở những khu vực thích hợp trong nhà bạn. Có vô số khả năng trong mỗi quả trứng Chibo.",
     "body": "Các công trình có khả năng ấp Trứng Kipo có thể được đặt ở những khu vực thích hợp trong nhà bạn.\nCó vô số khả năng trong mỗi quả trứng Chibo.",
@@ -2867,7 +4482,7 @@
   },
   "facility-30261": {
     "id": "facility-30261",
-    "title": "Thu thập hiện trường và đóng quân",
+    "title": "Thu Thập Hiện Trường Và Đóng Quân",
     "subtitle": "Trang Trí",
     "summary": "Tăng số lượng tòa nhà sưu tập hoang dã mà Kibo có thể đóng quân",
     "body": "Tăng số lượng tòa nhà sưu tập hoang dã mà Kibo có thể đóng quân",
@@ -2936,7 +4551,7 @@
   },
   "facility-50011": {
     "id": "facility-50011",
-    "title": "Ký túc xá Hạ Lộ Lộ Phong",
+    "title": "Ký Túc Xá Hạ Lộ Lộ Phong",
     "subtitle": "Ký Túc Xá",
     "summary": "Những nơi trú ẩn được xây dựng cho những người bạn đồng hành có thể được đặt ở những khu vực thích hợp trong nhà. Sau khi đặt xong có thể mời bạn đồng hành ở lại.",
     "body": "Những nơi trú ẩn được xây dựng cho những người bạn đồng hành có thể được đặt ở những khu vực thích hợp trong nhà.\nSau khi đặt xong có thể mời bạn đồng hành ở lại.",
@@ -3010,7 +4625,7 @@
   },
   "facility-50021": {
     "id": "facility-50021",
-    "title": "Ký túc xá Fliswind",
+    "title": "Ký Túc Xá Fliswind",
     "subtitle": "Ký Túc Xá",
     "summary": "Những nơi trú ẩn được xây dựng cho những người bạn đồng hành có thể được đặt ở những khu vực thích hợp trong nhà. Sau khi đặt xong có thể mời bạn đồng hành ở lại.",
     "body": "Những nơi trú ẩn được xây dựng cho những người bạn đồng hành có thể được đặt ở những khu vực thích hợp trong nhà.\nSau khi đặt xong có thể mời bạn đồng hành ở lại.",
@@ -3495,7 +5110,7 @@
   },
   "facility-80011": {
     "id": "facility-80011",
-    "title": "Nêm sao nguyên tố",
+    "title": "Nêm Sao Nguyên Tố",
     "subtitle": "Kho Nguyên Tố",
     "summary": "Nêm đá đặc biệt có thể lưu trữ các hạt nguyên tố có thể tăng giới hạn lưu trữ lên 1.000 hạt nguyên tố khi đặt ở khu vực thích hợp trong nhà bạn. Khi nêm sao cắm sâu vào một nơi có mạch sao dồi dào, nó có thể cộng hưởng với nhiều nguyên tố khác nhau và có thể lưu trữ các hạt nguyên tố vật chất hóa một cách hiệu quả.",
     "body": "Những chiếc nêm đá đặc biệt có thể lưu trữ các hạt nguyên tố có thể tăng giới hạn lưu trữ của mỗi hạt nguyên tố lên 1.000 khi được đặt ở khu vực thích hợp trong nhà.\nSau khi nêm sao được cắm sâu vào một nơi có năng lượng sao dồi dào, nó có thể cộng hưởng với nhiều nguyên tố khác nhau và có thể tích trữ hiệu quả các hạt nguyên tố vật chất hóa.",
@@ -3569,7 +5184,7 @@
   },
   "facility-90011": {
     "id": "facility-90011",
-    "title": "bàn giả kim",
+    "title": "Bàn Giả Kim",
     "subtitle": "Gia Công",
     "summary": "Bạn có thể đặt bàn làm việc để khám phá thuật giả kim và chuẩn bị thuốc ở một khu vực thích hợp trong nhà bạn. Việc khám phá sự thật thường đi kèm với rủi ro, vì vậy hãy chú ý đến công tác phòng chống cháy nổ.",
     "body": "Bạn có thể đặt bàn làm việc để khám phá thuật giả kim và chuẩn bị thuốc ở một khu vực thích hợp trong nhà bạn.\nViệc khám phá sự thật thường đi kèm với rủi ro, vì vậy hãy chú ý đến công tác phòng chống cháy nổ.",
@@ -3643,7 +5258,7 @@
   },
   "facility-100011": {
     "id": "facility-100011",
-    "title": "nồi nấu",
+    "title": "Nồi Nấu",
     "subtitle": "Nấu Ăn",
     "summary": "Một chiếc nồi nấu bằng đá đơn giản, có thể dùng để chế biến nhiều món ăn khác nhau và có thể đặt ở những không gian thích hợp trong nhà.",
     "body": "Một chiếc nồi nấu bằng đá đơn giản, có thể dùng để chế biến nhiều món ăn khác nhau và có thể đặt ở những không gian thích hợp trong nhà.",
@@ -3717,7 +5332,7 @@
   },
   "facility-110011": {
     "id": "facility-110011",
-    "title": "Bệ đá cộng hưởng",
+    "title": "Bệ Đá Cộng Hưởng",
     "subtitle": "Gia Công",
     "summary": "Bạn có thể đặt một bệ đá có khả năng tạo ra các lá bài Star Knot và Spirit Sons ở một khu vực thích hợp trong nhà bạn.",
     "body": "Bạn có thể đặt một bệ đá có khả năng tạo ra các lá bài Star Knot và Spirit Sons ở một khu vực thích hợp trong nhà bạn.",
@@ -3865,7 +5480,7 @@
   },
   "facility-130021": {
     "id": "facility-130021",
-    "title": "Mỏ đồng gió",
+    "title": "Mỏ Đồng Gió",
     "subtitle": "Thu Thập Gia Viên",
     "summary": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể sản xuất khoáng chất và đá có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
     "body": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể sản xuất khoáng chất và đá có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
@@ -4016,7 +5631,7 @@
   },
   "facility-130041": {
     "id": "facility-130041",
-    "title": "Bàn thờ nguyên tố",
+    "title": "Bàn Thờ Nguyên Tố",
     "subtitle": "Thu Thập Gia Viên",
     "summary": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể tạo ra các hạt nguyên tố thuộc nhiều thuộc tính khác nhau có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
     "body": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể tạo ra các hạt nguyên tố thuộc nhiều thuộc tính khác nhau có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
@@ -4090,7 +5705,7 @@
   },
   "facility-130051": {
     "id": "facility-130051",
-    "title": "điểm cho ăn",
+    "title": "Điểm Cho Ăn",
     "subtitle": "Thu Thập Gia Viên",
     "summary": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể sản xuất trứng Kibo, thịt và da động vật có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
     "body": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể sản xuất trứng Kibo, thịt và da động vật có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
@@ -4239,7 +5854,7 @@
   },
   "facility-130111": {
     "id": "facility-130111",
-    "title": "Mỏ thiếc flash",
+    "title": "Mỏ Thiếc Flash",
     "subtitle": "Thu Thập Gia Viên",
     "summary": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể sản xuất khoáng chất và đá có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
     "body": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể sản xuất khoáng chất và đá có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
@@ -4313,7 +5928,7 @@
   },
   "facility-130121": {
     "id": "facility-130121",
-    "title": "mỏ sắt gương",
+    "title": "Mỏ Sắt Gương",
     "subtitle": "Thu Thập Gia Viên",
     "summary": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể sản xuất khoáng chất và đá có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
     "body": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể sản xuất khoáng chất và đá có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
@@ -4387,7 +6002,7 @@
   },
   "facility-130131": {
     "id": "facility-130131",
-    "title": "mỏ quặng sắt rỗng",
+    "title": "Mỏ Quặng Sắt Rỗng",
     "subtitle": "Thu Thập Gia Viên",
     "summary": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể sản xuất khoáng chất và đá có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
     "body": "Sau khi đóng quân ở Kibo, những tòa nhà quan trọng có thể sản xuất khoáng chất và đá có thể được đặt trên những mảnh đất thích hợp trong nhà bạn.",
@@ -4461,7 +6076,7 @@
   },
   "facility-140001": {
     "id": "facility-140001",
-    "title": "Vật tổ bốc lửa",
+    "title": "Vật Tổ Bốc Lửa",
     "subtitle": "Cột Tổ Tiên",
     "summary": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để mang lại cho toàn đội \"tăng sát thương do hỏa hoạn\". Một cột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
     "body": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để mang lại cho toàn đội \"tăng sát thương do hỏa hoạn\".\nCột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
@@ -4983,7 +6598,7 @@
   },
   "facility-140003": {
     "id": "facility-140003",
-    "title": "vật tổ bằng đá",
+    "title": "Vật Tổ Bằng Đá",
     "subtitle": "Cột Tổ Tiên",
     "summary": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để cung cấp cho toàn đội \"tăng sát thương thuộc tính đất\". Cột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
     "body": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để cung cấp cho toàn đội \"tăng sát thương thuộc tính đất\".\nCột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
@@ -5244,7 +6859,7 @@
   },
   "facility-140004": {
     "id": "facility-140004",
-    "title": "Vật tổ Cuisheng",
+    "title": "Vật Tổ Cuisheng",
     "subtitle": "Cột Tổ Tiên",
     "summary": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để cung cấp cho toàn đội \"tăng sát thương thuộc tính gỗ\". Cột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
     "body": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để cung cấp cho toàn đội \"tăng sát thương thuộc tính gỗ\".\nCột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
@@ -5505,7 +7120,7 @@
   },
   "facility-140005": {
     "id": "facility-140005",
-    "title": "vật tổ băng giá",
+    "title": "Vật Tổ Băng Giá",
     "subtitle": "Cột Tổ Tiên",
     "summary": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để cung cấp cho toàn đội \"tăng sát thương do băng\". Cột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
     "body": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để cung cấp cho toàn đội \"tăng sát thương do băng\".\nCột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
@@ -6027,7 +7642,7 @@
   },
   "facility-140007": {
     "id": "facility-140007",
-    "title": "Vật tổ sấm sét",
+    "title": "Vật Tổ Sấm Sét",
     "subtitle": "Cột Tổ Tiên",
     "summary": "Một cột vật tổ có thể được đặt ở khu vực thích hợp trong nhà để \"tăng sát thương thuộc tính sấm sét\" cho toàn đội. Cột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
     "body": "Một cột vật tổ có thể được đặt ở khu vực thích hợp trong nhà để \"tăng sát thương thuộc tính sấm sét\" cho toàn đội.\nCột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
@@ -6288,7 +7903,7 @@
   },
   "facility-140008": {
     "id": "facility-140008",
-    "title": "vật tổ truyền phát",
+    "title": "Vật Tổ Truyền Phát",
     "subtitle": "Cột Tổ Tiên",
     "summary": "Cột vật tổ có thể được đặt ở khu vực thích hợp trong nhà để \"tăng sát thương thuộc tính ánh sáng\" cho toàn đội. Cột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
     "body": "Cột vật tổ có thể được đặt ở khu vực thích hợp trong nhà để \"tăng sát thương thuộc tính ánh sáng\" cho toàn đội.\nCột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
@@ -6549,7 +8164,7 @@
   },
   "facility-140009": {
     "id": "facility-140009",
-    "title": "vật tổ sâu",
+    "title": "Vật Tổ Sâu",
     "subtitle": "Cột Tổ Tiên",
     "summary": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để cung cấp cho toàn đội \"tăng sát thương thuộc tính bóng tối\". Cột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
     "body": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để cung cấp cho toàn đội \"tăng sát thương thuộc tính bóng tối\".\nCột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
@@ -6810,7 +8425,7 @@
   },
   "facility-140010": {
     "id": "facility-140010",
-    "title": "Vật tổ sức sống",
+    "title": "Vật Tổ Sức Sống",
     "subtitle": "Cột Tổ Tiên",
     "summary": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để mang lại cho toàn đội \"sự tăng sức khỏe tối đa\". Cột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
     "body": "Một cột vật tổ có thể được đặt ở một khu vực thích hợp trong nhà để giúp \"tăng sức khỏe tối đa\" cho toàn đội.\nCột vật tổ chứa năng lượng bí ẩn. Truyền thuyết kể rằng nếu bạn thành tâm cầu nguyện nó, bạn có thể đánh thức sức mạnh vô danh bên trong nó...",
